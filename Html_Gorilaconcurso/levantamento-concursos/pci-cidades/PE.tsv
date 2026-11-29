@@ -109,7 +109,7 @@ angelim	Angelim	Prefeitura de Angelim	Vários Cargos	Fundamental / Médio / Supe
 aracoiaba	Araçoiaba	Prefeitura de Araçoiaba	Vários Cargos	Fundamental / Médio / Técnico / Superior	370			2020-08-31	prefeitura-de-aracoiaba-pe-retifica-novamente-concurso-com-370-vagas	ea
 aracoiaba	Araçoiaba	Câmara de Araçoiaba	Vários Cargos	Fundamental / Médio / Superior	6			2012-02-08	aracoiaba-pe-divulga-novo-prazo-para-inscricoes-do-concurso-001-2012	ea
 aracoiaba	Araçoiaba	Prefeitura de Araçoiaba	Vários Cargos	Fundamental / Médio / Superior	543			2007-03-30	varios-cargos-493-vagas-e-salarios-ate-600-na-prefeitura-de-aracoiaba	ea
-araripina	Araripina	Prefeitura de Araripina	Vários Cargos	Fundamental / Médio / Técnico / Superior	1099		2026-11-23	2026-12-06	prefeitura-de-araripina-pe-abre-1099-vagas-em-processos-seletivos	na
+araripina	Araripina	Prefeitura de Araripina	Vários Cargos	Fundamental / Médio / Técnico / Superior	1099			2026-12-06	prefeitura-de-araripina-pe-abre-1099-vagas-em-processos-seletivos	na
 araripina	Araripina	Câmara de Araripina	Vários Cargos	Médio / Superior	18			2024-06-20	camara-de-araripina-pe-retifica-edital-para-concurso-publico-com-18-vagas	ea
 araripina	Araripina	Prefeitura de Araripina	Vários Cargos	Médio / Técnico / Superior	111			2024-04-16	prefeitura-de-araripina-pe-retifica-um-dos-tres-concursos-publicos-com-mais-de-100-vagas	ea
 araripina	Araripina	Prefeitura de Araripina	Assistente de Alfabetização Voluntária	Magistério / Superior Incompleto / Superior	0			2023-03-07	prefeitura-de-araripina-pe-divulga-processo-seletivo-na-area-da-educacao	ea
@@ -888,7 +888,7 @@ ipojuca	Ipojuca	IFPE - Instituto Federal de Educação, Ciência e Tecnologia	Es
 ipojuca	Ipojuca	Prefeitura de Ipojuca	Vários Cargos	Médio / Superior	1520			2009-06-23	prefeitura-do-ipojuca-pe-oferece-1520-vagas	ea
 ipojuca	Ipojuca	Prefeitura de Ipojuca	Guarda Municipal de 3ª Classe	Fundamental	439			2009-01-11	439-vagas-para-guarda-municipal-na-prefeitura-de-ipojuca-pe	ea
 ipojuca	Ipojuca	Câmara de Ipojuca	Vários Cargos	Fundamental / Médio / Superior	86			2008-03-07	camara-de-ipojuca-pe-oferece-salarios-ate-1900	ea
-ipubi	Ipubi	Câmara de Ipubi	Vários Cargos	Fundamental / Médio / Superior	7		2026-11-26	2026-12-28	camara-de-ipubi-pe-abre-concurso-publico-com-7-vagas-imediatas	na
+ipubi	Ipubi	Câmara de Ipubi	Vários Cargos	Fundamental / Médio / Superior	7			2026-12-28	camara-de-ipubi-pe-abre-concurso-publico-com-7-vagas-imediatas	na
 ipubi	Ipubi	Prefeitura de Ipubi	Vários Cargos	Fundamental / Médio / Técnico / Superior	156			2026-05-07	prefeitura-de-ipubi-pe-abre-concurso-publico-com-156-vagas	ea
 itacuruba	Itacuruba				0					vazio
 itaiba	Itaíba	Prefeitura de Itaíba	Vários Cargos	Médio / Superior	0			2022-02-09	prefeitura-do-municipio-de-itaiba-pe-abre-processo-seletivo	ea
@@ -959,6 +959,7 @@ jaboatao-dos-guararapes	Jaboatão dos Guararapes	Prefeitura de Jaboatão dos Gua
 jaboatao-dos-guararapes	Jaboatão dos Guararapes	Prefeitura de Jaboatão dos Guararapes	Professores	Magistério / Superior	535			2010-01-10	535-vagas-para-professores-na-prefeitura-de-jaboatao-dos-guararapes-pe	ea
 jaqueira	Jaqueira	Prefeitura de Jaqueira	Agente Civil Voluntário	Fundamental Incompleto / Fundamental / Médio	0			2022-12-02	prefeitura-de-jaqueira-pe-anuncia-chamamento-publico-para-agentes-civis	ea
 jaqueira	Jaqueira	Prefeitura de Jaqueira	Vários Cargos	Fundamental / Médio / Superior	275			2009-10-21	prefeitura-de-jaqueira-pe-oferece-275-vagas-de-ate-4200	ea
+jatauba	Jataúba	Secretaria Municipal de Saúde de Jataúba	Agente Comunitário de Saúde, Agente Comunitário de Endemias	Ensino Médio	13			2026-12-15	secretaria-municipal-de-saude-de-jatauba-pe-abre-13-vagas-para-agentes-de-saude-e-endemias	na
 jatauba	Jataúba	Prefeitura de Jataúba	Psicólogo e Nutricionista	Superior	3			2024-02-25	processo-seletivo-tem-inscricoes-anunciadas-pela-prefeitura-de-jatauba-pe	ea
 jatauba	Jataúba	Prefeitura de Jataúba	Terapia Ocupacional	Superior	0			2023-10-30	prefeitura-de-jatauba-pe-anuncia-periodo-de-inscricoes-para-novo-processo-seletivo	ea
 jatauba	Jataúba	Prefeitura de Jataúba	Agente Comunitário de Saúde	Ensino Médio	10			2022-07-24	prefeitura-de-jatauba-pe-retifica-seu-novo-processo-seletivo	ea
@@ -1893,8 +1894,9 @@ sao-bento-do-una	São Bento do Una	Prefeitura de São Bento do Una	Professores	M
 sao-bento-do-una	São Bento do Una	Prefeitura de São Bento do Una	Professor	Médio / Superior	197			2015-01-30	prefeitura-de-sao-bento-do-una-pe-retifica-novamente-selecao-com-mais-de-190-vagas	ea
 sao-bento-do-una	São Bento do Una	Câmara de São Bento do Una	Vários Cargos	Fundamental / Superior	9			2011-09-02	camara-de-sao-bento-do-una-pe-reabre-inscricoes-do-edital-001-2011	ea
 sao-bento-do-una	São Bento do Una	Prefeitura de São Bento do Una	Vários Cargos	Fundamental / Médio / Superior	375				suspenso-certame-de-sao-bento-do-una-pe	suspenso
-sao-caitano	São Caitano	Prefeitura de São Caetano	Vários Cargos	Médio / Superior	46			2026-12-10	prefeitura-de-sao-caetano-pe-abre-concurso-publico-com-salarios-de-ate-3242	na
-sao-caitano	São Caitano	Prefeitura de São Caetano	Professor	Superior	175			2025-01-06	prefeitura-de-sao-caetano-pe-promove-175-vagas-em-novo-processo-seletivo-retificado	ea
+sao-caetano	São Caetano	Prefeitura de São Caetano	Vários Cargos	Médio / Superior	46			2026-12-10	prefeitura-de-sao-caetano-pe-abre-concurso-publico-com-salarios-de-ate-3242	na
+sao-caetano	São Caetano	Secretaria Municipal de Educação de São Caetano	Professor	Superior	204			2026-12-09	secretaria-municipal-de-educacao-de-sao-caetano-pe-abre-204-vagas-para-professores	na
+sao-caetano	São Caetano	Prefeitura de São Caetano	Professor	Superior	175			2025-01-06	prefeitura-de-sao-caetano-pe-promove-175-vagas-em-novo-processo-seletivo-retificado	ea
 sao-joao	São João	Câmara de São João	Vários Cargos	Fundamental / Médio	9			2026-04-27	camara-de-sao-joao-pe-anuncia-reabertura-de-concurso-publico-para-diversos-cargos	ea
 sao-joao	São João	Prefeitura de São João	Guarda Municipal	Ensino Médio	25			2023-07-23	prefeitura-de-sao-joao-pe-promove-concurso-publico-para-guarda-municipal	ea
 sao-joao	São João	Prefeitura de São João	Vários Cargos	Fundamental / Médio / Superior	298			2016-01-30	prefeitura-de-sao-joao-pe-altera-data-de-prova-do-concurso-com-mais-de-290-vagas	ea
@@ -2017,7 +2019,7 @@ sirinhaem	Sirinhaém	Prefeitura de Sirinhaém	Vários Cargos	Fundamental / Médi
 solidao	Solidão	Prefeitura de Solidão	Vários Cargos	Técnico / Superior	74			2026-01-26	prefeitura-de-solidao-pe-abre-74-vagas-em-novo-processo-seletivo	ea
 solidao	Solidão	Câmara de Solidão	Vários Cargos	Fundamental / Médio / Técnico	8			2024-11-19	camara-municipal-de-solidao-pe-retifica-novo-concurso-publico	ea
 solidao	Solidão	Prefeitura de Solidão	Médico	Superior	11			2022-01-31	novo-edital-retificado-de-processo-seletivo-e-anunciado-pela-prefeitura-de-solidao-pe	ea
-surubim	Surubim	Prefeitura de Surubim	Vários Cargos	Fundamental / Médio	9			2026-11-27	prefeitura-de-surubim-pe-abre-processo-seletivo-para-a-secretaria-de-saude	na
+surubim	Surubim	Prefeitura de Surubim	Vários Cargos	Fundamental / Médio	9			2026-11-27	prefeitura-de-surubim-pe-abre-processo-seletivo-para-a-secretaria-de-saude	ea
 surubim	Surubim	Prefeitura de Surubim	Vários Cargos	Fundamental / Médio	74			2026-09-08	prefeitura-de-surubim-pe-abre-selecoes-com-vagas-para-a-secretaria-de-saude	ea
 surubim	Surubim	Prefeitura de Surubim	Professor, Profissional de Apoio Escolar	Médio / Superior	73			2026-08-13	prefeitura-de-surubim-pe-abre-processos-seletivos-para-profissionais-da-educacao	ea
 surubim	Surubim	Prefeitura de Surubim	Cozinheiro(a)	Fundamental	11			2026-07-31	prefeitura-de-surubim-pe-abre-processo-seletivo-para-o-cargo-de-cozinheiro	ea
@@ -2125,7 +2127,7 @@ timbauba	Timbaúba	Prefeitura de Timbaúba	Vários Cargos	Técnico / Superior	35
 timbauba	Timbaúba	Prefeitura de Timbaúba	Vários Cargos	Fundamental / Médio / Superior	127			2020-05-04	prefeitura-de-timbauba-pe-reabre-inscricoes-de-processo-seletivo	ea
 timbauba	Timbaúba	Prefeitura de Timbaúba	Guarda Municipal e Ag. de Trânsito	Ensino Médio	58			2012-03-04	timbauba-pe-publica-retificacao-i-do-concurso	ea
 timbauba	Timbaúba	Prefeitura de Timbaúba	Vários Cargos	Fundamental / Médio / Superior	702			2007-12-17	702-vagas-ate-1452-para-prefeitura-de-timbauba-pe	ea
-toritama	Toritama	Prefeitura de Toritama	Vários Cargos	Fundamental / Médio / Superior	61		2026-11-23	2026-12-04	prefeitura-de-toritama-pe-abre-selecao-com-vagas-para-diversos-cargos	na
+toritama	Toritama	Prefeitura de Toritama	Vários Cargos	Fundamental / Médio / Superior	61			2026-12-04	prefeitura-de-toritama-pe-abre-selecao-com-vagas-para-diversos-cargos	na
 toritama	Toritama	Prefeitura de Toritama	Vários Cargos	Fundamental Incompleto / Fundamental / Médio Incompleto / Médio	178			2024-02-09	prefeitura-de-toritama-pe-retifica-processo-seletivo-com-178-vagas	ea
 toritama	Toritama	Prefeitura de Toritama	Vários Cargos	Fundamental / Médio / Superior	65			2023-12-07	prefeitura-de-toritama-pe-divulga-processo-seletivo-com-65-vagas	ea
 toritama	Toritama	Câmara de Toritama	Vários Cargos	Fundamental / Médio	14			2023-07-24	camara-de-toritama-pe-promove-novo-concurso-publico-com-14-vagas-disponiveis	ea
@@ -2240,3 +2242,5 @@ vitoria-de-santo-antao	Vitória de Santo Antão	IFPE - Instituto Federal de Educ
 vitoria-de-santo-antao	Vitória de Santo Antão	IFPE - Instituto Federal de Educação, Ciência e Tecnologia	Técnicos Administrativos	Médio / Superior	37			2009-06-22	ifpe-convoca-jornalista-para-o-campus-vitoria-de-santo-antao-do-edital-13-2009	ea
 xexeu	Xexéu	Prefeitura do Município de Xexéu	Vários Cargos	Fundamental / Médio / Superior	398			2025-02-24	prefeitura-de-xexeu-pe-reabre-inscricoes-para-processo-seletivo	ea
 xexeu	Xexéu	Prefeitura de Xexéu	Vários Cargos	Fundamental / Médio / Superior	142			2022-03-25	processo-seletivo-e-realizado-pela-prefeitura-do-municipio-de-xexeu-pe	ea
+sao-caitano	São Caitano	Prefeitura de São Caetano	Vários Cargos	Médio / Superior	46			2026-12-10	prefeitura-de-sao-caetano-pe-abre-concurso-publico-com-salarios-de-ate-3242	na
+sao-caitano	São Caitano	Prefeitura de São Caetano	Professor	Superior	175			2025-01-06	prefeitura-de-sao-caetano-pe-promove-175-vagas-em-novo-processo-seletivo-retificado	ea
