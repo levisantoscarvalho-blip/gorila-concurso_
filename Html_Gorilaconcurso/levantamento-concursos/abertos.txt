@@ -729,3 +729,10 @@ ES|SEDU - Secretaria de Estado da Educação|-|0|Agente de Integração Escolar 
 RS|IFRS - Instituto Federal de Educação, Ciência e Tecnologia do Rio Grande do Sul|-|1|Professor substituto (Superior)|08/12/2026|ifrs-rs-abre-selecao-para-professor-substituto-no-campus-osorio
 RJ|CMTC - Companhia Municipal de Transportes Coletivos|-|100|Motorista (Fundamental)|30/11/2026>05/12/2026|mobi-rio-rj-abre-processo-seletivo-com-100-vagas-para-motorista-padron
 ES|UFES - Universidade Federal do Espírito Santo|-|23|Professor substituto (Superior)|11/12/2026|ufes-es-abre-processo-seletivo-para-23-vagas-de-professor-substituto
+PA|IFPA - Instituto Federal de Educação, Ciência e Tecnologia do Pará|-|2|Professor substituto (Superior)|06/12/2026|ifpa-pa-abre-selecao-para-professores-substitutos-com-salarios-acima-de-5-mil
+PE|AEDA - Autarquia Educacional do Araripe|-|51|Vários Cargos (Fundamental / Médio / Superior)|11/12/2026|aeda-pe-abre-processo-seletivo-com-51-vagas-e-salarios-de-ate-1907
+SP|FAJ - Fundação Adib Jatene|-|1|Analista Financeiro Júnior (Superior)|07/12/2026|fundacao-adib-jatene-sp-abre-processo-seletivo-com-remuneracao-de-7000
+MG|HOB - Hospital Metropolitano Odilon Behrens|-|CR|Farmacêutico, Médico, Fisioterapeuta (Superior)|08/12/2026|hospital-metropolitano-odilon-behrens-mg-abre-processos-seletivos-para-cadastro-reserva-em-diversas-especialidades-medicas-e-assistenciais
+RS|IFRS - Instituto Federal de Educação, Ciência e Tecnologia do Rio Grande do Sul|-|6|Professor substituto (Superior)|04/12/2026|ifrs-rs-abre-processo-seletivo-com-6-vagas-para-professor-substituto-em-bento-goncalves
+RS|Unipampa - Universidade Federal do Pampa|-|1|Professor Substituto (Superior)|01/12/2026>06/01/2027|unipampa-rs-abre-selecao-para-professor-substituto-em-santana-do-livramento
+MS|UFMS - Fundação Universidade Federal de Mato Grosso do Sul|-|154|Vários Cargos (Médio / Superior)|04/12/2026|ufms-ms-abre-concurso-publico-para-tecnicos-administrativos-em-educacao-com-vagas-em-varias-cidades
