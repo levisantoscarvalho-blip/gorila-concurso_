@@ -1,7 +1,7 @@
-ROBÔ DO GORILA — 30/11/2026 16:57 (horário de Brasília)
-PCI hoje: 648 concursos com inscrições abertas
-novos concursos: 40 em cidades + 7 estaduais/sem cidade · 0 com data mudada (prorrogação/retificação)
-notícias: parte 0 pronta (47 nesta rodada)
+ROBÔ DO GORILA — 02/12/2026 00:59 (horário de Brasília)
+PCI hoje: 624 concursos com inscrições abertas
+novos concursos: 53 em cidades + 10 estaduais/sem cidade · 0 com data mudada (prorrogação/retificação)
+notícias: parte 0 pronta (63 nesta rodada)
 AVISO GO 17232 vagas sem conferência, ficou 'a definir': seduce-go-retifica-um-dos-dois-processos-seletivos-com-mais-de-17-2-mil-vagas
 AVISO GO 7453 vagas sem conferência, ficou 'a definir': valparaiso-de-goias-go-prorroga-inscricoes-e-retifica-edital-001-2014
 AVISO MT 5156 vagas sem conferência, ficou 'a definir': prefeitura-de-varzea-grande-mt-retifica-processo-seletivo-com-vagas-para-a-educacao
@@ -27,7 +27,7 @@ AVISO taxa impossível (R$ 1627.28), não mostrada: taboao-da-serra-sp-vagas-par
 AVISO taxa impossível (R$ 4231.6), não mostrada: uem-pr-abre-selecao-para-tecnico-em-laboratorio-com-salario-de-4-2-mil
 AVISO taxa impossível (R$ 2125.02), não mostrada: prefeitura-de-cajamar-sp-retifica-um-dos-editais-de-concursos-publicos
 AUDITORIA: 0 erros, 27 para conferir, 1 info (ver auditoria.txt)
-concursos nas cidades: 143077 (no ar: 143048) · detalhes: 142269 (no ar: 142233)
-levantamento estadual/municipal: 1001 (no ar: 994)
+concursos nas cidades: 143113 (no ar: 143077) · detalhes: 142315 (no ar: 142269)
+levantamento estadual/municipal: 1011 (no ar: 1001)
 sintaxe conferida com o Node em 82 arquivos
 OK: pode publicar

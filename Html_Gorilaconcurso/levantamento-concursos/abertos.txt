@@ -736,3 +736,13 @@ MG|HOB - Hospital Metropolitano Odilon Behrens|-|CR|Farmacêutico, Médico, Fisi
 RS|IFRS - Instituto Federal de Educação, Ciência e Tecnologia do Rio Grande do Sul|-|6|Professor substituto (Superior)|04/12/2026|ifrs-rs-abre-processo-seletivo-com-6-vagas-para-professor-substituto-em-bento-goncalves
 RS|Unipampa - Universidade Federal do Pampa|-|1|Professor Substituto (Superior)|01/12/2026>06/01/2027|unipampa-rs-abre-selecao-para-professor-substituto-em-santana-do-livramento
 MS|UFMS - Fundação Universidade Federal de Mato Grosso do Sul|-|154|Vários Cargos (Médio / Superior)|04/12/2026|ufms-ms-abre-concurso-publico-para-tecnicos-administrativos-em-educacao-com-vagas-em-varias-cidades
+PA|Ufopa - Universidade Federal do Oeste do Pará|-|47|Professor (Superior)|10/12/2026>10/01/2027|ufopa-pa-abre-concurso-publico-com-47-vagas-para-professores-de-magisterio-superior
+RR|UERR - Universidade Estadual de Roraima|-|0|Professor (Superior)|13/12/2026|uerr-rr-abre-selecao-para-professores-temporarios-em-diversas-areas-e-cidades
+MA|SEAD - Secretaria de Estado da Administração|-|446|Vários Cargos (Médio / Superior)|05/01/2027>04/02/2027|sead-ma-abre-concurso-publico-com-446-vagas-e-salarios-de-ate-11662
+PE|PMPE - Polícia Militar de Pernambuco|-|1320|Soldado, 2º Tenente (Médio / Superior)|10/12/2026|pmpe-pe-abre-concurso-publico-com-1320-vagas-e-salarios-de-ate-12937
+SP|PM - Polícia Militar do Estado de São Paulo|-|2000|Aluno-Soldado PM (Ensino Médio)|07/01/2027|pm-sp-edital-de-concurso-publico-oferece-2000-vagas-para-aluno-soldado
+SP|FCM - Faculdade de Ciências Médicas|-|1|Médico (Superior)|16/12/2026|funcamp-sp-abre-processo-seletivo-para-medico-da-familia-e-comunidade-na-fcm-unicamp
+PR|IFPR - Instituto Federal de Educação, Ciência e Tecnologia do Paraná|-|0|Professor substituto (Superior)|14/12/2026|ifpr-pr-abre-processo-seletivo-para-professor-substituto-de-historia
+DF|CONFEF - Conselho Federal de Educação Física|-|32|Vários Cargos (Médio / Superior)|11/01/2027|confef-df-abre-concurso-com-32-vagas-e-cadastro-reserva-para-niveis-medio-e-superior
+DF|IGESDF - Instituto de Gestão Estratégica de Saúde do Distrito Federal|-|0|Vários Cargos (Médio / Técnico / Superior)|09/12/2026|igesdf-df-abre-quatro-selecoes-para-cadastro-reserva-com-salarios-de-ate-5886
+MS|IFMS - Instituto Federal de Educação, Ciência e Tecnologia de Mato Grosso do Sul|-|4|Professor substituto (Superior)|10/12/2026|ifms-ms-abre-selecao-para-professores-substitutos-com-salarios-de-ate-8340
