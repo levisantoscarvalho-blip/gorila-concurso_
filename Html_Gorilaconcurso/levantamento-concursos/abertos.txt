@@ -746,3 +746,7 @@ PR|IFPR - Instituto Federal de Educação, Ciência e Tecnologia do Paraná|-|0|
 DF|CONFEF - Conselho Federal de Educação Física|-|32|Vários Cargos (Médio / Superior)|11/01/2027|confef-df-abre-concurso-com-32-vagas-e-cadastro-reserva-para-niveis-medio-e-superior
 DF|IGESDF - Instituto de Gestão Estratégica de Saúde do Distrito Federal|-|0|Vários Cargos (Médio / Técnico / Superior)|09/12/2026|igesdf-df-abre-quatro-selecoes-para-cadastro-reserva-com-salarios-de-ate-5886
 MS|IFMS - Instituto Federal de Educação, Ciência e Tecnologia de Mato Grosso do Sul|-|4|Professor substituto (Superior)|10/12/2026|ifms-ms-abre-selecao-para-professores-substitutos-com-salarios-de-ate-8340
+RN|DPE/RN - Defensoria Pública do Estado do Rio Grande do Norte|-|10|Defensor Público Substituto (Superior)|15/12/2026>13/01/2027|defensoria-publica-do-rio-grande-do-norte-rn-abre-concurso-para-defensor-publico-substituto-com-salario-de-32379
+SP|USP - Universidade de São Paulo|-|1|Professor Titular (Superior)|31/05/2027|usp-ribeirao-preto-sp-abre-vaga-para-professor-titular-com-salario-de-25261
+MG|HOB - Hospital Metropolitano Odilon Behrens|-|0|Técnico em Radiologia (Técnico / Superior)|10/12/2026|hospital-metropolitano-odilon-behrens-mg-anuncia-processo-seletivo-para-tecnico-em-radiologia-com-salario-de-1956
+RS|IFSul - Instituto Federal de Educação, Ciência e Tecnologia Sul-rio-grandense|-|1|Professor substituto (Superior)|07/12/2026|ifsul-rs-abre-processo-seletivo-para-professor-substituto-com-salario-de-ate-8340

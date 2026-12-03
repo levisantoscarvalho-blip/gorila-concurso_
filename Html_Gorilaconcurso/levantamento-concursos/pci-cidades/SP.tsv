@@ -3599,11 +3599,12 @@ batatais	Batatais	Prefeitura de Batatais	Vários Cargos	Médio / Superior	20			2
 batatais	Batatais	Prefeitura de Batatais	Professores	Superior	2			2011-05-01	prefeitura-de-batatais-sp-abre-vagas-para-professor	ea
 batatais	Batatais	Prefeitura de Batatais	Vários Cargos	Fundamental / Médio / Superior	56			2010-04-06	prefeitura-de-batatais-sp-oferece-100-vagas-para-diversos-cargos	ea
 batatais	Batatais	Prefeitura de Batatais	Professor de História	Superior	1			2009-01-23	vagas-na-area-da-educacao-para-a-prefeitura-de-batatais-sp	ea
-bauru	Bauru	FMB-USP - Faculdade de Medicina de Bauru da Universidade de São Paulo	Professor Titular	Superior	22		2026-12-03	2027-06-01	usp-bauru-sp-abre-concursos-para-22-vagas-de-professor-titular	na
+bauru	Bauru	FMB-USP - Faculdade de Medicina de Bauru da Universidade de São Paulo	Professor Titular	Superior	22			2027-06-01	usp-bauru-sp-abre-concursos-para-22-vagas-de-professor-titular	na
 bauru	Bauru	UNESP - Universidade Estadual Paulista "Júlio de Mesquita Filho"	Professor Titular	Superior	1			2027-01-06	unesp-sp-abre-concurso-publico-para-professor-titular-na-faculdade-de-engenharia-de-bauru	na
 bauru	Bauru	UNESP - Universidade Estadual Paulista "Júlio de Mesquita Filho"	Professor Titular	Superior	1			2027-01-06	unesp-abre-vaga-para-professor-titular-na-faculdade-de-arquitetura-artes-comunicacao-e-design-de-bauru-sp	na
-bauru	Bauru	Unesp - Universidade Estadual Paulista	Professor Substituto	Superior	2		2026-11-30	2026-12-14	unesp-sp-abre-dois-novos-concursos-para-professores-substitutos-em-bauru	na
-bauru	Bauru	Unesp - Universidade Estadual Paulista	Professor substituto	Superior	2		2026-11-30	2026-12-14	unesp-bauru-sp-abre-vagas-para-professor-substituto-em-arquitetura-e-urbanismo	na
+bauru	Bauru	Unesp - Universidade Estadual Paulista Júlio de Mesquita Filho	Professor Substituto	Superior	1		2026-12-04	2027-01-05	unesp-sp-abre-concurso-publico-para-professor-substituto-na-faculdade-de-ciencias-de-bauru	na
+bauru	Bauru	Unesp - Universidade Estadual Paulista	Professor Substituto	Superior	2			2026-12-14	unesp-sp-abre-dois-novos-concursos-para-professores-substitutos-em-bauru	na
+bauru	Bauru	Unesp - Universidade Estadual Paulista	Professor substituto	Superior	2			2026-12-14	unesp-bauru-sp-abre-vagas-para-professor-substituto-em-arquitetura-e-urbanismo	na
 bauru	Bauru	UNESP - Universidade Estadual Paulista "Júlio de Mesquita Filho"	Professor Assistente	Superior	1			2026-12-14	unesp-abre-concurso-para-professor-assistente-de-arquitetura-e-urbanismo-em-bauru-sp	na
 bauru	Bauru	UNESP - Universidade Estadual Paulista "Júlio de Mesquita Filho"	Professor Substituto	Superior	1			2026-12-07	unesp-abre-concurso-para-professor-substituto-na-faculdade-de-engenharia-em-bauru-sp	na
 bauru	Bauru	UNESP - Universidade Estadual Paulista "Júlio de Mesquita Filho"	Professor Substituto	Superior	1			2026-12-03	unesp-abre-concurso-para-professor-substituto-na-faculdade-de-ciencias-de-botucatu-sp	na
@@ -3798,7 +3799,6 @@ bauru	Bauru	UNESP - Universidade Estadual Paulista	Professor Substituto	Superior
 bauru	Bauru	Departamento de Água e Esgoto de Bauru	Engenheiro Eletricista, Fiscal de Obras e Cadastro	Médio / Superior	3			2024-10-31	dae-de-bauru-sp-retifica-certames-para-engenheiro-e-fiscal-de-obras	ea
 bauru	Bauru	Prefeitura de Bauru	Médico Infectologista	Superior	4			2024-10-29	prefeitura-de-bauru-sp-divulga-quatro-vagas-em-novo-processo-seletivo	ea
 bauru	Bauru	DAE - Departamento de Água e Esgoto de Bauru	Vários Cargos	Fundamental / Médio / Superior	5			2024-10-25	dae-de-bauru-sp-dispoe-de-dois-novos-concursos-publicos	ea
-bauru	Bauru	FAMESP - Fundação para o Desenvolvimento Médico e Hospitalar	Biologo, Bio-Médico, Farmacêutico-Bioquímico	Superior	1			2024-10-15	novo-edital-de-processo-seletivo-e-publicado-pela-famesp	ea
 bebedouro	Bebedouro	Prefeitura de Bebedouro e BebedouroPrev - Bebedouro Previdência	Vários Cargos	Fundamental / Médio / Técnico / Superior	5			2026-08-20	prefeitura-de-bebedouro-e-bebedouroprev-sp-lancam-editais-para-concurso-e-processo-seletivo	ea
 bebedouro	Bebedouro	Prefeitura de Bebedouro	Profissional de Apoio Escolar, Professor de Educação Infantil, Professor de Ensino Fundamental	Médio / Superior	0	CR		2026-05-07	prefeitura-de-bebedouro-sp-abre-processo-seletivo-para-a-area-da-educacao	ea
 bebedouro	Bebedouro	Fatec - Faculdade de Tecnologia - Bebedouro	Professor de Ensino Superior	Superior	2			2026-01-13	fatec-dois-processos-seletivos-para-professores-de-ensino-superior-sao-divulgados-em-bebedouro-sp	ea
@@ -8715,6 +8715,7 @@ dracena	Dracena	Prefeitura de Dracena	Vários Cargos	Médio / Técnico	3			2012-
 dracena	Dracena	Prefeitura de Dracena	Vários Cargos	Fundamental	63			2012-05-24	dracena-sp-abre-63-vagas-para-o-56-jogos-regionais	ea
 dracena	Dracena	Prefeitura de Dracena	Auxiliar de Enfermagem	Ensino Médio	0			2012-05-20	dracena-sp-altera-escolaridade-de-cargo-ofertado-no-edital-002-2012	ea
 dracena	Dracena	UNESP - Universidade Estadual Paulista - Dracena	Auxiliar de Campo	Fundamental	1			2012-04-04	unesp-de-dracena-abre-vaga-para-o-emprego-publico-de-auxiliar-de-campo	ea
+duartina	Duartina	Prefeitura de Duartina	Vários Cargos	Fundamental / Médio / Técnico / Superior	55			2027-01-08	prefeitura-de-duartina-sp-abre-3-concursos-com-55-vagas-e-salarios-de-ate-12865	na
 duartina	Duartina	Câmara de Duartina	Vários Cargos	Médio / Superior	5			2026-04-09	camara-de-duartina-sp-abre-concurso-publico-com-salarios-de-ate-5500	ea
 duartina	Duartina	Prefeitura de Duartina - Secretaria de Educação, Cultura e Esportes	Merendeira	Fundamental	0			2025-09-19	processo-seletivo-para-merendeira-e-divulgado-pela-prefeitura-de-duartina-sp	ea
 duartina	Duartina	Prefeitura de Duartina	Vários Cargos	Fundamental / Médio / Superior	34			2022-04-07	prefeitura-de-duartina-sp-anuncia-concurso-publico-com-34-vagas	ea
@@ -11138,6 +11139,7 @@ guaruja	Guarujá	Prefeitura de Guarujá	Vários Cargos	Médio / Superior	9			200
 guaruja	Guarujá	Prefeitura de Guarujá	Agente de Controle de Endemias	Fundamental	52			2008-06-12	52-vagas-para-agente-de-controle-de-endemias-na-prefeitura-de-guaruja-sp	ea
 guaruja	Guarujá	Prefeitura de Guarujá	Médicos e Psicólogo	Superior	703			2008-04-11	prefeitura-de-guaruja-sp-oferece-703-vagas-de-ate-1464	ea
 guaruja	Guarujá	Prefeitura de Guarujá	Vários Cargos	Fundamental / Médio / Superior	956			2007-10-16	concurso-publico-da-prefeitura-de-guaruja-sp-oferece-956-vagas	ea
+guarulhos	Guarulhos	Prefeitura de Guarulhos	Vários Cargos	Fundamental	12			2027-01-05	prefeitura-de-guarulhos-sp-abre-concurso-publico-com-12-vagas-para-profissionais-de-manutencao-e-motoristas	na
 guarulhos	Guarulhos	UNIFESP - Universidade Federal de São Paulo	Professor Assistente A Substituto	Superior	1			2026-11-17	unifesp-abre-vaga-para-professor-substituto-na-area-de-linguistica-em-guarulhos-sp	ea
 guarulhos	Guarulhos	Prefeitura de Guarulhos	Vários Cargos	Superior	22			2026-10-29	prefeitura-de-guarulhos-sp-abre-vagas-para-programas-de-residencia-multiprofissional-em-saude	ea
 guarulhos	Guarulhos	Prefeitura de Guarulhos	Guarda Civil Municipal	Ensino Médio	200			2026-10-15	prefeitura-de-guarulhos-sp-abre-concurso-publico-com-200-vagas-para-guardas-civis-municipais	ea
@@ -11337,7 +11339,6 @@ guarulhos	Guarulhos	UNIFESP - Universidade Federal de São Paulo	Professor Assis
 guarulhos	Guarulhos	FATEC Guarulhos	Professor Assistente	Superior	1			2014-05-02	fatec-de-guarulhos-sp-abre-uma-vaga-para-professor-assistente	ea
 guarulhos	Guarulhos	FATEC Guarulhos	Professor Pleno	Superior	1			2014-04-16	oportunidade-para-professor-pleno-na-fatec-de-guarulhos-sp	ea
 guarulhos	Guarulhos	Prefeitura de Guarulhos	Médicos	Superior	95			2014-04-16	prefeitura-de-guarulhos-sp-prorroga-inscricoes-de-cp-com-95-vagas-para-medicos	ea
-guarulhos	Guarulhos	FATEC Guarulhos	Professor Pleno	Superior	1			2014-04-10	fatec-de-guarulhos-sp-abre-concurso-para-professor-pleno	ea
 guatapara	Guatapará	Prefeitura de Guatapará	Agente Comunitário de Saúde, Técnico Agrícola, PEB II	Médio / Técnico / Superior	0	CR		2026-11-01	prefeitura-de-guatapara-sp-abre-selecao-para-cadastro-de-reserva-em-diversas-areas	ea
 guatapara	Guatapará	Prefeitura de Guatapará	Vários Cargos	Fundamental / Médio / Técnico / Superior	0	CR		2026-02-17	prefeitura-de-guatapara-sp-abre-processo-seletivo-para-diversos-cargos	ea
 guatapara	Guatapará	Prefeitura de Guatapará	Vários Cargos	Fundamental / Médio / Superior	0			2024-02-29	prefeitura-de-guatapara-sp-retifica-novamente-edital-do-concurso-publico	ea
@@ -18236,6 +18237,7 @@ meridiano	Meridiano	Prefeitura de Meridiano	Vários Cargos	Fundamental / Médio 
 meridiano	Meridiano	Prefeitura de Meridiano	Vários Cargos	Fundamental / Superior	20			2016-01-15	prefeitura-de-meridiano-sp-retifica-concurso-publico	ea
 meridiano	Meridiano	Prefeitura de Meridiano	Vários Cargos	Superior	9			2012-04-10	prefeitura-de-meridiano-sp-prorroga-inscricoes-do-edital-001-2012	ea
 meridiano	Meridiano	Prefeitura de Meridiano	Vários Cargos	Fundamental / Médio / Superior	60			2011-12-30	prefeitura-de-meridiano-sp-prorroga-inscricao-ate-dia-30-de-dezembro	ea
+mesopolis	Mesópolis	Prefeitura de Mesópolis	Vários Cargos	Fundamental / Médio / Superior	52			2027-01-08	prefeitura-de-mesopolis-sp-abre-concurso-publico-com-52-vagas-e-salarios-de-ate-5167	na
 mesopolis	Mesópolis	Prefeitura de Mesópolis	Vários Cargos	Superior	3			2024-11-24	prefeitura-de-mesopolis-sp-anuncia-concurso-publico-para-profissionais-de-nivel-superior	ea
 mesopolis	Mesópolis	Prefeitura de Mesópolis	Assistente de Alfabetização	Médio / Superior	1			2018-05-15	prefeitura-de-mesopolis-sp-divulga-periodo-de-inscricoes-para-processo-seletivo	ea
 mesopolis	Mesópolis	Prefeitura de Mesópolis	Vários Cargos	Fundamental / Médio / Superior	49			2017-11-26	prefeitura-de-mesopolis-sp-abre-concurso-publico-com-mais-de-40-vagas	ea
@@ -19617,7 +19619,8 @@ monte-castelo	Monte Castelo	Prefeitura de Monte Castelo	Vários Cargos	Magistér
 monte-castelo	Monte Castelo	Prefeitura de Monte Castelo	Professor e Médico Veterinário	Médio / Superior	6			2008-12-12	prefeitura-de-monte-castelo-sp-oferece-6-vagas-de-ate-1599	ea
 monte-castelo	Monte Castelo	Prefeitura de Monte Castelo	Professores	Magistério / Superior	0			2007-07-27	prefeitura-de-monte-castelo-sp-abre-vagas-para-professores	ea
 monte-castelo	Monte Castelo	Prefeitura de Monte Castelo	Médico PSF	Superior	1			2007-04-20	prefeitura-de-monte-castelo-sp-abre-concurso-para-o-cargo-de-medico	ea
-monte-mor	Monte Mor	Prefeitura de Monte Mor	Vários Cargos	Médio / Superior	0	CR		2026-11-30	prefeitura-de-monte-mor-sp-abre-processo-seletivo-para-formacao-de-cadastro-de-reserva	na
+monte-mor	Monte Mor	Prefeitura de Monte Mor	Guarda Civil Municipal	Ensino Médio	20			2027-01-25	prefeitura-de-monte-mor-sp-abre-concurso-com-20-vagas-para-guarda-civil-municipal	na
+monte-mor	Monte Mor	Prefeitura de Monte Mor	Vários Cargos	Médio / Superior	0	CR		2026-11-30	prefeitura-de-monte-mor-sp-abre-processo-seletivo-para-formacao-de-cadastro-de-reserva	ea
 monte-mor	Monte Mor	Etec - Escola Técnica Estadual de Monte Mor	Professor de Ensino Médio e Técnico	Superior	0	CR		2026-01-27	etec-de-monte-mor-sp-abre-inscricoes-para-cinco-processos-seletivos	ea
 monte-mor	Monte Mor	Etec - Escola Técnica - Monte Mor	Professores do Ensino Médio e Técnico	Superior	0			2026-01-13	etec-de-monte-mor-sp-abre-dois-processos-seletivos-com-cadastro-de-reserva-para-professores	ea
 monte-mor	Monte Mor	Etec - Escola Técnica - Monte Mor	Professor de Ensino Médio e Técnico	Superior	0			2025-11-20	edital-de-processo-seletivo-e-lancado-pela-etec-de-monte-mor-sp	ea
@@ -29635,10 +29638,12 @@ sao-miguel-arcanjo	São Miguel Arcanjo	Prefeitura de São Miguel Arcanjo	Vários
 sao-miguel-arcanjo	São Miguel Arcanjo	Prefeitura de São Miguel Arcanjo	Vários Cargos	Fundamental / Médio / Superior	11			2009-10-13	prefeitura-de-sao-miguel-arcanjo-sp-oferece-19-vagas-de-ate-2602	ea
 sao-miguel-arcanjo	São Miguel Arcanjo	Prefeitura de São Miguel Arcanjo	Vários Cargos	Fundamental / Médio / Superior	32			2008-05-16	prefeitura-de-sao-miguel-arcanjo-sp-oferece-salarios-de-ate-2448	ea
 sao-miguel-arcanjo	São Miguel Arcanjo	Prefeitura de São Miguel Arcanjo	Vários Cargos	Fundamental / Médio / Superior	179			2007-04-27	vagas-em-sao-miguel-arcanjo-sp	ea
+sao-paulo	São Paulo	USP - Universidade de São Paulo	Professor Titular	Superior	2			2027-05-31	usp-sp-abre-concursos-para-professor-titular-com-salarios-de-25261	na
 sao-paulo	São Paulo	USP - Universidade de São Paulo	Professor Titular	Superior	1			2027-03-15	usp-abre-concurso-publico-para-o-cargo-de-professor-titular-na-fau	na
 sao-paulo	São Paulo	USP - Universidade de São Paulo	Professor Titular	Superior	2			2027-02-27	usp-abre-concursos-para-professores-titulares-nas-areas-de-psicologia-clinica-e-experimental	na
 sao-paulo	São Paulo	Seduc - Secretaria da Educação do Estado de São Paulo	Professor de Ensino Fundamental e Médio	Superior	5000			2027-02-15	seduc-sp-abre-concurso-publico-com-5000-vagas-para-professores-de-ensino-fundamental-e-medio	na
 sao-paulo	São Paulo	USP - Universidade de São Paulo	Professor Titular	Superior	1			2027-02-06	usp-abre-concurso-publico-para-professor-titular-nas-areas-de-lepidoptera-e-diptera	na
+sao-paulo	São Paulo	USP - Escola Politécnica da Universidade de São Paulo	Professor Doutor	Superior	1		2026-12-04	2027-02-01	escola-politecnica-da-usp-sp-abre-vaga-para-professor-doutor-com-salario-de-16994	na
 sao-paulo	São Paulo	USP - Universidade de São Paulo	Professor Doutor	Superior	1			2027-01-22	usp-abre-concurso-publico-para-professor-doutor-na-area-de-enfermagem-em-saude-coletiva	na
 sao-paulo	São Paulo	USP - Universidade de São Paulo	Professor Doutor	Superior	1			2027-01-19	usp-abre-concurso-para-professor-doutor-na-faculdade-de-ciencias-farmaceuticas	na
 sao-paulo	São Paulo	USP - Universidade de São Paulo	Professor Titular	Superior	1			2027-01-15	usp-abre-concurso-publico-para-o-cargo-de-professor-titular-no-instituto-de-relacoes-internacionais	na
@@ -29652,9 +29657,9 @@ sao-paulo	São Paulo	HFASP - Hospital de Força Aérea de São Paulo	Vários Car
 sao-paulo	São Paulo	IPA - Instituto de Pesquisas Ambientais	Pesquisador Científico I A	Superior	98			2026-12-22	ipa-sp-abre-concurso-publico-para-pesquisadores-cientificos	na
 sao-paulo	São Paulo	SP-Águas - Agência de Águas do Estado de São Paulo	Vários Cargos	Superior	190			2026-12-17	sp-aguas-sp-abre-concurso-publico-com-salarios-de-ate-12070	da
 sao-paulo	São Paulo	USP - Universidade de São Paulo	Professor Titular	Superior	3			2026-12-14	usp-abre-concursos-publicos-para-professores-titulares-em-diversas-areas-de-atuacao	na
-sao-paulo	São Paulo	TJSP - Tribunal de Justiça do Estado de São Paulo	Oficial de Justiça, Escrevente Técnico Judiciário	Médio / Superior	132			2026-12-10	tjsp-sp-abre-concursos-com-salarios-de-ate-10276-para-oficial-e-escrevente	da
+sao-paulo	São Paulo	TJ-SP - Tribunal de Justiça do Estado de São Paulo	Oficial de Justiça, Escrevente Técnico Judiciário	Médio / Superior	132			2026-12-10	tjsp-sp-abre-concursos-com-salarios-de-ate-10276-para-oficial-e-escrevente	da
 sao-paulo	São Paulo	FAJ - Fundação Adib Jatene	Analista Financeiro Júnior	Superior	1			2026-12-07	fundacao-adib-jatene-sp-abre-processo-seletivo-com-remuneracao-de-7000	na
-sao-paulo	São Paulo	USP - Universidade de São Paulo	Professor de Ensino Fundamental e Médio	Superior	2			2026-12-02	usp-abre-concurso-com-duas-vagas-para-professores-de-ensino-fundamental-e-medio	na
+sao-paulo	São Paulo	USP - Universidade de São Paulo	Professor de Ensino Fundamental e Médio	Superior	2			2026-12-02	usp-abre-concurso-com-duas-vagas-para-professores-de-ensino-fundamental-e-medio	ea
 sao-paulo	São Paulo	FAJ - Fundação Adib Jatene	Técnico de Enfermagem, Enfermeiro	Técnico / Superior	5			2026-11-30	fundacao-adib-jatene-sp-abre-selecao-com-salarios-de-ate-7000-na-enfermagem	ea
 sao-paulo	São Paulo	Sebrae - Serviço de Apoio às Micro e Pequenas Empresas de São Paulo	Analista de Projetos Setoriais Sênior	Superior	1			2026-11-27	sebrae-sp-abre-selecao-para-analista-com-salario-de-13814-000	ea
 sao-paulo	São Paulo	Sebrae - Serviço de Apoio às Micro e Pequenas Empresas de São Paulo	Analista de Marketing Pleno	Superior	1			2026-11-24	sebrae-sp-abre-processo-seletivo-para-analista-de-marketing-pleno	ea
@@ -29833,8 +29838,6 @@ sao-paulo	São Paulo	Fatec - Faculdade de Tecnologia - São Paulo	Professor - Ge
 sao-paulo	São Paulo	Etec - Escola Técnica Estadual Uirapuru	Vários Cargos	Técnico / Superior	0			2026-01-09	etec-de-sao-paulo-sp-abre-seis-processos-seletivos-para-professores	ea
 sao-paulo	São Paulo	SEFAZ - Secretaria da Fazenda e Planejamento do Estado de São Paulo	Auditor Fiscal da Receita Estadual Nível I SQC-III	Superior	200			2026-01-09	sefaz-sp-publica-edital-de-concurso-publico-com-200-vagas	ea
 sao-paulo	São Paulo	USP - Universidade de São Paulo	Professor Titular	Superior	1			2026-01-09	usp-abre-concurso-para-professor-titular-em-radiojornalismo	ea
-sao-paulo	São Paulo	USP - Universidade de São Paulo	Professor Titular	Superior	1			2026-01-09	usp-promove-concurso-publico-para-professor-titular-na-area-de-sociologia	ea
-sao-paulo	São Paulo	USP - Faculdade de Medicina de Ribeirão Preto	Professor Doutor (Terapia Gênica Pré-Clínica)	Superior	1			2026-01-08	usp-faculdade-de-medicina-de-ribeirao-preto-abre-concurso-publico-para-professor	ea
 sao-pedro	São Pedro	SAAESP - Serviço Autônomo de Água e Esgoto do Município de São Pedro	Vários Cargos	Fundamental / Médio / Superior	17			2026-07-21	saaesp-de-sao-pedro-sp-publica-edital-retificado-de-concurso-publico	ea
 sao-pedro	São Pedro	Etec - Escola Técnica Estadual Gustavo Teixeira	Professor de Ensino Médio e Técnico	Superior	0	CR		2026-01-29	etec-de-sao-pedro-sp-abre-inscricoes-para-seis-processos-seletivos	ea
 sao-pedro	São Pedro	Prefeitura de São Pedro	Professor II - Ensino Fundamental de Educação Física	Superior	1			2025-11-25	prefeitura-de-sao-pedro-sp-abre-edital-de-concurso-publico-para-cargo-de-professor	ea
@@ -31915,6 +31918,7 @@ taiacu	Taiaçu	Prefeitura de Taiaçu	Vários Cargos	Médio / Superior	15			2013-
 taiacu	Taiaçu	Prefeitura de Taiaçu	Vários Cargos	Fundamental / Superior	27			2013-07-16	prefeitura-de-taiacu-sp-abre-27-vagas-em-diversos-cargos	ea
 taiacu	Taiaçu	Prefeitura de Taiaçu	Secretário de Escola e Professores	Médio / Superior	26			2013-01-20	prefeitura-de-taiacu-sp-abre-vagas-para-niveis-medio-e-superior	ea
 taiacu	Taiaçu	Prefeitura de Taiaçu	Vários Cargos	Fundamental / Médio / Superior	76			2011-07-01	76-vagas-em-taiacu-sp	ea
+taiuva	Taiúva	Prefeitura de Taiúva	Vários Cargos	Fundamental / Médio / Técnico / Superior	30			2027-01-04	prefeitura-de-taiuva-sp-abre-concurso-e-selecao-com-30-vagas-e-salarios-de-ate-9906	na
 taiuva	Taiúva	Câmara de Taiúva	Agente de Serviços Gerais	Fundamental	1			2026-05-18	camara-de-taiuva-sp-abre-concurso-para-cargo-de-agente-de-servicos-gerais	ea
 taiuva	Taiúva	Prefeitura de Taiúva	Vários Cargos	Fundamental / Médio / Técnico / Superior	16			2026-05-07	prefeitura-de-taiuva-sp-prorroga-inscricoes-de-concursos-e-de-selecao-publica	ea
 taiuva	Taiúva	Prefeitura de Taiúva	Vários Cargos	Fundamental / Médio / Superior	33			2026-01-27	prefeitura-de-taiuva-sp-abre-33-vagas-em-novo-processo-seletivo	ea
