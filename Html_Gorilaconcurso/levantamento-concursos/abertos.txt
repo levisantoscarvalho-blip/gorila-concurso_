@@ -762,3 +762,9 @@ SC|FAHECE - Fundação de Apoio ao HEMOSC/CEPON|-|0|Técnico Auxiliar de Regula�
 DF|DPDF - Defensoria Pública do Distrito Federal|-|7|Analista de Apoio à Assistência Judiciária (Superior)|07/01/2027|defensoria-publica-do-distrito-federal-df-abre-concurso-com-iniciais-que-superam-11-mil
 GO|IF Goiano - Instituto Federal de Educação, Ciência e Tecnologia Goiano|-|1|Professor substituto (Superior)|13/12/2026|if-goiano-go-abre-processo-seletivo-para-professor-substituto-com-salario-de-ate-8992
 GO|IFG - Instituto Federal de Educação, Ciência e Tecnologia de Goiás|-|63|Professor do Ensino Básico, Técnico e Tecnológico (Superior)|17/12/2026>14/01/2027|ifg-go-abre-concurso-publico-com-63-vagas-para-professores-ebtt
+AP|UNIFAP - Universidade Federal do Amapá|-|11|Professor (Superior)|22/01/2027|unifap-ap-abre-concurso-publico-para-professor-do-magisterio-superior-com-11-vagas-para-doutores
+MA|SEAP - Secretaria de Estado de Administração Penitenciária|-|CR|Auxiliar Penitenciário Temporário, Especialista Penitenciário, Técnico Penitenciário Administrativo (Médio / Superior)|24/12/2026|seap-ma-abre-9-processos-seletivos-para-cadastro-reserva-em-unidades-prisionais
+SP|FAMESP - Fundação para o Desenvolvimento Médico e Hospitalar|-|2|Psicólogo, Médico (Superior)|17/12/2026|famesp-sp-abre-processos-seletivos-para-medicos-e-psicologos
+SP|Famesp - Fundação para o Desenvolvimento Médico e Hospitalar|-|1|Fonoaudiólogo (Superior)|15/12/2026|famesp-sp-abre-vaga-para-fonoaudiologo-com-salario-de-2923
+MG|FPMZB - Fundação de Parques Municipais e Zoobotânica|-|2|Médico Veterinário (Superior)|12/12/2026|fpmzb-mg-abre-processo-seletivo-para-medicos-veterinarios-com-salario-de-6091
+RS|Fundação Escola Técnica Liberato Salzano Vieira da Cunha|-|34|Vários Cargos (Médio / Superior)|18/12/2026|fundacao-liberato-salzano-rs-abre-concurso-com-salarios-de-ate-10370
