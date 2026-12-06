@@ -85,7 +85,7 @@ bom-repouso	4	4
 bom-sucesso	32	32
 bonfim	18	18
 bonfinopolis-de-minas	16	16
-bonito-de-minas	9	9
+bonito-de-minas	10	10
 borda-da-mata	13	13
 botelhos	17	17
 botumirim	4	4
@@ -113,14 +113,14 @@ cajuri	9	9
 caldas	28	28
 camacho	4	4
 camanducaia	25	25
-cambui	21	21
+cambui	22	22
 cambuquira	9	9
 campanario	5	5
 campanha	10	10
 campestre	16	16
 campina-verde	26	26
 campo-azul	7	7
-campo-belo	90	90
+campo-belo	91	91
 campo-do-meio	9	9
 campo-florido	6	6
 campos-altos	15	15
@@ -128,7 +128,7 @@ campos-gerais	17	17
 cana-verde	2	2
 canaa	6	6
 canapolis	11	11
-candeias	25	25
+candeias	26	26
 cantagalo	3	3
 caparao	34	34
 capela-nova	4	4
@@ -180,7 +180,7 @@ chiador	3	3
 cipotanea	3	3
 claraval	19	19
 claro-dos-pocoes	4	4
-claudio	133	133
+claudio	134	134
 coimbra	5	5
 coluna	8	8
 comendador-gomes	1	1
@@ -232,7 +232,7 @@ cuparaque	2	2
 curral-de-dentro	8	8
 curvelo	152	152
 datas	6	6
-delfim-moreira	8	8
+delfim-moreira	9	9
 delfinopolis	88	88
 delta	7	7
 descoberto	3	3
@@ -288,7 +288,7 @@ fernandes-tourinho	1	1
 ferros	15	15
 fervedouro	8	8
 florestal	61	61
-formiga	186	186
+formiga	188	188
 formoso	3	3
 fortaleza-de-minas	2	2
 fortuna-de-minas	5	5
@@ -371,7 +371,7 @@ itamarati-de-minas	6	6
 itambacuri	18	18
 itambe-do-mato-dentro	12	12
 itamogi	7	7
-itamonte	11	11
+itamonte	12	12
 itanhandu	57	57
 itanhomi	13	13
 itaobim	10	10
@@ -383,7 +383,7 @@ itau-de-minas	8	8
 itauna	53	53
 itaverava	4	4
 itinga	5	5
-itueta	4	4
+itueta	5	5
 ituiutaba	61	61
 itumirim	6	6
 iturama	45	45
@@ -409,7 +409,7 @@ jesuania	0	0
 joaima	10	10
 joanesia	7	7
 joao-monlevade	200	200
-joao-pinheiro	27	27
+joao-pinheiro	28	28
 joaquim-felicio	1	1
 jordania	7	7
 jose-goncalves-de-minas	6	6
@@ -431,7 +431,7 @@ lagoa-santa	75	75
 lajinha	24	24
 lambari	27	27
 lamim	7	7
-laranjal	23	23
+laranjal	24	24
 lassance	2	2
 lavras	154	154
 leandro-ferreira	14	14
@@ -493,7 +493,7 @@ monsenhor-paulo	172	172
 montalvania	9	9
 monte-alegre-de-minas	7	7
 monte-azul	17	17
-monte-belo	35	35
+monte-belo	38	38
 monte-carmelo	44	44
 monte-formoso	4	4
 monte-santo-de-minas	16	16
@@ -535,7 +535,7 @@ oliveira-fortes	5	5
 onca-de-pitangui	11	11
 oratorios	29	29
 orizania	4	4
-ouro-branco	73	73
+ouro-branco	74	74
 ouro-fino	20	20
 ouro-preto	200	200
 ouro-verde-de-minas	5	5
@@ -543,17 +543,17 @@ padre-carvalho	2	2
 padre-paraiso	10	10
 pai-pedro	3	3
 paineiras	11	11
-pains	14	14
+pains	15	15
 paiva	4	4
 palma	12	12
 palmopolis	4	4
 papagaios	13	13
-para-de-minas	57	57
+para-de-minas	58	58
 paracatu	59	59
 paraguacu	95	95
 paraisopolis	95	95
 paraopeba	37	37
-passa-quatro	48	48
+passa-quatro	49	49
 passa-tempo	10	10
 passa-vinte	4	4
 passabem	4	4
@@ -569,7 +569,7 @@ pecanha	15	15
 pedra-azul	28	28
 pedra-bonita	0	0
 pedra-do-anta	5	5
-pedra-do-indaia	28	28
+pedra-do-indaia	29	29
 pedra-dourada	3	3
 pedralva	15	15
 pedras-de-maria-da-cruz	6	6
@@ -578,7 +578,7 @@ pedro-leopoldo	30	30
 pedro-teixeira	4	4
 pequeri	2	2
 pequi	4	4
-perdigao	142	142
+perdigao	143	143
 perdizes	24	24
 perdoes	90	90
 periquito	2	2
@@ -586,9 +586,9 @@ pescador	4	4
 piau	5	5
 piedade-de-caratinga	3	3
 piedade-de-ponte-nova	5	5
-piedade-do-rio-grande	8	8
+piedade-do-rio-grande	9	9
 piedade-dos-gerais	2	2
-pimenta	6	6
+pimenta	7	7
 pingo-d-agua	3	3
 pintopolis	4	4
 piracema	3	3
@@ -603,7 +603,7 @@ pitangui	39	39
 piumhi	55	55
 planura	10	10
 poco-fundo	21	21
-pocos-de-caldas	157	157
+pocos-de-caldas	158	158
 pocrane	2	2
 pompeu	22	22
 ponte-nova	120	120
@@ -634,7 +634,7 @@ resplendor	11	11
 ressaquinha	8	8
 riachinho	5	5
 riacho-dos-machados	2	2
-ribeirao-das-neves	151	151
+ribeirao-das-neves	152	152
 ribeirao-vermelho	6	6
 rio-acima	37	37
 rio-casca	47	47
@@ -836,7 +836,7 @@ varginha	200	200
 varjao-de-minas	2	2
 varzea-da-palma	25	25
 varzelandia	6	6
-vazante	145	145
+vazante	146	146
 verdelandia	3	3
 veredinha	8	8
 verissimo	4	4

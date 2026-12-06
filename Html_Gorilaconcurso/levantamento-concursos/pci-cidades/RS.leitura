@@ -1,5 +1,5 @@
 acegua	14	14
-agua-santa	7	7
+agua-santa	8	8
 agudo	26	26
 ajuricaba	36	36
 alecrim	10	10
@@ -12,7 +12,7 @@ alto-feliz	29	29
 alvorada	134	134
 amaral-ferrador	10	10
 ametista-do-sul	4	4
-andre-da-rocha	11	11
+andre-da-rocha	12	12
 anta-gorda	26	26
 antonio-prado	46	46
 arambare	9	9
@@ -22,7 +22,7 @@ arroio-do-meio	25	25
 arroio-do-padre	82	82
 arroio-do-sal	9	9
 arroio-do-tigre	12	12
-arroio-dos-ratos	57	57
+arroio-dos-ratos	58	58
 arroio-grande	23	23
 arvorezinha	19	19
 augusto-pestana	124	124
@@ -60,7 +60,7 @@ cacapava-do-sul	26	26
 cacequi	163	163
 cachoeira-do-sul	62	62
 cachoeirinha	65	65
-cacique-doble	34	34
+cacique-doble	35	35
 caibate	14	14
 caicara	15	15
 camaqua	98	98
@@ -68,7 +68,7 @@ camargo	6	6
 cambara-do-sul	9	9
 campestre-da-serra	50	50
 campina-das-missoes	13	13
-campinas-do-sul	30	30
+campinas-do-sul	31	31
 campo-bom	119	119
 campo-novo	30	30
 campos-borges	15	15
@@ -96,7 +96,7 @@ catuipe	24	24
 caxias-do-sul	200	200
 centenario	5	5
 cerrito	11	11
-cerro-branco	40	40
+cerro-branco	41	41
 cerro-grande	12	12
 cerro-grande-do-sul	7	7
 cerro-largo	84	84
@@ -104,7 +104,7 @@ chapada	3	3
 charqueadas	77	77
 charrua	34	34
 chiapetta	8	8
-chui	9	9
+chui	10	10
 chuvisca	6	6
 cidreira	8	8
 ciriaco	3	3
@@ -117,7 +117,7 @@ coqueiros-do-sul	10	10
 coronel-barros	7	7
 coronel-bicaco	38	38
 coronel-pilar	17	17
-cotipora	138	138
+cotipora	139	139
 coxilha	18	18
 crissiumal	194	194
 cristal	5	5
@@ -165,7 +165,7 @@ faxinalzinho	41	41
 fazenda-vilanova	25	25
 feliz	94	94
 flores-da-cunha	71	71
-floriano-peixoto	45	45
+floriano-peixoto	46	46
 fontoura-xavier	9	9
 formigueiro	19	19
 forquetinha	16	16
@@ -195,7 +195,7 @@ hulha-negra	24	24
 humaita	21	21
 ibarama	5	5
 ibiaca	11	11
-ibiraiaras	56	56
+ibiraiaras	57	57
 ibirapuita	8	8
 ibiruba	135	135
 igrejinha	179	179
@@ -212,7 +212,7 @@ itaara	7	7
 itacurubi	14	14
 itapuca	8	8
 itaqui	74	74
-itati	1	1
+itati	2	2
 itatiba-do-sul	4	4
 ivora	50	50
 ivoti	78	78
@@ -228,7 +228,7 @@ julio-de-castilhos	45	45
 lagoa-bonita-do-sul	4	4
 lagoa-dos-tres-cantos	13	13
 lagoa-vermelha	32	32
-lagoao	22	22
+lagoao	23	23
 lajeado	113	113
 lajeado-do-bugre	11	11
 lavras-do-sul	19	19
@@ -249,7 +249,7 @@ marques-de-souza	22	22
 mata	18	18
 mato-castelhano	8	8
 mato-leitao	11	11
-mato-queimado	11	11
+mato-queimado	12	12
 maximiliano-de-almeida	6	6
 minas-do-leao	7	7
 miraguai	15	15
@@ -282,7 +282,7 @@ nova-petropolis	20	20
 nova-prata	52	52
 nova-ramada	7	7
 nova-roma-do-sul	18	18
-nova-santa-rita	25	25
+nova-santa-rita	26	26
 novo-barreiro	7	7
 novo-cabrais	65	65
 novo-hamburgo	200	200
@@ -325,7 +325,7 @@ ponte-preta	2	2
 portao	32	32
 porto-alegre	200	200
 porto-lucena	9	9
-porto-maua	38	38
+porto-maua	39	39
 porto-vera-cruz	6	6
 porto-xavier	11	11
 pouso-novo	15	15
@@ -340,7 +340,7 @@ quinze-de-novembro	9	9
 redentora	8	8
 relvado	9	9
 restinga-seca	67	67
-rio-dos-indios	11	11
+rio-dos-indios	12	12
 rio-grande	200	200
 rio-pardo	22	22
 riozinho	29	29
@@ -369,14 +369,14 @@ santa-rosa	129	129
 santa-tereza	25	25
 santa-vitoria-do-palmar	32	32
 santana-da-boa-vista	75	75
-santana-do-livramento	118	118
+santana-do-livramento	119	119
 santiago	113	113
 santo-angelo	94	94
 santo-antonio-da-patrulha	200	200
 santo-antonio-das-missoes	21	21
 santo-antonio-do-palma	3	3
 santo-antonio-do-planalto	3	3
-santo-augusto	97	97
+santo-augusto	98	98
 santo-cristo	29	29
 santo-expedito-do-sul	5	5
 sao-borja	79	79
@@ -400,7 +400,7 @@ sao-leopoldo	76	76
 sao-lourenco-do-sul	32	32
 sao-luiz-gonzaga	58	58
 sao-marcos	24	24
-sao-martinho	37	37
+sao-martinho	38	38
 sao-martinho-da-serra	11	11
 sao-miguel-das-missoes	51	51
 sao-nicolau	3	3
@@ -438,7 +438,7 @@ soledade	26	26
 tabai	17	17
 tapejara	14	14
 tapera	31	31
-tapes	23	23
+tapes	24	24
 taquara	38	38
 taquari	12	12
 taquarucu-do-sul	9	9
@@ -452,14 +452,14 @@ toropi	50	50
 torres	82	82
 tramandai	123	123
 travesseiro	30	30
-tres-arroios	2	2
+tres-arroios	3	3
 tres-cachoeiras	7	7
 tres-coroas	109	109
 tres-de-maio	23	23
 tres-forquilhas	5	5
 tres-palmeiras	6	6
 tres-passos	58	58
-trindade-do-sul	22	22
+trindade-do-sul	23	23
 triunfo	40	40
 tucunduva	20	20
 tunas	11	11
@@ -484,8 +484,8 @@ vespasiano-correa	6	6
 viadutos	4	4
 viamao	179	179
 vicente-dutra	18	18
-victor-graeff	87	87
-vila-flores	13	13
+victor-graeff	88	88
+vila-flores	14	14
 vila-langaro	4	4
 vila-maria	17	17
 vila-nova-do-sul	22	22

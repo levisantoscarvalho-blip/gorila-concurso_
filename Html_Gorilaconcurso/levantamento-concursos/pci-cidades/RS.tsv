@@ -46,7 +46,7 @@ agudo	Agudo	Prefeitura de Agudo	Vários Cargos	Fundamental / Médio / Superior	5
 agudo	Agudo	MP - Ministério Público - Agudo	Estagiário - Direito	Superior Incompleto	2			2014-12-12	mpe-rs-abre-selecao-de-estagio-em-promotoria-de-agudo	ea
 agudo	Agudo	Promotoria de Justiça de Agudo	Estagiário	Superior Incompleto	1			2013-01-21	mpe-rs-abre-vaga-de-estagio-em-agudo	ea
 agudo	Agudo	Prefeitura de Agudo	Vários Cargos	Fundamental / Médio / Superior	10			2011-03-11	vagas-abertas-para-a-prefeitura-de-agudo-rs	ea
-ajuricaba	Ajuricaba	Prefeitura de Ajuricaba	Servente	Fundamental	0		2026-11-30	2026-12-14	prefeitura-de-ajuricaba-rs-abre-processo-seletivo-para-servente	na
+ajuricaba	Ajuricaba	Prefeitura de Ajuricaba	Servente	Fundamental	0			2026-12-14	prefeitura-de-ajuricaba-rs-abre-processo-seletivo-para-servente	na
 ajuricaba	Ajuricaba	Prefeitura de Ajuricaba	Assistente Social	Superior	0	CR		2026-09-11	prefeitura-de-ajuricaba-rs-abre-processo-seletivo-para-assistente-social	ea
 ajuricaba	Ajuricaba	Prefeitura de Ajuricaba	Monitor Escolar	Fundamental	0	CR		2026-08-07	prefeitura-de-ajuricaba-rs-abre-processo-seletivo-para-monitor-escolar	ea
 ajuricaba	Ajuricaba	Prefeitura de Ajuricaba	Educador Físico	Superior	0			2025-03-20	prefeitura-de-ajuricaba-rs-divulga-edital-de-processo-seletivo-para-educador-fisico	ea
@@ -92,7 +92,7 @@ alecrim	Alecrim	Prefeitura de Alecrim	Vários Cargos	Médio / Superior	12			2016
 alecrim	Alecrim	Prefeitura de Alecrim	Vários Cargos	Fundamental / Superior	7			2015-04-18	prefeitura-de-alecrim-rs-abre-inscricoes-de-concurso-publico	ea
 alecrim	Alecrim	Prefeitura de Alecrim	Vários Cargos	Fundamental / Médio / Superior	0			2011-09-23	prefeitura-de-alecrim-rs-abre-inscricoes-para-concurso-em-todos-os-niveis	ea
 alecrim	Alecrim	Prefeitura de Alecrim	Vários Cargos	Fundamental / Médio / Superior	6			2010-08-27	prefeitura-de-alecrim-rs-abre-6-vagas-de-ate-1842-para-diversos-cargos	ea
-alegrete	Alegrete	UERGS - Universidade Estadual do Rio Grande do Sul	Professor voluntário	Superior	2			2026-11-29	uergs-rs-abre-processo-seletivo-para-professores-voluntarios-em-alegrete	na
+alegrete	Alegrete	UERGS - Universidade Estadual do Rio Grande do Sul	Professor voluntário	Superior	2			2026-11-29	uergs-rs-abre-processo-seletivo-para-professores-voluntarios-em-alegrete	ea
 alegrete	Alegrete	IFFar - Instituto Federal Farroupilha	Professor Substituto	Superior	3			2026-05-28	iffar-rs-abre-vagas-para-professores-substitutos-no-campus-alegrete	ea
 alegrete	Alegrete	UNIPAMPA - Universidade Federal do Pampa	Professor do Magistério Superior	Superior	2			2026-05-21	unipampa-rs-abre-concurso-publico-para-professores-do-magisterio-superior	ea
 alegrete	Alegrete	IFFar - Instituto Federal Farroupilha	Professor Substituto	Superior	1			2026-04-06	iffar-rs-abre-selecao-para-professor-substituto-na-area-de-educacao-especial-em-alegrete	ea
@@ -1229,6 +1229,7 @@ barros-cassal	Barros Cassal	Prefeitura de Barros Cassal	Alfabetizador	Ensino Mé
 barros-cassal	Barros Cassal	Prefeitura de Barros Cassal	Vários Cargos	Fundamental / Médio / Superior	12			2011-01-21	29-vagas-abertas-nos-concurso-publico-da-prefeitura-de-barros-cassal-rs	ea
 benjamin-constant-do-sul	Benjamin Constant do Sul	Prefeitura de Benjamin Constant do Sul	Vários Cargos	Fundamental / Médio / Técnico / Superior	29			2025-10-25	prefeitura-de-benjamin-constant-do-sul-rs-abre-edital-de-concurso-publico-com-diversos-cargos	ea
 benjamin-constant-do-sul	Benjamin Constant do Sul	Prefeitura de Benjamin Constant do Sul	Vários Cargos	Fundamental / Superior	6			2014-08-10	benjamin-constant-do-sul-rs-retifica-e-prorroga-concurso-e-seletiva	ea
+bento-goncalves	Bento Gonçalves	IFRS - Instituto Federal de Educação, Ciência e Tecnologia do Rio Grande do Sul	Professor substituto	Superior	6			2026-12-04	ifrs-rs-abre-processo-seletivo-com-6-vagas-para-professor-substituto-em-bento-goncalves	ea
 bento-goncalves	Bento Gonçalves	IFRS - Instituto Federal de Educação, Ciência e Tecnologia do Rio Grande do Sul	Professor Visitante	Superior	4			2026-06-07	ifrs-abre-processo-seletivo-para-professores-visitantes-em-bento-goncalves	ea
 bento-goncalves	Bento Gonçalves	IFRS - Instituto Federal de Educação, Ciência e Tecnologia do Rio Grande do Sul - Campus Bento Gonçalves	Professor Substituto, Professor Visitante	Superior	13			2026-04-15	ifrs-abre-selecoes-para-professores-substitutos-e-visitantes-em-bento-goncalves	ea
 bento-goncalves	Bento Gonçalves	Prefeitura de Bento Gonçalves	Vários Cargos	Fundamental / Médio / Técnico / Superior	36			2026-01-20	prefeitura-de-bento-goncalves-rs-abre-inscricoes-para-dois-editais-de-concurso-publico	ea
@@ -1428,7 +1429,6 @@ bento-goncalves	Bento Gonçalves	IFRS - Instituto Federal de Educação, Ciênci
 bento-goncalves	Bento Gonçalves	MP - Ministério Público - Bento Gonçalves	Estagiário	Superior Incompleto	0			2013-05-10	comarca-de-bento-goncalves-do-mp-rs-abre-cadastro-de-estagio	ea
 bento-goncalves	Bento Gonçalves	IFRS - Instituto Federal de Educação, Ciência e Tecnologia	Professor	Superior	21			2013-05-06	ifrs-abre-21-vagas-para-professores-do-pronatec-em-bento-goncalves	ea
 bento-goncalves	Bento Gonçalves	IFRS - Instituto Federal de Educação, Ciência e Tecnologia	Professor	Técnico / Superior	34			2013-04-30	ifrs-abre-34-vagas-para-professor-do-pronatec-no-campus-de-bento-goncalves	ea
-bento-goncalves	Bento Gonçalves	IFRS - Instituto Federal de Educação, Ciência e Tecnologia	Professor Substituto	Superior	1			2012-10-16	aberta-vaga-para-professor-de-viticultura-no-ifrs-de-bento-goncalves	ea
 boa-vista-das-missoes	Boa Vista das Missões	Prefeitura de Boa Vista das Missões	Tesoureiro	Ensino Médio	1			2025-07-01	processo-seletivo-para-tesoureiro-e-divulgado-pela-prefeitura-de-boa-vista-das-missoes-rs	ea
 boa-vista-das-missoes	Boa Vista das Missões	Câmara de Boa Vista das Missões	Vigilante e Contabilista	Fundamental / Médio	2			2016-11-20	camara-de-boa-vista-das-missoes-rs-abre-novo-concurso-publico	ea
 boa-vista-das-missoes	Boa Vista das Missões	Prefeitura de Boa Vista das Missões	Vários Cargos	Fundamental / Médio / Superior	36			2014-01-17	prefeitura-de-boa-vista-das-missoes-rs-abre-concurso-com-36-vagas-e-cadastro-reserva	ea
@@ -1495,7 +1495,7 @@ boa-vista-do-incra	Boa Vista do Incra	Prefeitura de Boa Vista do Incra	Vários C
 boa-vista-do-incra	Boa Vista do Incra	Prefeitura de Boa Vista do Incra (COMDICA)	Conselheiro Tutelar	Fundamental	5			2015-06-10	comdica-de-boa-vista-do-incra-rs-retifica-edital-da-selecao-para-conselheiros-tutelares	ea
 boa-vista-do-incra	Boa Vista do Incra	Prefeitura de Boa Vista do Incra	Vários Cargos	Fundamental / Médio / Superior	37			2011-06-28	boa-vista-do-incra-rs-divulga-retificacao-do-concurso-001-2011	ea
 boa-vista-do-incra	Boa Vista do Incra	Prefeitura de Boa Vista do Incra	Vários Cargos	Fundamental / Médio / Superior	25			2008-06-05	prefeitura-de-boa-vista-do-incra-rs-oferece-salarios-de-ate-2231	ea
-boa-vista-do-sul	Boa Vista do Sul	Prefeitura de Boa Vista do Sul	Secretário de Escola	Ensino Médio	1			2026-12-04	prefeitura-de-boa-vista-do-sul-rs-abre-vaga-para-secretario-de-escola	na
+boa-vista-do-sul	Boa Vista do Sul	Prefeitura de Boa Vista do Sul	Secretário de Escola	Ensino Médio	1			2026-12-04	prefeitura-de-boa-vista-do-sul-rs-abre-vaga-para-secretario-de-escola	ea
 boa-vista-do-sul	Boa Vista do Sul	Prefeitura de Boa Vista do Sul	Merendeiro(a), Atendente	Fundamental	0	CR		2026-09-25	prefeitura-de-boa-vista-do-sul-rs-abre-processo-seletivo-para-atendente-e-merendeiro	ea
 boa-vista-do-sul	Boa Vista do Sul	Prefeitura de Boa Vista do Sul	Vários Cargos	Médio / Superior	7			2026-08-10	prefeitura-de-boa-vista-do-sul-rs-abre-processos-seletivos-com-salarios-de-ate-16500	ea
 boa-vista-do-sul	Boa Vista do Sul	Prefeitura de Boa Vista do Sul	Médico Ginecologista, Nutricionista	Superior	2			2026-06-30	prefeitura-de-boa-vista-do-sul-rs-abre-selecao-para-medico-ginecologista-e-nutricionista	ea
@@ -2057,7 +2057,7 @@ cachoeirinha	Cachoeirinha	Prefeitura de Cachoeirinha	Vários Cargos	Fundamental 
 cachoeirinha	Cachoeirinha	Prefeitura de Cachoeirinha	Vários Cargos	Fundamental / Médio / Superior	127			2008-03-07	127-vagas-de-ate-1359-para-a-prefeitura-de-cachoeirinha-rs	ea
 cachoeirinha	Cachoeirinha	Prefeitura de Cachoeirinha	Vários Cargos	Fundamental / Médio / Superior	107			2007-03-30	prefeitura-de-cachoeirinha-rs	ea
 cachoeirinha	Cachoeirinha	Prefeitura de Cachoeirinha	Vários Cargos	Médio / Superior	13				cachoeirinha-rs-tem-processo-seletivo-suspenso	suspenso
-cacique-doble	Cacique Doble	Prefeitura de Cacique Doble	Professor	Médio / Superior	4			2026-12-04	prefeitura-de-cacique-doble-rs-abre-vagas-para-professores-em-diversas-areas-de-atuacao	na
+cacique-doble	Cacique Doble	Prefeitura de Cacique Doble	Professor	Médio / Superior	4			2026-12-04	prefeitura-de-cacique-doble-rs-abre-vagas-para-professores-em-diversas-areas-de-atuacao	ea
 cacique-doble	Cacique Doble	Prefeitura de Cacique Doble	Vários Cargos	Fundamental / Médio / Técnico / Superior	42			2025-12-30	prefeitura-de-cacique-doble-rs-abre-inscricoes-para-edital-de-concurso-publico	ea
 cacique-doble	Cacique Doble	Prefeitura de Cacique Doble	Oficial Administrativo	Ensino Médio	1			2025-11-12	prefeitura-de-cacique-doble-rs-abre-processo-seletivo-para-oficial-administrativo	ea
 cacique-doble	Cacique Doble	Prefeitura de Cacique Doble	Operador de Máquinas e Equipamentos Rodoviários	Fundamental	3			2025-07-31	prefeitura-de-cacique-doble-rs-abre-inscricoes-para-edital-de-processo-seletivo	ea
@@ -3234,7 +3234,7 @@ carlos-gomes	Carlos Gomes	Prefeitura de Carlos Gomes	Vários Cargos	Fundamental 
 carlos-gomes	Carlos Gomes	Câmara de Carlos Gomes	Auxiliar de Serviços Gerais	Fundamental	1			2022-08-19	camara-de-carlos-gomes-rs-abre-processo-seletivo-para-o-cargo-de-auxiliar-de-servicos-gerais	ea
 carlos-gomes	Carlos Gomes	Prefeitura de Carlos Gomes	Vários Cargos	Fundamental / Médio / Superior	16			2015-06-23	prefeitura-de-carlos-gomes-rs-retifica-novamente-concurso-publico	ea
 carlos-gomes	Carlos Gomes	Prefeitura de Carlos Gomes	Vários Cargos	Fundamental / Médio / Superior	10			2012-04-16	carlos-gomes-rs-disponibiliza-postos-de-trabalho-com-salarios-de-ate-8-mil	ea
-casca	Casca	Prefeitura de Casca	Motorista, Operador de Máquinas	Fundamental	2			2026-12-02	prefeitura-de-casca-rs-abre-processos-seletivos-para-motorista-e-operador-de-maquinas-com-salarios-de-ate-3380	na
+casca	Casca	Prefeitura de Casca	Motorista, Operador de Máquinas	Fundamental	2			2026-12-02	prefeitura-de-casca-rs-abre-processos-seletivos-para-motorista-e-operador-de-maquinas-com-salarios-de-ate-3380	ea
 casca	Casca	Prefeitura de Casca	Vários Cargos	Ensino Médio	13			2024-04-16	prefeitura-de-casca-rs-anuncia-13-vagas-em-novo-processo-seletivo	ea
 casca	Casca	MP - Ministério Público - Casca	Estagiário - Direito	Superior Incompleto	1			2024-02-08	mp-rs-processo-seletivo-divulga-oportunidade-no-municipio-de-casca	ea
 casca	Casca	MP - Ministério Público - Casca	Estagiário - Ensino Médio	Médio Incompleto	1			2023-12-08	mp-rs-processo-seletivo-para-estagiarios-de-ensino-medio-e-divulgado-em-casca	ea
@@ -3288,7 +3288,7 @@ catuipe	Catuípe	Câmara de Catuípe	Técnico Legislativo	Ensino Médio	1			2013
 catuipe	Catuípe	Prefeitura de Catuípe	Ag. Com. Saúde e Ag. Comb. Endemias	Fundamental	16			2011-11-04	catuipe-rs-publica-retificacao-i-de-concurso-e-processo-seletivo	ea
 catuipe	Catuípe	Prefeitura de Catuípe	Agente Comunitário de Saúde	Fundamental	12			2009-10-30	12-vagas-de-ate-575-destinadas-a-prefeitura-de-catuipe-rs	ea
 catuipe	Catuípe	Prefeitura de Catuípe	Vários Cargos	Fundamental / Médio / Superior	43			2009-04-17	prefeitura-de-catuipe-rs-oferece-43-vagas	ea
-caxias-do-sul	Caxias do Sul	Prefeitura de Caxias do Sul	Vários Cargos	Médio / Técnico / Superior	24			2026-11-29	prefeitura-de-caxias-do-sul-rs-divulga-editais-de-concurso-publico	na
+caxias-do-sul	Caxias do Sul	Prefeitura de Caxias do Sul	Vários Cargos	Médio / Técnico / Superior	24			2026-11-29	prefeitura-de-caxias-do-sul-rs-divulga-editais-de-concurso-publico	ea
 caxias-do-sul	Caxias do Sul	IFRS - Instituto Federal de Educação, Ciência e Tecnologia do Rio Grande do Sul	Professor visitante	Superior	1			2026-11-08	ifrs-abre-selecao-para-professor-visitante-de-matematica-em-caxias-do-sul	ea
 caxias-do-sul	Caxias do Sul	IPAM - Farmácia do IPAM S.A.	Vários Cargos	Médio / Técnico / Superior	0	CR		2026-10-20	farmacia-do-ipam-rs-publica-edital-de-concurso-publico-para-formacao-de-cadastro-de-reserva	ea
 caxias-do-sul	Caxias do Sul	IPAM - Instituto de Previdência e Assistência Municipal	Vários Cargos	Fundamental / Médio / Técnico / Superior	2			2026-07-02	ipam-de-caxias-do-sul-rs-abre-concurso-publico-com-salarios-de-ate-11-mil	ea
@@ -4712,7 +4712,7 @@ encantado	Encantado	Prefeitura de Encantado	Vários Cargos	Fundamental / Médio 
 encantado	Encantado	Prefeitura de Encantado	Vários Cargos	Fundamental / Médio / Superior	0			2012-03-09	prefeitura-de-encantado-rs-abre-inscricoes-para-processo-seletivo-simplificado	ea
 encantado	Encantado	Prefeitura de Encantado	Ag. Com. Saúde e Ag. Comb. Endemias	Fundamental	31			2010-10-29	prefeitura-de-encantado-rs-disponibiliza-diversas-vagas-para-nivel-fundamental	ea
 encantado	Encantado	Prefeitura de Encantado	Recreacionista	Magistério / Superior	3			2010-01-18	prefeitura-de-encantado-rs-oferece-10-vagas-de-ate-1296	ea
-encruzilhada-do-sul	Encruzilhada do Sul	Prefeitura de Encruzilhada do Sul	Vários Cargos	Fundamental / Superior	0			2026-12-03	prefeitura-de-encruzilhada-do-sul-rs-abre-processo-seletivo-para-cadastro-reserva-em-diversas-areas	na
+encruzilhada-do-sul	Encruzilhada do Sul	Prefeitura de Encruzilhada do Sul	Vários Cargos	Fundamental / Superior	0			2026-12-03	prefeitura-de-encruzilhada-do-sul-rs-abre-processo-seletivo-para-cadastro-reserva-em-diversas-areas	ea
 encruzilhada-do-sul	Encruzilhada do Sul	Prefeitura de Encruzilhada do Sul	Professor de Ensino Fundamental Anos Finais	Superior	0	CR		2026-05-26	prefeitura-de-encruzilhada-do-sul-rs-abre-processo-seletivo-para-professores	ea
 encruzilhada-do-sul	Encruzilhada do Sul	Prefeitura de Encruzilhada do Sul	Operador de Máquinas e Equipamentos Agrorodoviários, Técnico em Informática	Fundamental / Médio / Técnico	1			2026-04-17	prefeitura-de-encruzilhada-do-sul-rs-abre-selecao-para-niveis-fundamental-e-medio	ea
 encruzilhada-do-sul	Encruzilhada do Sul	Prefeitura de Encruzilhada do Sul	Vários Cargos	Médio / Superior	0			2025-08-27	prefeitura-de-encruzilhada-do-sul-rs-abre-inscricoes-para-novo-processo-seletivo	ea
@@ -4795,7 +4795,7 @@ erebango	Erebango	Prefeitura de Erebango	Vários Cargos	Fundamental / Superior	1
 erebango	Erebango	Prefeitura de Erebango	Agente de Combate às Endemias	Fundamental	1			2009-06-05	4-vagas-de-ate-6420-para-a-prefeitura-de-erebango-rs	ea
 erebango	Erebango	Prefeitura de Erebango	Agente Comunitário de Saúde	Fundamental	7			2008-11-28	7-vagas-de-agente-comunitario-da-saude-para-a-prefeitura-de-erebango-rs	ea
 erechim	Erechim	Prefeitura de Erechim	Analista Projetista	Superior	2			2026-12-16	prefeitura-de-erechim-rs-abre-selecao-para-analistas-projetistas-com-nivel-superior	na
-erechim	Erechim	Prefeitura de Erechim	Mecânico, Médico	Fundamental / Superior	4			2026-12-04	prefeitura-de-erechim-rs-abre-selecoes-para-mecanico-e-medico-ginecologista	na
+erechim	Erechim	Prefeitura de Erechim	Mecânico, Médico	Fundamental / Superior	4			2026-12-04	prefeitura-de-erechim-rs-abre-selecoes-para-mecanico-e-medico-ginecologista	ea
 erechim	Erechim	Prefeitura de Erechim	Agente Executivo Especializado	Ensino Médio	2			2026-11-26	prefeitura-de-erechim-rs-abre-selecao-para-cargos-de-nivel-medio-com-salario-superior-a-4-mil	ea
 erechim	Erechim	Prefeitura de Erechim	Médico(a) Clínico Geral	Superior	2			2026-10-15	prefeitura-de-erechim-rs-abre-processo-seletivo-para-medicos-clinico-geral	ea
 erechim	Erechim	Prefeitura de Erechim	Agente de Combate às Endemias	Ensino Médio	2			2026-09-18	prefeitura-de-erechim-rs-abre-processo-seletivo-para-agente-de-combate-as-endemias	ea
@@ -5302,7 +5302,7 @@ eugenio-de-castro	Eugênio de Castro	Prefeitura de Eugênio de Castro	Vários Ca
 eugenio-de-castro	Eugênio de Castro	Prefeitura de Eugênio de Castro	Vários Cargos	Fundamental / Médio / Técnico / Superior	37			2022-12-09	prefeitura-de-eugenio-de-castro-rs-realiza-um-novo-concurso-publico	ea
 eugenio-de-castro	Eugênio de Castro	Prefeitura de Maçambará	Médico Clínico Geral e Fonoaudiólogo	Superior	4			2021-06-21	prefeitura-de-macambara-rs-disponibiliza-um-novo-edital-de-processo-seletivo	ea
 eugenio-de-castro	Eugênio de Castro	Prefeitura de Eugênio de Castro	Doméstica	Fundamental Incompleto	2			2021-01-17	prefeitura-de-eugenio-de-castro-rs-retifica-selecao-com-vagas-para-domestica	ea
-fagundes-varela	Fagundes Varela	Prefeitura de Fagundes Varela	Técnico em Enfermagem	Ensino Técnico	1			2026-11-30	prefeitura-de-fagundes-varela-rs-abre-selecao-para-tecnico-em-enfermagem	na
+fagundes-varela	Fagundes Varela	Prefeitura de Fagundes Varela	Técnico em Enfermagem	Ensino Técnico	1			2026-11-30	prefeitura-de-fagundes-varela-rs-abre-selecao-para-tecnico-em-enfermagem	ea
 fagundes-varela	Fagundes Varela	Prefeitura de Fagundes Varela	Operador de Máquinas	Fundamental	1			2026-06-11	prefeitura-de-fagundes-varela-rs-abre-vaga-em-processo-seletivo-para-operador-de-maquinas	ea
 fagundes-varela	Fagundes Varela	Prefeitura de Fagundes Varela	Vários Cargos	Fundamental / Médio / Técnico / Superior	4			2026-05-09	prefeitura-de-fagundes-varela-rs-abre-concursos-com-salarios-de-ate-11-mil	ea
 fagundes-varela	Fagundes Varela	Prefeitura de Fagundes Varela	Merendeira	Fundamental	1			2026-04-29	prefeitura-de-fagundes-varela-rs-abre-processo-seletivo-para-o-cargo-de-merendeira	ea
@@ -5847,7 +5847,7 @@ floriano-peixoto	Floriano Peixoto	Prefeitura de Floriano Peixoto	Vários Cargos	
 floriano-peixoto	Floriano Peixoto	Prefeitura de Floriano Peixoto	Vários Cargos	Fundamental / Médio / Superior	5			2014-04-23	prefeitura-de-floriano-peixoto-rs-retifica-concurso-01-2014-com-cinco-vagas	ea
 floriano-peixoto	Floriano Peixoto	Prefeitura de Floriano Peixoto	Vários Cargos	Fundamental / Médio / Superior	6			2012-04-13	salarios-de-ate-4-7-mil-sao-oferecidos-pela-prefeitura-de-floriano-peixoto-rs	ea
 floriano-peixoto	Floriano Peixoto	Prefeitura de Floriano Peixoto	Vários Cargos	Fundamental / Médio / Superior	13			2010-01-20	prefeitura-de-floriano-peixoto-rs-oferece-13-vagas	ea
-fontoura-xavier	Fontoura Xavier	Prefeitura de Fontoura Xavier	Agente Administrativo Auxiliar, Agente Comunitário de Saúde	Fundamental / Médio	3			2026-12-03	prefeitura-de-fontoura-xavier-rs-anuncia-editais-de-concurso-publico-e-processo-seletivo	na
+fontoura-xavier	Fontoura Xavier	Prefeitura de Fontoura Xavier	Agente Administrativo Auxiliar, Agente Comunitário de Saúde	Fundamental / Médio	3			2026-12-03	prefeitura-de-fontoura-xavier-rs-anuncia-editais-de-concurso-publico-e-processo-seletivo	ea
 fontoura-xavier	Fontoura Xavier	Prefeitura de Fontoura Xavier	Vários Cargos	Fundamental / Médio / Técnico / Superior	7			2025-09-07	prefeitura-de-fontoura-xavier-rs-divulga-retificacao-de-processo-seletivo	ea
 fontoura-xavier	Fontoura Xavier	Prefeitura de Fontoura Xavier	Vários Cargos	Superior	63			2025-02-11	prefeitura-de-fontoura-xavier-rs-abre-63-vagas-em-processo-seletivo	ea
 fontoura-xavier	Fontoura Xavier	Prefeitura de Fontoura Xavier	Vários Cargos	Fundamental Incompleto / Fundamental / Médio / Superior	6			2023-12-27	prefeitura-de-fontoura-xavier-rs-divulga-dois-novos-editais-de-processo-seletivo-e-concurso-publico	ea
@@ -6451,7 +6451,7 @@ gravatai	Gravataí	Prefeitura de Gravataí (DEMHAB)	Vários Cargos	Médio / Supe
 gravatai	Gravataí	Prefeitura de Gravataí	Vários Cargos	Fundamental / Médio / Superior	175			2010-02-20	175-vagas-de-ate-2248-para-prefeitura-de-gravatai-rs	ea
 gravatai	Gravataí	Prefeitura de Gravataí	Vários Cargos	Fundamental / Médio / Superior	17			2008-03-31	17-vagas-de-ate-2134-para-a-prefeitura-de-gravatai-rs	ea
 gravatai	Gravataí	Prefeitura de Gravataí	Vários Cargos	Fundamental / Médio / Superior	217			2008-02-07	217-ofertas-de-trabalho-na-prefeitura-de-gravatai-rs	ea
-guabiju	Guabiju	Prefeitura de Guabiju	Vários Cargos	Fundamental / Médio / Técnico / Superior	5			2026-11-30	prefeitura-de-guabiju-rs-abre-concurso-publico-com-salarios-de-ate-6483	na
+guabiju	Guabiju	Prefeitura de Guabiju	Vários Cargos	Fundamental / Médio / Técnico / Superior	5			2026-11-30	prefeitura-de-guabiju-rs-abre-concurso-publico-com-salarios-de-ate-6483	ea
 guabiju	Guabiju	Prefeitura de Guabiju	Vários Cargos	Fundamental / Médio / Superior	11			2024-08-12	prefeitura-de-guabiju-rs-divulga-11-vagas-em-novo-concurso-publico	ea
 guabiju	Guabiju	Prefeitura de Guabiju	Vários Cargos	Fundamental / Médio / Superior	6			2022-02-02	prefeitura-de-guabiju-rs-publica-novo-edital-de-concurso-publico	ea
 guabiju	Guabiju	Prefeitura de Guabiju	Vários Cargos	Fundamental / Médio / Superior	3			2017-09-15	em-guabiju-rs-prefeitura-realiza-concurso-publico-com-salario-de-ate-5-mil	ea
@@ -7626,7 +7626,7 @@ itaqui	Itaqui	TJ - Tribunal de Justiça - Itaqui	Conciliador Criminal	Não infor
 itaqui	Itaqui	UNIPAMPA - Universidade Federal do Pampa	Professores	Superior	4			2012-11-13	unipampa-rs-abre-4-vagas-para-professor-em-itaqui-jaguarao-e-sao-borja	ea
 itaqui	Itaqui	Prefeitura de Itaqui	Vários Cargos	Fundamental / Médio / Superior	172			2012-03-02	mais-de-170-vagas-com-salarios-de-ate-2-2-mil-na-prefeitura-de-itaqui-rs	ea
 itaqui	Itaqui	Prefeitura de Itaqui	Professores	Superior	0			2011-02-25	processo-seletivo-para-docentes-em-itaqui-rs	ea
-itati	Itati	Prefeitura de Itati	Vários Cargos	Fundamental / Médio / Superior	0	CR		2026-12-04	prefeitura-de-itati-rs-abre-selecao-para-cadastro-reserva-em-diversos-niveis	na
+itati	Itati	Prefeitura de Itati	Vários Cargos	Fundamental / Médio / Superior	0	CR		2026-12-04	prefeitura-de-itati-rs-abre-selecao-para-cadastro-reserva-em-diversos-niveis	ea
 itati	Itati	Prefeitura de Itati	Vários Cargos	Fundamental / Médio / Superior	81			2011-11-01	81-vagas-e-salarios-de-ate-6-5-mil-em-itati-rs	ea
 itatiba-do-sul	Itatiba do Sul	Prefeitura de Itatiba do Sul	Vários Cargos	Fundamental / Médio / Técnico / Superior	21			2025-10-31	prefeitura-de-itatiba-do-sul-rs-publica-retificacao-de-concurso-publico	ea
 itatiba-do-sul	Itatiba do Sul	Prefeitura de Itatiba do Sul	Vários Cargos	Fundamental / Médio	5			2015-08-09	prefeitura-de-itatiba-do-sul-rs-abre-inscricoes-para-concurso-publico	ea
@@ -8376,7 +8376,7 @@ manoel-viana	Manoel Viana	Prefeitura de Manoel Viana	Vários Cargos	Fundamental 
 manoel-viana	Manoel Viana	Prefeitura de Manoel Viana	Vários Cargos	Fundamental / Médio / Superior	19			2010-12-17	19-vagas-para-varios-cargos-abertas-na-prefeitura-de-manoel-viana-rs	ea
 manoel-viana	Manoel Viana	Prefeitura de Manoel Viana	Vários Cargos	Fundamental / Médio / Superior	2				prefeitura-de-manoel-viana-rs-suspende-processo-seletivo-com-salarios-de-ate-7-mil	suspenso
 manoel-viana	Manoel Viana	Câmara de Manoel Viana	Procurador Jurídico	Superior	1				camara-de-manoel-viana-rs-tem-concurso-suspenso	suspenso
-maquine	Maquiné	Prefeitura de Maquiné	Monitor Escolar	Fundamental	0	CR	2026-11-30	2026-12-04	prefeitura-de-maquine-rs-abre-selecao-para-monitor-escolar	na
+maquine	Maquiné	Prefeitura de Maquiné	Monitor Escolar	Fundamental	0	CR		2026-12-04	prefeitura-de-maquine-rs-abre-selecao-para-monitor-escolar	ea
 maquine	Maquiné	Prefeitura de Maquiné	Auxiliar de Serviços Gerais	Fundamental	0	CR		2026-10-30	prefeitura-de-maquine-rs-abre-selecao-para-auxiliar-de-servicos-gerais	ea
 maquine	Maquiné	Prefeitura de Maquiné	Professor de Educação Física	Superior	0	CR		2026-10-19	prefeitura-de-maquine-rs-abre-processo-seletivo-para-professor-de-educacao-fisica	ea
 maquine	Maquiné	Prefeitura de Maquiné	Visitador Primeira Infância Melhor - PIM	Ensino Médio	0	CR		2026-10-09	prefeitura-de-maquine-rs-abre-selecao-para-visitador-do-pim	ea
@@ -8850,7 +8850,7 @@ monte-belo-do-sul	Monte Belo do Sul	Prefeitura de Monte Belo do Sul	Vários Carg
 monte-belo-do-sul	Monte Belo do Sul	Prefeitura de Monte Belo do Sul	Vários Cargos	Fundamental / Médio / Superior	0			2011-09-08	prorrogadas-as-inscricoes-do-edital-n-01-2011-de-monte-belo-do-sul-rs	ea
 monte-belo-do-sul	Monte Belo do Sul	Prefeitura de Monte Belo do Sul	Vários Cargos	Fundamental / Médio / Superior	10			2011-02-04	prefeitura-de-monte-belo-do-sul-rs-prorroga-prazo-de-inscricoes	ea
 monte-belo-do-sul	Monte Belo do Sul	Prefeitura de Monte Belo do Sul	Vários Cargos	Fundamental / Médio / Superior	24			2009-03-18	prefeitura-de-monte-belo-do-sul-rs-oferece-24-vagas	ea
-montenegro	Montenegro	Prefeitura de Montenegro	Vários Cargos	Fundamental / Médio / Técnico / Superior	84			2026-11-12	prefeitura-de-montenegro-rs-abre-concurso-publico-com-salarios-de-ate-9848	ea
+montenegro	Montenegro	Prefeitura de Montenegro	Vários Cargos	Fundamental / Médio / Técnico / Superior	84			2026-11-13	prefeitura-de-montenegro-rs-abre-concurso-publico-com-vagas-para-diversos-cargos-e-cadastro-reserva	ea
 montenegro	Montenegro	Prefeitura de Montenegro	Fonoaudiólogo	Superior	1			2026-09-25	prefeitura-de-montenegro-rs-abre-vaga-para-fonoaudiologo	ea
 montenegro	Montenegro	Prefeitura de Montenegro	Vários Cargos	Médio / Superior	66			2025-10-02	prefeitura-de-montenegro-rs-publica-concurso-publico-com-66-vagas	ea
 montenegro	Montenegro	UERGS - Universidade Estadual do Rio Grande do Sul	Professor Substituto	Superior	1			2024-04-11	uergs-divulga-novo-processo-seletivo-em-montenegro-rs	ea
@@ -9446,7 +9446,7 @@ nova-roma-do-sul	Nova Roma do Sul	Prefeitura de Nova Roma do Sul	Vários Cargos	
 nova-roma-do-sul	Nova Roma do Sul	Prefeitura de Nova Roma do Sul	Vários Cargos	Fundamental / Médio / Superior	10			2013-03-11	prefeitura-de-nova-roma-do-sul-rs-abre-inscricoes-para-diversos-cargos	ea
 nova-roma-do-sul	Nova Roma do Sul	Prefeitura de Nova Roma do Sul	Vários Cargos	Fundamental / Médio / Superior	19			2012-03-20	nova-roma-do-sul-rs-publica-retificacao-i-do-edital-001-2012	ea
 nova-roma-do-sul	Nova Roma do Sul	Prefeitura de Nova Roma do Sul	Vários Cargos	Fundamental / Médio / Superior	20			2010-01-25	prefeitura-de-nova-roma-do-sul-rs-oferece-20-vagas-de-ate-6893	ea
-nova-santa-rita	Nova Santa Rita	Prefeitura de Nova Santa Rita	Monitor Social	Ensino Médio	2			2026-12-04	prefeitura-de-nova-santa-rita-rs-abre-selecao-para-monitor-social	na
+nova-santa-rita	Nova Santa Rita	Prefeitura de Nova Santa Rita	Monitor Social	Ensino Médio	2			2026-12-04	prefeitura-de-nova-santa-rita-rs-abre-selecao-para-monitor-social	ea
 nova-santa-rita	Nova Santa Rita	Prefeitura de Nova Santa Rita	Vários Cargos	Fundamental / Médio / Técnico / Superior	8			2026-08-17	prefeitura-de-nova-santa-rita-rs-lanca-concurso-publico-com-salarios-ate-4587	ea
 nova-santa-rita	Nova Santa Rita	IMAS - Instituto Municipal de Assistência ao Servidor de Nova Santa Rita	Vários Cargos	Médio / Técnico / Superior	3			2024-10-17	imas-de-nova-santa-rita-rs-divulga-tres-vagas-em-novo-concurso-publico	ea
 nova-santa-rita	Nova Santa Rita	Câmara de Nova Santa Rita	Assistente Administrativo e Técnico em Informática	Médio / Técnico	2			2023-12-18	camara-de-nova-santa-rita-rs-anuncia-novo-concurso-publico	ea
@@ -9544,7 +9544,7 @@ novo-cabrais	Novo Cabrais	Prefeitura de Novo Cabrais (CMDCA)	Conselheiro Tutelar
 novo-cabrais	Novo Cabrais	Prefeitura de Novo Cabrais	Vários Cargos	Fundamental / Médio / Superior	14			2012-04-07	salarios-de-ate-8-mil-em-concurso-da-prefeitura-de-novo-cabrais-rs	ea
 novo-cabrais	Novo Cabrais	Prefeitura de Novo Cabrais	Vários Cargos	Fundamental / Médio	4			2012-03-29	prefeitura-de-novo-cabrais-rs-abre-vagas-temporarias	ea
 novo-cabrais	Novo Cabrais	Prefeitura de Novo Cabrais	Vários Cargos	Fundamental / Médio / Superior	21			2010-03-26	21-vagas-de-varios-niveis-para-a-prefeitura-de-novo-cabrais-rs	ea
-novo-hamburgo	Novo Hamburgo	Fundação Escola Técnica Liberato Salzano Vieira da Cunha	Vários Cargos	Médio / Superior	34			2026-12-08	fundacao-escola-tecnica-liberato-salzano-vieira-da-cunha-rs-abre-concurso-publico-para-diversos-cargos	na
+novo-hamburgo	Novo Hamburgo	Fundação Escola Técnica Liberato Salzano Vieira da Cunha	Vários Cargos	Médio / Superior	34			2026-12-18	fundacao-liberato-salzano-rs-abre-concurso-com-salarios-de-ate-10370	na
 novo-hamburgo	Novo Hamburgo	COMUR - Companhia Municipal de Urbanismo	Servente de Limpeza e Copa, Servente de Obras e Manutenção	Fundamental	30			2026-07-29	comur-novo-hamburgo-rs-abre-processo-seletivo-com-30-vagas-para-serventes	ea
 novo-hamburgo	Novo Hamburgo	Prefeitura de Novo Hamburgo	Vários Cargos	Médio / Técnico / Superior	41			2026-07-28	prefeitura-de-novo-hamburgo-rs-divulga-retificacao-de-concurso-publico	ea
 novo-hamburgo	Novo Hamburgo	FENAC - Feiras e Empreendimentos Turísticos	Vários Cargos	Fundamental / Médio / Técnico / Superior	3			2026-04-25	fenac-de-novo-hamburgo-rs-abre-concurso-publico-com-salarios-de-ate-14-5-mil	ea
@@ -9767,7 +9767,7 @@ novo-tiradentes	Novo Tiradentes	Prefeitura de Novo Tiradentes	Vários Cargos	Fun
 novo-tiradentes	Novo Tiradentes	Prefeitura de Novo Tiradentes	Vários Cargos	Fundamental / Médio / Superior	30			2013-11-14	prefeitura-de-novo-tiradentes-rs-realiza-concurso-para-diversos-cargos	ea
 novo-tiradentes	Novo Tiradentes	Prefeitura de Novo Tiradentes	Artesão	Ensino Médio	1			2013-11-08	prefeitura-de-novo-tiradentes-rs-abre-processo-seletivo-para-artesao	ea
 novo-tiradentes	Novo Tiradentes	Prefeitura de Novo Tiradentes	Vários Cargos	Fundamental / Médio / Superior	16			2008-02-18	em-novo-tiradentes-rs-salarios-ate-9345	ea
-novo-xingu	Novo Xingu	Prefeitura de Novo Xingu	Vários Cargos	Fundamental / Médio / Técnico / Superior	12			2026-11-30	prefeitura-de-novo-xingu-rs-abre-concurso-publico-com-salarios-de-ate-8797	na
+novo-xingu	Novo Xingu	Prefeitura de Novo Xingu	Vários Cargos	Fundamental / Médio / Técnico / Superior	12			2026-11-30	prefeitura-de-novo-xingu-rs-abre-concurso-publico-com-salarios-de-ate-8797	ea
 novo-xingu	Novo Xingu	Prefeitura de Novo Xingu	Vários Cargos	Fundamental Incompleto / Médio / Técnico / Superior	9			2023-04-04	prefeitura-de-novo-xingu-rs-realiza-concurso-publico-com-salarios-de-ate-9-5-mil	ea
 novo-xingu	Novo Xingu	Prefeitura de Novo Xingu	Vários Cargos	Fundamental / Médio / Superior	18			2019-11-26	concurso-publico-e-promovido-pela-prefeitura-de-novo-xingu-rs	ea
 novo-xingu	Novo Xingu	Prefeitura de Novo Xingu	Vários Cargos	Fundamental / Médio / Superior	22			2014-06-05	prefeitura-de-novo-xingu-rs-abre-22-vagas-imediatas-e-forma-cadastro-reserva	ea
@@ -10721,6 +10721,7 @@ pejucara	Pejuçara	Prefeitura de Pejuçara	Contador	Superior	1			2022-07-22	pref
 pejucara	Pejuçara	Prefeitura de Pejuçara	Vários Cargos	Fundamental / Médio / Superior	49			2015-02-09	prefeitura-de-pejucara-rs-retifica-edital-de-concurso	ea
 pejucara	Pejuçara	Prefeitura de Pejuçara	Vários Cargos	Fundamental / Médio / Superior	27			2012-01-15	pejucara-rs-oferece-salarios-de-ate-5-9-mil	ea
 pejucara	Pejuçara	Prefeitura de Pejuçara	Vários Cargos	Alfabetizado / Fundamental / Médio / Magistério / Superior	32				edital-de-concurso-publico-e-suspenso-pela-prefeitura-de-pejucara-rs	suspenso
+pelotas	Pelotas	IFSul - Instituto Federal de Educação, Ciência e Tecnologia Sul-rio-grandense	Professor substituto	Superior	1			2026-12-07	ifsul-rs-abre-processo-seletivo-para-professor-substituto-com-salario-de-ate-8340	na
 pelotas	Pelotas	Prefeitura de Pelotas	Mecânico	Fundamental	0	CR		2026-11-24	prefeitura-de-pelotas-rs-abre-processo-seletivo-para-o-cargo-de-mecanico	ea
 pelotas	Pelotas	Prefeitura de Pelotas	Médico	Superior	2			2026-11-13	prefeitura-de-pelotas-rs-abre-processos-seletivos-para-medicos	ea
 pelotas	Pelotas	UFPel - Universidade Federal de Pelotas	Professor do Magistério Superior	Superior	32			2026-10-04	ufpel-rs-abre-concurso-publico-para-o-cargo-de-professor-do-magisterio-superior	ea
@@ -10920,7 +10921,6 @@ pelotas	Pelotas	SANEP - Serviço Autônomo de Saneamento de Pelotas	Analista Té
 pelotas	Pelotas	MP - Ministério Público - Pelotas	Estagiário - Direito	Superior Incompleto	1			2022-07-06	mp-rs-processo-seletivo-e-promovido-na-comarca-de-pelotas	ea
 pelotas	Pelotas	Prefeitura de Pelotas	Vários Cargos	Fundamental / Médio / Técnico / Superior	80			2022-06-21	prefeitura-de-pelotas-rs-realiza-tres-novos-processos-seletivos	ea
 pelotas	Pelotas	IF Sul-rio-grandense - Pelotas	Professor Substituto	Superior	1			2022-06-21	if-sul-rio-grandense-promove-processo-seletivo-na-cidade-de-pelotas	ea
-pelotas	Pelotas	MP - Ministério Público - Pelotas	Estagiário - Direito	Superior Incompleto	2			2022-06-08	processo-seletivo-e-promovido-pelo-mp-rs-na-cidade-de-pelotas	ea
 picada-cafe	Picada Café	Prefeitura de Picada Café	Vários Cargos	Fundamental / Médio / Técnico / Superior	0			2025-11-09	prefeitura-de-picada-cafe-rs-abre-concurso-publico-com-diversas-oportunidades	ea
 picada-cafe	Picada Café	Prefeitura de Picada Café	Atendente da Educação em Tempo Integral	Ensino Médio	0			2025-05-21	prefeitura-de-picada-cafe-rs-abre-processo-seletivo-para-atendente-da-educacao	ea
 picada-cafe	Picada Café	Prefeitura de Picada Café	Vários Cargos	Fundamental / Médio / Superior	43			2024-02-07	prefeitura-de-picada-cafe-rs-divulga-43-vagas-em-novo-concurso-publico	ea
@@ -11223,8 +11223,8 @@ portao	Portão	Prefeitura de Portão	Vários Cargos	Fundamental / Médio / Super
 portao	Portão	Prefeitura de Portão	Agente de Endemias	Fundamental	1			2009-01-28	1-vaga-para-a-prefeitura-de-portao-rs	ea
 portao	Portão	Prefeitura de Portão	Médicos	Superior	6			2008-07-14	26-vagas-para-a-prefeitura-de-portao-rs	ea
 porto-alegre	Porto Alegre	Prefeitura de Porto Alegre	Vários Cargos	Superior	37			2026-12-14	prefeitura-de-porto-alegre-rs-abre-selecao-para-programa-de-residencia-tecnico-superior	na
-porto-alegre	Porto Alegre	GHC - Grupo Hospitalar Conceição	Vários Cargos	Fundamental / Técnico / Superior	0	CR		2026-12-04	grupo-hospitalar-conceicao-rs-abre-concurso-para-cadastro-de-reserva-em-diversas-areas	na
-porto-alegre	Porto Alegre	IFRS - Instituto Federal de Educação, Ciência e Tecnologia do Rio Grande do Sul	Professor substituto	Superior	2			2026-12-02	ifrs-rs-abre-selecao-para-professores-substitutos-no-campus-porto-alegre	na
+porto-alegre	Porto Alegre	GHC - Grupo Hospitalar Conceição	Vários Cargos	Fundamental / Técnico / Superior	0	CR		2026-12-04	grupo-hospitalar-conceicao-rs-abre-concurso-para-cadastro-de-reserva-em-diversas-areas	ea
+porto-alegre	Porto Alegre	IFRS - Instituto Federal de Educação, Ciência e Tecnologia do Rio Grande do Sul	Professor substituto	Superior	2			2026-12-02	ifrs-rs-abre-selecao-para-professores-substitutos-no-campus-porto-alegre	ea
 porto-alegre	Porto Alegre	TRT 4 - Tribunal Regional do Trabalho da 4ª Região	Analista Judiciário, Técnico Judiciário	Superior	0	CR		2026-11-25	trt4-rs-abre-concurso-publico-para-analistas-e-tecnicos-judiciarios	ea
 porto-alegre	Porto Alegre	HCPA - Hospital de Clínicas de Porto Alegre	Vários Cargos	Médio / Superior	0	CR		2026-11-11	hospital-de-clinicas-de-porto-alegre-rs-abre-selecoes-para-diversos-cargos	ea
 porto-alegre	Porto Alegre	HCPA - Hospital de Clínicas de Porto Alegre	Médico I	Superior	0	CR		2026-11-05	hcpa-rs-abre-processo-seletivo-para-medicos	ea
@@ -12333,7 +12333,7 @@ santa-clara-do-sul	Santa Clara do Sul	Prefeitura de Santa Clara do Sul	Vários C
 santa-clara-do-sul	Santa Clara do Sul	Prefeitura de Santa Clara do Sul	Vários Cargos	Fundamental / Médio / Superior	7			2012-01-24	santa-clara-do-sul-rs-oferece-salarios-de-ate-2-mil-em-concurso-publico	ea
 santa-clara-do-sul	Santa Clara do Sul	Prefeitura de Santa Clara do Sul	Vários Cargos	Fundamental / Superior	7			2011-12-02	vagas-de-niveis-fundamental-e-superior-na-prefeitura-de-santa-clara-do-sul-rs	ea
 santa-clara-do-sul	Santa Clara do Sul	Prefeitura de Santa Clara do Sul	Auxiliar Administrativo	Ensino Médio	1			2010-04-15	prefeitura-de-santa-clara-do-sul-rs-abre-vagas-para-nivel-fundamental-e-medio	ea
-santa-cruz-do-sul	Santa Cruz do Sul	Prefeitura de Santa Cruz do Sul	Enfermeiro	Superior	0			2026-12-03	prefeitura-de-santa-cruz-do-sul-rs-abre-selecao-para-enfermeiros-com-remuneracao-de-10648	na
+santa-cruz-do-sul	Santa Cruz do Sul	Prefeitura de Santa Cruz do Sul	Enfermeiro	Superior	0			2026-12-03	prefeitura-de-santa-cruz-do-sul-rs-abre-selecao-para-enfermeiros-com-remuneracao-de-10648	ea
 santa-cruz-do-sul	Santa Cruz do Sul	Prefeitura de Santa Cruz do Sul	Instalador Hidráulico, Técnico de Estradas e Topografia	Médio / Técnico	2			2026-10-16	prefeitura-de-santa-cruz-do-sul-rs-abre-selecoes-para-instalador-hidraulico-e-tecnico-de-estradas-e-topografia	ea
 santa-cruz-do-sul	Santa Cruz do Sul	Prefeitura de Santa Cruz do Sul	Professor dos Anos Finais do Ensino Fundamental	Superior	1			2026-08-18	prefeitura-de-santa-cruz-do-sul-rs-abre-selecao-para-professor-de-informatica	ea
 santa-cruz-do-sul	Santa Cruz do Sul	Prefeitura de Santa Cruz do Sul	Educador Social	Ensino Médio	0	CR		2026-07-16	prefeitura-de-santa-cruz-do-sul-rs-abre-processo-seletivo-para-educador-social	ea
@@ -13009,6 +13009,7 @@ santana-da-boa-vista	Santana da Boa Vista	Prefeitura de Santana da Boa Vista	Vá
 santana-da-boa-vista	Santana da Boa Vista	Prefeitura de Santana da Boa Vista	Agente Comunitário de Saúde	Fundamental	6			2015-02-22	prefeitura-de-santana-da-boa-vista-rs-realiza-processo-seletivo	ea
 santana-da-boa-vista	Santana da Boa Vista	Prefeitura de Santana da Boa Vista	Vários Cargos	Fundamental / Médio / Superior	32			2012-09-11	32-vagas-com-salarios-de-ate-2-mil-na-prefeitura-de-santana-da-boa-vista-rs	ea
 santana-da-boa-vista	Santana da Boa Vista	Prefeitura de Santana da Boa Vista	Vários Cargos	Fundamental / Médio / Superior	72			2011-04-08	72-vagas-para-diversos-niveis-na-prefeitura-de-santana-da-boa-vista-rs	ea
+santana-do-livramento	Santana do Livramento	Unipampa - Universidade Federal do Pampa	Professor Substituto	Superior	1			2027-01-06	unipampa-rs-abre-selecao-para-professor-substituto-em-santana-do-livramento	na
 santana-do-livramento	Santana do Livramento	IFSul - Instituto Federal de Educação, Ciência e Tecnologia Sul-rio-grandense	Professor Substituto	Superior	1			2026-10-23	ifsul-rs-abre-processo-seletivo-para-professor-substituto-em-santana-do-livramento	ea
 santana-do-livramento	Santana do Livramento	IFSul - Instituto Federal de Educação, Ciência e Tecnologia Sul-rio-grandense	Professor Substituto	Superior	1			2026-05-30	ifsul-rs-abre-processo-seletivo-para-professor-substituto-de-geografia-em-santana-do-livramento	ea
 santana-do-livramento	Santana do Livramento	IFSul - Instituto Federal de Educação, Ciência e Tecnologia Sul-rio-grandense	Professor Substituto	Superior	1			2026-05-11	ifsul-rs-abre-processo-seletivo-para-professor-substituto-de-historia-no-campus-santana-do-livramento	ea
@@ -13334,7 +13335,7 @@ santo-angelo	Santo Ângelo	Prefeitura de Santo Ângelo	Ag. Munic. de Fiscalizaç
 santo-angelo	Santo Ângelo	Prefeitura de Santo Ângelo	Vários Cargos	Fundamental / Médio / Superior	75			2011-01-18	75-vagas-abertas-em-concurso-publico-da-prefeitura-de-santo-angelo-rs	ea
 santo-angelo	Santo Ângelo	Prefeitura de Santo Ângelo	Vários Cargos	Fundamental / Médio / Superior	0			2010-01-15	vagas-de-ate-1422-destinadas-a-prefeitura-de-santo-angelo-rs	ea
 santo-antonio-da-patrulha	Santo Antônio da Patrulha	Prefeitura de Santo Antônio da Patrulha	Professor, Supervisor Educacional Escolar	Superior	0			2026-12-11	prefeitura-de-santo-antonio-da-patrulha-rs-abre-selecao-para-cadastro-reserva-na-educacao	na
-santo-antonio-da-patrulha	Santo Antônio da Patrulha	Prefeitura de Santo Antônio da Patrulha	Cuidador social	Médio / Superior	0			2026-12-04	prefeitura-de-santo-antonio-da-patrulha-rs-abre-selecao-para-o-cargo-de-cuidador-social	na
+santo-antonio-da-patrulha	Santo Antônio da Patrulha	Prefeitura de Santo Antônio da Patrulha	Cuidador social	Médio / Superior	0			2026-12-04	prefeitura-de-santo-antonio-da-patrulha-rs-abre-selecao-para-o-cargo-de-cuidador-social	ea
 santo-antonio-da-patrulha	Santo Antônio da Patrulha	Prefeitura de Santo Antônio da Patrulha	Vários Cargos	Médio / Superior	0	CR		2026-11-13	prefeitura-de-santo-antonio-da-patrulha-rs-divulga-processo-seletivo-para-instrutores-educacionais	ea
 santo-antonio-da-patrulha	Santo Antônio da Patrulha	Prefeitura de Santo Antônio da Patrulha	Atendente de Farmácia	Médio / Técnico	1			2026-10-09	prefeitura-de-santo-antonio-da-patrulha-rs-abre-vaga-para-atendente-de-farmacia	ea
 santo-antonio-da-patrulha	Santo Antônio da Patrulha	Prefeitura de Santo Antônio da Patrulha	Cuidador Social, Professor Área 2	Superior	0	CR		2026-09-28	prefeitura-de-santo-antonio-da-patrulha-rs-abre-vagas-para-cuidador-social-e-professor-de-geografia	ea
@@ -14069,8 +14070,8 @@ sao-jose-do-hortencio	São José do Hortêncio	Prefeitura de São José do Hort�
 sao-jose-do-hortencio	São José do Hortêncio	Prefeitura de São José do Hortêncio	Vários Cargos	Fundamental / Médio / Superior	9			2011-05-09	vagas-com-salario-de-ate-3003-na-prefeitura-de-sao-jose-do-hortencio-rs	ea
 sao-jose-do-hortencio	São José do Hortêncio	Prefeitura de São José do Hortêncio	Médicos e Procurador	Superior	2			2009-05-27	4-vagas-para-a-prefeitura-de-sao-jose-do-hortencio-rs	ea
 sao-jose-do-inhacora	São José do Inhacorá	Prefeitura de São José do Inhacorá	Agente Educacional, Professor	Médio / Superior	0			2026-12-07	prefeitura-de-sao-jose-do-inhacora-rs-abre-selecao-para-cadastro-de-reserva-na-educacao	na
-sao-jose-do-inhacora	São José do Inhacorá	Prefeitura de São José do Inhacorá	Agente Comunitário de Saúde, Agente de Combate às Endemias	Ensino Médio	0			2026-11-30	prefeitura-de-sao-jose-do-inhacora-rs-abre-selecao-para-agente-de-saude-e-de-endemias	na
-sao-jose-do-inhacora	São José do Inhacorá	Prefeitura de São José do Inhacorá	Vários Cargos	Fundamental / Médio / Superior	22			2026-11-30	prefeitura-de-sao-jose-do-inhacora-rs-abre-concurso-para-diversos-niveis-de-escolaridade	na
+sao-jose-do-inhacora	São José do Inhacorá	Prefeitura de São José do Inhacorá	Agente Comunitário de Saúde, Agente de Combate às Endemias	Ensino Médio	0			2026-11-30	prefeitura-de-sao-jose-do-inhacora-rs-abre-selecao-para-agente-de-saude-e-de-endemias	ea
+sao-jose-do-inhacora	São José do Inhacorá	Prefeitura de São José do Inhacorá	Vários Cargos	Fundamental / Médio / Superior	22			2026-11-30	prefeitura-de-sao-jose-do-inhacora-rs-abre-concurso-para-diversos-niveis-de-escolaridade	ea
 sao-jose-do-inhacora	São José do Inhacorá	Prefeitura de São José do Inhacorá	Agente Educacional, Monitor de Escola, Professor	Médio / Superior	0	CR		2026-09-08	prefeitura-de-sao-jose-do-inhacora-rs-abre-processo-seletivo-para-formacao-de-cadastro-de-reserva	ea
 sao-jose-do-inhacora	São José do Inhacorá	Prefeitura de São José do Inhacorá	Agente Educacional, Professor de Matemática	Médio / Superior	0	CR		2026-08-10	prefeitura-de-sao-jose-do-inhacora-rs-abre-selecao-para-agente-educacional-e-professor-de-matematica	ea
 sao-jose-do-inhacora	São José do Inhacorá	Prefeitura de São José do Inhacorá	Merendeira, Operário	Fundamental	4			2026-06-22	prefeitura-de-sao-jose-do-inhacora-rs-abre-selecao-para-operario-e-merendeira	ea
@@ -14437,7 +14438,7 @@ sao-marcos	São Marcos	Prefeitura de São Marcos	Professores	Superior	4			2009-0
 sao-marcos	São Marcos	Prefeitura de São Marcos	Cozinheira e Servente	Fundamental	2			2009-02-02	3-vagas-para-a-prefeitura-de-sao-marcos-rs	ea
 sao-marcos	São Marcos	Prefeitura de São Marcos	Fiscal Ambiental	Ensino Médio	1			2007-05-17	prefeitura-de-sao-marcos-rs-oferece-vaga-para-fiscal-ambiental	ea
 sao-marcos	São Marcos	Prefeitura de São Marcos	Vários Cargos	Fundamental Incompleto / Fundamental / Médio / Superior	2				atencao-prefeitura-de-sao-marcos-rs-tem-concursos-publicos-suspensos	suspenso
-sao-martinho	São Martinho	Prefeitura de São Martinho	Operário	Fundamental	0	CR		2026-11-30	prefeitura-de-sao-martinho-rs-abre-processo-seletivo-para-cargo-de-operario	na
+sao-martinho	São Martinho	Prefeitura de São Martinho	Operário	Fundamental	0	CR		2026-11-30	prefeitura-de-sao-martinho-rs-abre-processo-seletivo-para-cargo-de-operario	ea
 sao-martinho	São Martinho	Prefeitura de São Martinho	Monitor de Escola	Ensino Médio	0			2026-11-13	prefeitura-de-sao-martinho-rs-abre-selecao-para-monitor-de-escola	ea
 sao-martinho	São Martinho	Prefeitura de São Martinho	Vários Cargos	Fundamental / Médio / Técnico / Superior	25			2026-05-18	prefeitura-de-sao-martinho-rs-abre-concurso-publico-com-salarios-de-ate-12-9-mil	ea
 sao-martinho	São Martinho	Prefeitura de São Martinho	Auxiliar de Ensino	Ensino Médio	0	CR		2026-03-09	prefeitura-de-sao-martinho-rs-abre-processo-seletivo-para-auxiliar-de-ensino	ea
@@ -15029,7 +15030,7 @@ sapiranga	Sapiranga	Prefeitura de Sapiranga	Ag. Com. Saúde e Ag. Comb. Endemias
 sapiranga	Sapiranga	Prefeitura de Sapiranga	Professores	Superior	0			2011-12-07	oportunidade-para-professores-na-prefeitura-de-sapiranga-rs	ea
 sapiranga	Sapiranga	Prefeitura de Sapiranga	Vários Cargos	Fundamental / Médio / Superior	41			2010-02-04	54-vagas-de-ate-2030-para-prefeitura-de-sapiranga-rs	ea
 sapiranga	Sapiranga	Prefeitura de Sapiranga	Vários Cargos	Fundamental / Médio / Superior	25			2007-05-30	oportunidades-em-sapiranga-rs-para-varios-cargos	ea
-sapucaia-do-sul	Sapucaia do Sul	FHGV - Fundação Hospitalar Getúlio Vargas	Médico	Superior	0			2026-12-04	fundacao-hospitalar-getulio-vargas-rs-abre-processo-seletivo-para-medicos	na
+sapucaia-do-sul	Sapucaia do Sul	FHGV - Fundação Hospitalar Getúlio Vargas	Médico	Superior	0			2026-12-04	fundacao-hospitalar-getulio-vargas-rs-abre-processo-seletivo-para-medicos	ea
 sapucaia-do-sul	Sapucaia do Sul	Prefeitura de Sapucaia do Sul	Vários Cargos	Médio / Superior	0	CR		2026-07-14	prefeitura-de-sapucaia-do-sul-rs-abre-selecao-para-cadastro-de-reserva-na-educacao	ea
 sapucaia-do-sul	Sapucaia do Sul	IFSul - Instituto Federal de Educação, Ciência e Tecnologia Sul-rio-grandense	Professor Substituto	Superior	3			2026-06-01	ifsul-rs-abre-processo-seletivo-para-professores-substitutos-em-sapucaia-do-sul	ea
 sapucaia-do-sul	Sapucaia do Sul	IFSul - Instituto Federal de Educação, Ciência e Tecnologia Sul-rio-grandense	Professor Substituto	Superior	1			2026-05-27	ifsul-rs-abre-processo-seletivo-para-professor-substituto-de-geografia-em-sapucaia-do-sul	ea
@@ -15983,7 +15984,7 @@ teutonia	Teutônia	TJ - Tribunal de Justiça - Teutônia	Conciliador e Juiz Leig
 teutonia	Teutônia	Promotoria de Justiça de Teutônia	Estagiário	Superior Incompleto	1			2012-12-06	promotoria-de-teutonia-rs-abre-vaga-para-estagio-em-direito	ea
 teutonia	Teutônia	Prefeitura de Teutônia	Agente Comunitário de Saúde	Fundamental	4			2012-02-14	37-vagas-e-salarios-de-ate-9-7-mil-na-prefeitura-de-teutonia-rs	ea
 teutonia	Teutônia	Prefeitura de Teutônia	Tesoureiro	Ensino Médio	1			2010-06-09	14-vagas-de-ate-7032-para-prefeitura-de-teutonia-rs	ea
-tio-hugo	Tio Hugo	Prefeitura de Tio Hugo	Tesoureiro	Superior	1		2026-11-30	2026-12-22	prefeitura-de-tio-hugo-rs-abre-concurso-publico-para-o-cargo-de-tesoureiro	na
+tio-hugo	Tio Hugo	Prefeitura de Tio Hugo	Tesoureiro	Superior	1			2026-12-22	prefeitura-de-tio-hugo-rs-abre-concurso-publico-para-o-cargo-de-tesoureiro	na
 tio-hugo	Tio Hugo	Prefeitura de Tio Hugo	Vários Cargos	Fundamental / Médio / Técnico / Superior	66			2026-11-16	prefeitura-de-tio-hugo-rs-abre-concurso-com-vagas-imediatas-e-cadastro-de-reserva	ea
 tio-hugo	Tio Hugo	Prefeitura de Tio Hugo	Vários Cargos	Fundamental / Superior	8			2016-07-22	prefeitura-de-tio-hugo-rs-retifica-concurso-publico	ea
 tio-hugo	Tio Hugo	Prefeitura de Tio Hugo	Vários Cargos	Médio / Superior	11			2014-09-22	prefeitura-de-tio-hugo-rs-retifica-concurso-publico-com-mais-de-10-vagas	ea
@@ -16518,8 +16519,8 @@ tres-passos	Três Passos	MP - Ministério Público - Três Passos	Estagiários	M
 tres-passos	Três Passos	Prefeitura de Três Passos	Vários Cargos	Fundamental / Médio / Superior	7			2011-09-23	tres-passos-rs-publica-prorrogacao-do-edital-029-2011	ea
 tres-passos	Três Passos	Prefeitura de Três Passos	Agente Comunitário de Saúde	Fundamental	14			2011-09-21	selecao-da-camara-de-tres-passos-rs-tem-retificacao-publicada	ea
 tres-passos	Três Passos	Prefeitura de Três Passos	Vários Cargos	Fundamental / Médio / Superior	31			2011-01-28	57-vagas-para-varios-cargos-e-niveis-ofertadas-na-prefeitura-de-tres-passos-rs	ea
-trindade-do-sul	Trindade do Sul	Prefeitura de Trindade do Sul	Vários Cargos	Fundamental / Médio / Superior	153			2026-12-04	prefeitura-de-trindade-do-sul-rs-abre-selecao-com-153-vagas-para-a-educacao	na
-trindade-do-sul	Trindade do Sul	Prefeitura de Trindade do Sul	Médico	Superior	3			2026-12-02	prefeitura-de-trindade-do-sul-rs-abre-processo-seletivo-para-medicos-com-salarios-de-ate-16500	na
+trindade-do-sul	Trindade do Sul	Prefeitura de Trindade do Sul	Vários Cargos	Fundamental / Médio / Superior	153			2026-12-04	prefeitura-de-trindade-do-sul-rs-abre-selecao-com-153-vagas-para-a-educacao	ea
+trindade-do-sul	Trindade do Sul	Prefeitura de Trindade do Sul	Médico	Superior	3			2026-12-02	prefeitura-de-trindade-do-sul-rs-abre-processo-seletivo-para-medicos-com-salarios-de-ate-16500	ea
 trindade-do-sul	Trindade do Sul	Prefeitura de Trindade do Sul	Médico	Superior	3			2026-11-13	prefeitura-de-trindade-do-sul-rs-abre-processo-seletivo-para-medicos	ea
 trindade-do-sul	Trindade do Sul	Prefeitura de Trindade do Sul	Motorista-Ambulância/SAMU	Ensino Médio	1			2026-11-09	prefeitura-de-trindade-do-sul-rs-abre-selecao-para-motorista-de-ambulancia-do-samu	ea
 trindade-do-sul	Trindade do Sul	Prefeitura de Trindade do Sul	Professor de Educação Física	Superior	1			2026-07-22	prefeitura-de-trindade-do-sul-rs-abre-vaga-para-professor-de-educacao-fisica	ea

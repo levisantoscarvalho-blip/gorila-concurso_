@@ -85,7 +85,7 @@ alexandria	Alexandria	Prefeitura de Alexandria	Vários Cargos	Médio / Superior	
 almino-afonso	Almino Afonso	Prefeitura de Almino Afonso	Agente Recreativo e Auxiliar de Apoio	Médio / Superior	14			2017-03-31	prefeitura-de-almino-afonso-rn-divulga-14-vagas-em-processo-seletivo	ea
 almino-afonso	Almino Afonso	Prefeitura de Almino Afonso	Vários Cargos	Fundamental / Médio / Superior	77			2014-03-13	prefeitura-de-almino-afonso-rn-retifica-novamente-o-cp-n-1-2014-com-77-vagas	ea
 alto-do-rodrigues	Alto do Rodrigues	Câmara de Alto do Rodrigues	Vários Cargos	Fundamental / Médio	12			2026-12-13	camara-de-alto-do-rodrigues-rn-abre-concurso-publico-com-12-vagas	na
-alto-do-rodrigues	Alto do Rodrigues	Prefeitura de Alto do Rodrigues	Vários Cargos	Médio / Superior	144			2026-12-04	prefeitura-de-alto-do-rodrigues-rn-abre-selecao-com-144-vagas-para-educacao	na
+alto-do-rodrigues	Alto do Rodrigues	Prefeitura de Alto do Rodrigues	Vários Cargos	Médio / Superior	144			2026-12-04	prefeitura-de-alto-do-rodrigues-rn-abre-selecao-com-144-vagas-para-educacao	ea
 alto-do-rodrigues	Alto do Rodrigues	Prefeitura de Alto do Rodrigues	Alfabetizador	Superior	1			2025-05-21	prefeitura-de-alto-do-rodrigues-rn-abre-processo-seletivo-para-cargo-de-alfabetizador	ea
 angicos	Angicos	Prefeitura de Angicos	Agente Comunitário de Saúde, Agente de Combate a Endemias	Ensino Médio	15			2025-11-05	prefeitura-de-angicos-rn-abre-15-vagas-em-novo-processo-seletivo	ea
 angicos	Angicos	Prefeitura de Angicos	Estagiários - Nível Superior	Superior Incompleto	0			2024-02-16	prefeitura-de-angicos-rn-divulga-um-novo-processo-seletivo	ea
@@ -920,7 +920,7 @@ monte-das-gameleiras	Monte das Gameleiras	Prefeitura de Monte das Gameleiras	Pro
 monte-das-gameleiras	Monte das Gameleiras	Prefeitura de Monte das Gameleiras	Mediadores e Facilitadores	Médio / Superior	2			2018-07-24	prefeitura-municipal-de-monte-das-gameleiras-rn-abre-processo-seletivo	ea
 monte-das-gameleiras	Monte das Gameleiras	Prefeitura de Monte das Gameleiras	Assistente de Alfabetização	Superior Incompleto / Superior	3			2018-04-26	prefeitura-de-monte-das-gameleiras-rn-anuncia-processo-seletivo	ea
 monte-das-gameleiras	Monte das Gameleiras	Prefeitura de Monte das Gameleiras	Alfabetizador e Coordenador	Médio / Superior	0			2014-08-08	prefeitura-de-monte-das-gameleiras-rn-republica-edital-com-vagas-para-o-programa-brasil-alfabetizado	ea
-mossoro	Mossoró	Câmara de Mossoró	Vários Cargos	Médio / Técnico / Superior	24			2026-11-12	camara-de-mossoro-rn-abre-concurso-publico-com-salarios-de-ate-8810	ea
+mossoro	Mossoró	Câmara de Mossoró	Vários Cargos	Médio / Técnico / Superior	24			2026-11-12	camara-de-mossoro-rn-abre-concurso-publico-com-57-vagas-e-remuneracoes-de-ate-8810	ea
 mossoro	Mossoró	ICMBio - Instituto Chico Mendes de Conservação da Biodiversidade	Agente Temporário Ambiental	Fundamental	0	CR		2026-05-22	icmbio-rn-abre-processo-seletivo-para-agentes-temporarios-ambientais-em-mossoro	ea
 mossoro	Mossoró	ICMBio - Instituto Chico Mendes de Conservação da Biodiversidade	brigadista nível I, chefe de esquadrão nível II	Fundamental	10			2025-05-08	icmbio-divulga-processo-seletivo-para-agentes-temporarios-em-mossoro-rn	ea
 mossoro	Mossoró	IFRN - Instituto Federal de Educação, Ciência e Tecnologia	Professor Visitante	Superior	1			2025-04-06	ifrn-publica-edital-de-processo-seletivo-para-o-campus-de-mossoro	ea
@@ -1047,6 +1047,7 @@ mossoro	Mossoró	UFERSA - Universidade Federal Rural do Semi-Árido	Professores	
 mossoro	Mossoró	Prefeitura de Mossoró	Procurador	Superior	10			2008-04-18	prefeitura-de-mossoro-rn-oferece-10-vagas-para-procurador	ea
 mossoro	Mossoró	Prefeitura de Mossoró	Vários Cargos	Médio / Superior	97			2008-04-18	97-vagas-de-ate-640-para-a-prefeitura-de-mossoro-rn	ea
 mossoro	Mossoró	Prefeitura de Mossoró	Área da Saúde e Educação	Médio / Superior	765			2007-08-29	765-vagas-nas-areas-da-saude-e-educacao-na-prefeitura-de-mossoro-rn	ea
+natal	Natal	DPE/RN - Defensoria Pública do Estado do Rio Grande do Norte	Defensor Público Substituto	Superior	10		2026-12-15	2027-01-13	defensoria-publica-do-rio-grande-do-norte-rn-abre-concurso-para-defensor-publico-substituto-com-salario-de-32379	na
 natal	Natal	SME - Secretaria Municipal de Educação de Natal	Educador Social Voluntário	Ensino Médio	1000			2026-06-19	prefeitura-de-natal-rn-abre-selecao-para-educador-social-voluntario	ea
 natal	Natal	IFRN - Instituto Federal de Educação, Ciência e Tecnologia do Rio Grande do Norte	Professor de Ensino Básico, Técnico e Tecnológico Substituto	Superior	1			2026-06-17	ifrn-abre-processo-seletivo-para-professor-substituto-de-fisica-no-campus-natal-central	ea
 natal	Natal	SEAD-RN - Secretaria de Estado da Administração do Rio Grande do Norte	Vários Cargos	Médio / Técnico / Superior	178			2026-04-30	sead-rn-retifica-concurso-publico-com-vagas-para-ceasa-detran-e-ipern	ea
@@ -1246,7 +1247,6 @@ natal	Natal	IFRN - Instituto Federal de Educação, Ciência e Tecnologia	Profes
 natal	Natal	UFRN - Universidade Federal do Rio Grande do Norte	Professor Substituto e Temporário	Superior	0			2014-12-15	ufrn-retifica-novamente-selecao-014-2014-com-cadastros-para-docentes	ea
 natal	Natal	FUNPEC - Fundação Norte-rio-grandense de Pesquisa e Cultura	Assessor de Avaliação Institucional	Superior	5			2014-11-26	funpec-rn-retifica-novamente-edital-do-processo-seletivo-29-2014-com-5-vagas	ea
 natal	Natal	UFRN - Universidade Federal do Rio Grande do Norte	Professor	Superior	1			2014-10-30	ufrn-divulga-edital-complementar-do-cp-12-2014-para-docentes	ea
-natal	Natal	FUNPEC - Fundação Norte-rio-grandense de Pesquisa e Cultura	Vários Cargos	Técnico / Superior	2			2014-10-23	funpec-rn-abre-selecao-para-vagas-tecnico-administrativas	ea
 nisia-floresta	Nísia Floresta	Prefeitura e Câmara de Nísia Floresta	Vários Cargos	Médio / Técnico / Superior	61			2026-10-13	prefeitura-e-camara-de-nisia-floresta-rn-divulgam-retificacao-de-concurso-publico	ea
 nisia-floresta	Nísia Floresta	Prefeitura de Nísia Floresta	Guarda Municipal	Ensino Médio	30			2026-10-13	prefeitura-de-nisia-floresta-rn-divulga-retificacao-de-concurso-publico-para-guarda-municipal	ea
 nisia-floresta	Nísia Floresta	ICMBio - Instituto Chico Mendes de Conservação da Biodiversidade	Agente Temporário Ambiental	Fundamental	0	CR		2026-05-22	icmbio-rn-abre-processo-seletivo-para-agente-temporario-ambiental-na-floresta-nacional-de-nisia-floresta	ea
