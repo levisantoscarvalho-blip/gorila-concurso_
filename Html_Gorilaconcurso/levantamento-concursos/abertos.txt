@@ -768,3 +768,9 @@ SP|FAMESP - Fundação para o Desenvolvimento Médico e Hospitalar|-|2|Psicólog
 SP|Famesp - Fundação para o Desenvolvimento Médico e Hospitalar|-|1|Fonoaudiólogo (Superior)|15/12/2026|famesp-sp-abre-vaga-para-fonoaudiologo-com-salario-de-2923
 MG|FPMZB - Fundação de Parques Municipais e Zoobotânica|-|2|Médico Veterinário (Superior)|12/12/2026|fpmzb-mg-abre-processo-seletivo-para-medicos-veterinarios-com-salario-de-6091
 RS|Fundação Escola Técnica Liberato Salzano Vieira da Cunha|-|34|Vários Cargos (Médio / Superior)|18/12/2026|fundacao-liberato-salzano-rs-abre-concurso-com-salarios-de-ate-10370
+MA|UEMA - Universidade Estadual do Maranhão|-|32|Professor Substituto (Superior)|16/12/2026|uema-ma-abre-6-editais-com-32-vagas-para-professor-substituto
+PI|UFPI - Universidade Federal do Piauí|-|1|Professor Substituto (Superior)|11/12/2026|ufpi-pi-abre-processo-seletivo-para-professor-substituto-de-patologia
+RN|UFRN - Universidade Federal do Rio Grande do Norte|-|36|professor substituto (Superior)|23/12/2026|ufrn-rn-abre-processo-seletivo-para-docente-com-36-vagas-e-reserva
+SP|Unesp - Universidade Estadual Paulista|-|7|Professor Substituto (Superior)|10/12/2026>05/01/2027|unesp-sp-abre-7-concursos-para-professor-substituto-no-instituto-de-geociencias-e-ciencias-exatas
+SC|IFC - Instituto Federal Catarinense|-|1|Professor substituto (Superior)|28/12/2026|ifc-sc-abre-processo-seletivo-para-professor-substituto-com-salario-de-ate-5037
+SC|UDESC - Fundação Universidade do Estado de Santa Catarina|-|6|Professor Universitário (Superior)|04/01/2027>02/02/2027|udesc-sc-abre-concurso-com-6-vagas-para-professores-doutores-e-salarios-de-ate-14232
