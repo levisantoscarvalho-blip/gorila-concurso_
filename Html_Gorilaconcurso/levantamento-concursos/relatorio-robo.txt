@@ -1,15 +1,16 @@
-ROBÔ DO GORILA — 07/12/2026 17:30 (horário de Brasília)
-PCI hoje: 658 concursos com inscrições abertas
-novos concursos: 37 em cidades + 6 estaduais/sem cidade · 1 com data mudada (prorrogação/retificação)
-notícias: parte 0 pronta (44 nesta rodada)
+ROBÔ DO GORILA — 08/12/2026 16:19 (horário de Brasília)
+PCI hoje: 671 concursos com inscrições abertas
+CONFERIR: 'Prefeitura de Porto Alegre (Saúde)' (RS) estava em municipais-previstos.txt e agora abriu inscrições — tirar dos previstos? prefeitura-de-porto-alegre-rs-abre-selecao-para-cadastro-reserva-na-area-da-educacao
+novos concursos: 55 em cidades + 2 estaduais/sem cidade · 1 com data mudada (prorrogação/retificação)
+notícias: parte 0 pronta (58 nesta rodada)
 AVISO GO 17232 vagas sem conferência, ficou 'a definir': seduce-go-retifica-um-dos-dois-processos-seletivos-com-mais-de-17-2-mil-vagas
 AVISO GO 7453 vagas sem conferência, ficou 'a definir': valparaiso-de-goias-go-prorroga-inscricoes-e-retifica-edital-001-2014
 AVISO MT 5156 vagas sem conferência, ficou 'a definir': prefeitura-de-varzea-grande-mt-retifica-processo-seletivo-com-vagas-para-a-educacao
-PE: 2242 concursos em 180 cidades · SEM CÓDIGO IBGE: São Caetano
+PE: 2243 concursos em 180 cidades · SEM CÓDIGO IBGE: São Caetano
 AVISO RJ 5146 vagas sem conferência, ficou 'a definir': prefeitura-de-belford-roxo-rj-anuncia-processo-seletivo-com-mais-de-5-mil-vagas
 AVISO RJ 7617 vagas sem conferência, ficou 'a definir': 7617-vagas-na-prefeitura-de-nova-friburgo-rj
 AVISO RO 5089 vagas sem conferência, ficou 'a definir': prefeitura-de-porto-velho-ro-oferece-5089-vagas-de-ate-2339
-SP: 34401 concursos em 645 cidades · SEM CÓDIGO IBGE: Luiz Antônio
+SP: 34407 concursos em 645 cidades · SEM CÓDIGO IBGE: Luiz Antônio
 AVISO salário impossível (R$ 142229.65), não mostrado: fhgv-novo-processo-seletivo-para-contratacao-de-medico-e-anunciado-em-sapucaia-do-sul-rs
 AVISO taxa impossível (R$ 2506.23), não mostrada: concurso-publico-e-retificado-pela-prefeitura-de-quatis-rj
 AVISO salário impossível (R$ 106002.35), não mostrado: prefeitura-de-rio-branco-do-ivai-pr-retifica-processo-seletivo
@@ -28,7 +29,7 @@ AVISO taxa impossível (R$ 1627.28), não mostrada: taboao-da-serra-sp-vagas-par
 AVISO taxa impossível (R$ 4231.6), não mostrada: uem-pr-abre-selecao-para-tecnico-em-laboratorio-com-salario-de-4-2-mil
 AVISO taxa impossível (R$ 2125.02), não mostrada: prefeitura-de-cajamar-sp-retifica-um-dos-editais-de-concursos-publicos
 AUDITORIA: 0 erros, 28 para conferir, 1 info (ver auditoria.txt)
-concursos nas cidades: 143259 (no ar: 143228) · detalhes: 142464 (no ar: 142426)
-levantamento estadual/municipal: 1039 (no ar: 1033)
+concursos nas cidades: 143305 (no ar: 143259) · detalhes: 142512 (no ar: 142464)
+levantamento estadual/municipal: 1041 (no ar: 1039)
 sintaxe conferida com o Node em 82 arquivos
 OK: pode publicar

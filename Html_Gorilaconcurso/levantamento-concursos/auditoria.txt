@@ -1,5 +1,5 @@
-AUDITORIA DO GORILA — 07/12/2026 17:35 (horário de Brasília)
-143279 concursos nas cidades examinados · 0 ERROS · 28 para CONFERIR · 1 INFO
+AUDITORIA DO GORILA — 08/12/2026 16:22 (horário de Brasília)
+143325 concursos nas cidades examinados · 0 ERROS · 28 para CONFERIR · 1 INFO
 ERRO = o robô está perdendo ou estragando dados (corrigir o código) · CONFERIR = uma pessoa olha · INFO = limite conhecido
 
 == CONFERIR ==

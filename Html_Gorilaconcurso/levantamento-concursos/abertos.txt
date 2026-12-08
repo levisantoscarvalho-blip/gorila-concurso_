@@ -774,3 +774,5 @@ RN|UFRN - Universidade Federal do Rio Grande do Norte|-|36|professor substituto 
 SP|Unesp - Universidade Estadual Paulista|-|7|Professor Substituto (Superior)|10/12/2026>05/01/2027|unesp-sp-abre-7-concursos-para-professor-substituto-no-instituto-de-geociencias-e-ciencias-exatas
 SC|IFC - Instituto Federal Catarinense|-|1|Professor substituto (Superior)|28/12/2026|ifc-sc-abre-processo-seletivo-para-professor-substituto-com-salario-de-ate-5037
 SC|UDESC - Fundação Universidade do Estado de Santa Catarina|-|6|Professor Universitário (Superior)|04/01/2027>02/02/2027|udesc-sc-abre-concurso-com-6-vagas-para-professores-doutores-e-salarios-de-ate-14232
+SC|UNC - Universidade do Contestado|-|1|Professor de Ensino Superior (Superior)|11/12/2026|unc-sc-abre-processo-seletivo-para-professor-de-ensino-superior-em-fisioterapia
+SC|UNC - Universidade do Contestado|-|2|Professor de Ensino Superior (Superior)|09/12/2026|unc-sc-abre-selecao-para-professores-de-medicina-em-diversas-disciplinas

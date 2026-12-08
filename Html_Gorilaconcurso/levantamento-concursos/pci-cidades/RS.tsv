@@ -4713,7 +4713,7 @@ encantado	Encantado	Prefeitura de Encantado	Vários Cargos	Fundamental / Médio 
 encantado	Encantado	Prefeitura de Encantado	Vários Cargos	Fundamental / Médio / Superior	0			2012-03-09	prefeitura-de-encantado-rs-abre-inscricoes-para-processo-seletivo-simplificado	ea
 encantado	Encantado	Prefeitura de Encantado	Ag. Com. Saúde e Ag. Comb. Endemias	Fundamental	31			2010-10-29	prefeitura-de-encantado-rs-disponibiliza-diversas-vagas-para-nivel-fundamental	ea
 encantado	Encantado	Prefeitura de Encantado	Recreacionista	Magistério / Superior	3			2010-01-18	prefeitura-de-encantado-rs-oferece-10-vagas-de-ate-1296	ea
-encruzilhada-do-sul	Encruzilhada do Sul	Prefeitura de Encruzilhada do Sul	Vários Cargos	Fundamental / Superior	0			2026-12-03	prefeitura-de-encruzilhada-do-sul-rs-abre-processo-seletivo-para-cadastro-reserva-em-diversas-areas	ea
+encruzilhada-do-sul	Encruzilhada do Sul	Prefeitura de Encruzilhada do Sul	Vários Cargos	Fundamental / Superior	0			2026-12-11	prefeitura-de-encruzilhada-do-sul-rs-abre-processo-seletivo-para-diversos-cargos-em-cadastro-reserva	na
 encruzilhada-do-sul	Encruzilhada do Sul	Prefeitura de Encruzilhada do Sul	Professor de Ensino Fundamental Anos Finais	Superior	0	CR		2026-05-26	prefeitura-de-encruzilhada-do-sul-rs-abre-processo-seletivo-para-professores	ea
 encruzilhada-do-sul	Encruzilhada do Sul	Prefeitura de Encruzilhada do Sul	Operador de Máquinas e Equipamentos Agrorodoviários, Técnico em Informática	Fundamental / Médio / Técnico	1			2026-04-17	prefeitura-de-encruzilhada-do-sul-rs-abre-selecao-para-niveis-fundamental-e-medio	ea
 encruzilhada-do-sul	Encruzilhada do Sul	Prefeitura de Encruzilhada do Sul	Vários Cargos	Médio / Superior	0			2025-08-27	prefeitura-de-encruzilhada-do-sul-rs-abre-inscricoes-para-novo-processo-seletivo	ea
@@ -11224,6 +11224,7 @@ portao	Portão	Prefeitura de Portão	Vários Cargos	Fundamental / Médio / Super
 portao	Portão	Prefeitura de Portão	Agente de Endemias	Fundamental	1			2009-01-28	1-vaga-para-a-prefeitura-de-portao-rs	ea
 portao	Portão	Prefeitura de Portão	Médicos	Superior	6			2008-07-14	26-vagas-para-a-prefeitura-de-portao-rs	ea
 porto-alegre	Porto Alegre	Prefeitura de Porto Alegre	Vários Cargos	Superior	37			2026-12-14	prefeitura-de-porto-alegre-rs-abre-selecao-para-programa-de-residencia-tecnico-superior	na
+porto-alegre	Porto Alegre	Prefeitura de Porto Alegre	Professor	Médio / Superior	0			2026-12-11	prefeitura-de-porto-alegre-rs-abre-selecao-para-cadastro-reserva-na-area-da-educacao	na
 porto-alegre	Porto Alegre	GHC - Grupo Hospitalar Conceição	Vários Cargos	Fundamental / Técnico / Superior	0	CR		2026-12-04	grupo-hospitalar-conceicao-rs-abre-concurso-para-cadastro-de-reserva-em-diversas-areas	ea
 porto-alegre	Porto Alegre	IFRS - Instituto Federal de Educação, Ciência e Tecnologia do Rio Grande do Sul	Professor substituto	Superior	2			2026-12-02	ifrs-rs-abre-selecao-para-professores-substitutos-no-campus-porto-alegre	ea
 porto-alegre	Porto Alegre	TRT 4 - Tribunal Regional do Trabalho da 4ª Região	Analista Judiciário, Técnico Judiciário	Superior	0	CR		2026-11-25	trt4-rs-abre-concurso-publico-para-analistas-e-tecnicos-judiciarios	ea
@@ -11422,7 +11423,6 @@ porto-alegre	Porto Alegre	MP - Ministério Público - Porto Alegre	Estagiário -
 porto-alegre	Porto Alegre	MP - Ministério Público - Porto Alegre	Estagiário - Direito	Superior Incompleto	1			2023-10-11	novo-processo-seletivo-para-estagiario-de-nivel-superior-e-anunciado-pelo-mp-rs	ea
 porto-alegre	Porto Alegre	MP - Ministério Público - Porto Alegre	Residente - Direito	Superior	1			2023-10-11	mp-rs-processo-seletivo-para-residente-de-direito-e-divulgado-em-porto-alegre	ea
 porto-alegre	Porto Alegre	MP - Ministério Público - Porto Alegre	Estagiário - Direito	Superior Incompleto	1			2023-10-06	inscricoes-sao-anunciadas-para-o-novo-processo-seletivo-de-estagio-do-mp-rs	ea
-porto-alegre	Porto Alegre	UFCSPA - Universidade Federal de Ciências da Saúde de Porto Alegre	Professor Substituto	Superior	1			2023-10-04	ufcspa-abre-novo-processo-seletivo-para-professor-substituto-de-genetica-clinica	ea
 porto-lucena	Porto Lucena	Prefeitura de Porto Lucena	Odontólogo	Superior	1			2026-03-19	prefeitura-de-porto-lucena-rs-abre-processo-seletivo-para-odontologo	ea
 porto-lucena	Porto Lucena	Prefeitura de Porto Lucena	Vários Cargos	Fundamental / Médio / Superior	11			2023-12-12	prefeitura-de-porto-lucena-rs-retifica-edital-do-concurso-publico-e-mantem-processo-seletivo	ea
 porto-lucena	Porto Lucena	Prefeitura de Presidente Lucena	Agente de Combate às Endemias	Ensino Médio	1			2023-06-22	prefeitura-de-presidente-lucena-rs-retifica-processo-seletivo	ea
@@ -11745,7 +11745,9 @@ rio-dos-indios	Rio dos Índios	Prefeitura de Rio dos Índios	Vários Cargos	Méd
 rio-dos-indios	Rio dos Índios	Prefeitura de Rio dos Índios	Motoristas e Operadores de Máquinas	Fundamental	8			2015-10-15	prefeitura-de-rio-dos-indios-rs-retifica-edital-de-concurso-publico-com-vagas-de-nivel-fundamental	ea
 rio-dos-indios	Rio dos Índios	Prefeitura de Rio dos Índios	Vários Cargos	Fundamental / Médio / Superior	18			2012-04-13	prefeitura-de-rio-dos-indios-rs-abre-selecao-com-18-vagas-de-varios-niveis	ea
 rio-dos-indios	Rio dos Índios	Prefeitura de Rio dos Índios	Agente Comunitário de Saúde	Fundamental	7			2011-03-15	salarios-de-ate-2171-na-prefeitura-de-rio-dos-indios-rs	ea
-rio-grande	Rio Grande	FURG - Universidade Federal do Rio Grande	Professor substituto	Superior	13			2026-12-07	furg-rs-abre-processo-seletivo-para-13-vagas-de-professor-substituto	na
+rio-grande	Rio Grande	FURG - Universidade Federal do Rio Grande	Vários Cargos	Técnico / Superior	5		2026-12-14	2027-01-04	furg-rs-abre-concurso-publico-para-cargos-de-niveis-tecnico-e-superior-em-rio-grande	na
+rio-grande	Rio Grande	FURG - Universidade Federal do Rio Grande	Vários Cargos	Médio / Técnico / Superior	5		2026-12-14	2027-01-04	furg-rs-abre-concurso-com-5-vagas-para-cargos-tecnico-administrativos-em-educacao	na
+rio-grande	Rio Grande	FURG - Universidade Federal do Rio Grande	Professor substituto	Superior	13			2026-12-07	furg-rs-abre-processo-seletivo-para-13-vagas-de-professor-substituto	ea
 rio-grande	Rio Grande	Comando do 5º Distrito Naval da Marinha do Brasil	Oficiais Temporários de nível superior na área de Medicina	Superior	5			2026-11-10	marinha-do-brasil-5-distrito-naval-abre-selecao-para-oficiais-medicos-temporarios-no-rs	ea
 rio-grande	Rio Grande	Prefeitura de Rio Grande	Auxiliar de Saúde Bucal, Odontólogo	Médio / Superior	8			2026-10-20	prefeitura-de-rio-grande-rs-abre-selecao-para-auxiliar-de-saude-bucal-e-odontologo	ea
 rio-grande	Rio Grande	Prefeitura de Rio Grande	Assistente Social, Nutricionista, Psicólogo	Superior	4			2026-10-13	prefeitura-de-rio-grande-rs-abre-vagas-para-assistente-social-nutricionista-e-psicologo	ea
@@ -11943,8 +11945,6 @@ rio-grande	Rio Grande	Prefeitura do Rio Grande	Médico Generalista	Superior	2			
 rio-grande	Rio Grande	Prefeitura de Rio Grande	Estagiários	Superior Incompleto	3			2021-07-14	prefeitura-de-rio-grande-rs-realiza-processo-seletivo-de-estagio	ea
 rio-grande	Rio Grande	Prefeitura do Rio Grande	Estagiário - Arquivologia	Superior	2			2021-07-12	prefeitura-do-rio-grande-rs-promove-processo-seletivo-simplificado-para-estagiarios	ea
 rio-grande	Rio Grande	Prefeitura de Rio Grande	Assistente Social	Superior	4			2021-07-06	prefeitura-de-rio-grande-rs-publica-um-novo-edital-de-processo-seletivo	ea
-rio-grande	Rio Grande	MP - Ministério Público - Rio Grande	Estagiário - Direito	Superior Incompleto	1			2021-07-02	mp-rs-divulga-edital-de-processo-seletivo-para-estudantes-de-direito-em-rio-grande	ea
-rio-grande	Rio Grande	MP - Ministério Público - Rio Grande	Estagiário - Direito	Superior Incompleto	1			2021-06-30	mp-rs-anuncia-oportunidade-de-estagio-para-estudantes-de-direito-em-rio-grande	ea
 rio-pardo	Rio Pardo	Câmara de Rio Pardo	Analista Financeiro e de Recursos Humanos, Contador	Superior	1			2024-03-28	camara-de-rio-pardo-rs-divulga-data-da-prova-do-concurso-publico	ea
 rio-pardo	Rio Pardo	MP - Ministério Público - Rio Pardo	Estagiário - Direito	Superior Incompleto	1			2023-08-30	mp-rs-processo-seletivo-oferta-nova-oportunidade-em-rio-pardo	ea
 rio-pardo	Rio Pardo	MP - Ministério Público - Rio Pardo	Estagiário - Direito	Superior Incompleto	1			2023-02-14	mp-rs-anuncia-novo-processo-seletivo-junto-a-comarca-de-rio-pardo	ea
@@ -12936,6 +12936,7 @@ santa-vitoria-do-palmar	Santa Vitória do Palmar	FURG - Universidade Federal do 
 santa-vitoria-do-palmar	Santa Vitória do Palmar	MP - Ministério Público - Santa Vitória do Palmar	Estagiário	Superior Incompleto	1			2014-03-31	mpe-rs-retifica-seletiva-01-2014-para-estagiario-de-administracao-em-santa-vitoria-do-palmar	ea
 santa-vitoria-do-palmar	Santa Vitória do Palmar	FURG - Universidade Federal do Rio Grande	Professor Assistente	Superior	1			2014-03-26	furg-rs-abre-vaga-para-docente-em-santa-vitoria-do-palmar	ea
 santa-vitoria-do-palmar	Santa Vitória do Palmar	MP - Ministério Público - Santa Vitória do Palmar	Estagiário	Superior Incompleto	1			2013-06-19	mpe-rs-abre-vaga-de-estagio-em-santa-vitoria-do-palmar	ea
+santana-da-boa-vista	Santana da Boa Vista	Prefeitura de Santana da Boa Vista	Médico, Fonoaudiólogo	Superior	0			2026-12-15	prefeitura-de-santana-da-boa-vista-rs-prorroga-prazo-para-medico-pediatra-e-fonoaudiologo	na
 santana-da-boa-vista	Santana da Boa Vista	Prefeitura de Santana da Boa Vista	Médico da ESF II	Superior	1			2026-08-24	prefeitura-de-santana-da-boa-vista-rs-abre-vaga-para-medico-da-esf-ii	ea
 santana-da-boa-vista	Santana da Boa Vista	Prefeitura de Santana da Boa Vista	Professor de Educação Infantil, Professor de Anos Iniciais	Superior	5			2026-07-31	prefeitura-de-santana-da-boa-vista-rs-abre-selecoes-com-vagas-para-professores	ea
 santana-da-boa-vista	Santana da Boa Vista	Prefeitura de Santana da Boa Vista	Enfermeiro	Superior	1			2026-04-24	prefeitura-de-santana-da-boa-vista-rs-abre-vaga-para-enfermeiro	ea
@@ -15990,6 +15991,7 @@ tio-hugo	Tio Hugo	Prefeitura de Tio Hugo	Vários Cargos	Fundamental / Médio / T
 tio-hugo	Tio Hugo	Prefeitura de Tio Hugo	Vários Cargos	Fundamental / Superior	8			2016-07-22	prefeitura-de-tio-hugo-rs-retifica-concurso-publico	ea
 tio-hugo	Tio Hugo	Prefeitura de Tio Hugo	Vários Cargos	Médio / Superior	11			2014-09-22	prefeitura-de-tio-hugo-rs-retifica-concurso-publico-com-mais-de-10-vagas	ea
 tio-hugo	Tio Hugo	Prefeitura de Tio Hugo	Vários Cargos	Fundamental / Médio / Superior	0			2011-11-18	26-vagas-com-salarios-de-ate-9-mil-na-prefeitura-de-tio-hugo-rs	ea
+tiradentes-do-sul	Tiradentes do Sul	Prefeitura de Tiradentes do Sul	Agente de Apoio Pedagógico	Médio / Superior	1			2026-12-10	prefeitura-de-tiradentes-do-sul-rs-abre-selecao-para-agente-de-apoio-pedagogico	na
 tiradentes-do-sul	Tiradentes do Sul	Prefeitura de Tiradentes do Sul	Técnico em Enfermagem	Ensino Técnico	0	CR		2026-09-08	prefeitura-de-tiradentes-do-sul-rs-abre-selecao-para-tecnico-em-enfermagem	ea
 tiradentes-do-sul	Tiradentes do Sul	Prefeitura de Tiradentes do Sul	Enfermeiro, Controlador Interno	Superior	2			2026-07-10	prefeitura-de-tiradentes-do-sul-rs-abre-selecoes-para-enfermeiro-e-controlador-interno	ea
 tiradentes-do-sul	Tiradentes do Sul	Prefeitura de Tiradentes do Sul	Enfermeiro	Superior	2			2025-12-16	prefeitura-de-tiradentes-do-sul-rs-abre-edital-de-processo-seletivo-para-cargo-de-enfermeiro	ea
@@ -17778,6 +17780,7 @@ vista-alegre	Vista Alegre	Prefeitura de Vista Alegre	Professor	Superior	14			202
 vista-alegre	Vista Alegre	Prefeitura de Vista Alegre	Vários Cargos	Fundamental / Médio / Superior	27			2016-04-14	prefeitura-de-vista-alegre-rs-reabre-inscricoes-do-concurso-e-processo-seletivo	ea
 vista-alegre	Vista Alegre	Prefeitura de Vista Alegre	Vários Cargos	Fundamental / Médio / Superior	4			2012-03-22	prefeitura-de-vista-alegre-rs-abre-12-vagas-de-ate-1895	ea
 vista-alegre	Vista Alegre	Prefeitura de Vista Alegre	Vários Cargos	Fundamental / Médio / Superior	34			2008-11-03	prefeitura-de-vista-alegre-rs-oferece-34-vagas-de-ate-3850	ea
+vista-alegre-do-prata	Vista Alegre do Prata	Prefeitura de Vista Alegre do Prata	Monitor Escolar de Inclusão	Médio / Superior	0			2026-12-14	prefeitura-de-vista-alegre-do-prata-rs-abre-selecao-para-monitor-escolar-de-inclusao	na
 vista-alegre-do-prata	Vista Alegre do Prata	Prefeitura de Vista Alegre do Prata	Vários Cargos	Médio / Superior	5			2025-11-28	prefeitura-de-vista-alegre-do-prata-rs-publica-concurso-publico-para-cargos-de-niveis-medio-e-superior	ea
 vista-alegre-do-prata	Vista Alegre do Prata	Prefeitura de Vista Alegre do Prata	Vários Cargos	Fundamental / Médio	2			2019-04-17	prefeitura-de-vista-alegre-do-prata-rs-divulga-concurso-publico-de-nivel-fundamental-e-medio	ea
 vista-alegre-do-prata	Vista Alegre do Prata	Prefeitura de Vista Alegre do Prata	Vários Cargos	Fundamental / Médio / Superior	11			2017-10-19	prefeitura-de-vista-alegre-do-prata-rs-anuncia-concurso-publico-com-11-vagas	ea
@@ -17790,6 +17793,7 @@ vista-gaucha	Vista Gaúcha	Prefeitura de Vista Gaúcha	Vários Cargos	Fundamenta
 vista-gaucha	Vista Gaúcha	Prefeitura de Vista Gaúcha	Vários Cargos	Fundamental / Médio / Superior	29			2017-11-30	prefeitura-de-vista-gaucha-rs-retifica-concurso-publico-com-diversas-vagas	ea
 vista-gaucha	Vista Gaúcha	Prefeitura de Vista Gaúcha	Agente Visitador do PIM	Magistério / Superior	3			2013-12-30	prefeitura-de-vista-gaucha-rs-abre-selecao-e-concurso-com-32-vagas	ea
 vista-gaucha	Vista Gaúcha	Prefeitura de Vista Gaúcha	Ag. Com. Saúde e Ag. Visitador do PIM	Fundamental / Médio	9			2011-10-19	prefeitura-de-vista-gaucha-rs-fara-processo-seletivo	ea
+vitoria-das-missoes	Vitória das Missões	Prefeitura de Vitória das Missões	Vários Cargos	Fundamental / Médio / Técnico / Superior	24			2026-12-30	prefeitura-de-vitoria-das-missoes-rs-abre-concurso-com-24-vagas-e-salarios-de-ate-7214	na
 vitoria-das-missoes	Vitória das Missões	Prefeitura de Vitória das Missões	Professor de Matemática	Superior	0	CR		2026-05-20	prefeitura-de-vitoria-das-missoes-rs-abre-processo-seletivo-para-professor-de-matematica	ea
 vitoria-das-missoes	Vitória das Missões	Prefeitura de Vitória das Missões	Fonoaudiólogo, Psicólogo	Superior	0	CR		2026-05-18	prefeitura-de-vitoria-das-missoes-rs-abre-processo-seletivo-para-fonoaudiologo-e-psicologo	ea
 vitoria-das-missoes	Vitória das Missões	Prefeitura de Vitória das Missões	Médico, Professor, Coordenador	Médio / Superior	0			2025-01-22	prefeitura-de-vitoria-das-missoes-rs-informa-abertura-de-tres-processos-seletivos	ea
