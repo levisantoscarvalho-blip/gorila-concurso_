@@ -1886,9 +1886,10 @@ biguacu	Biguaçu	Prefeitura de Biguaçu	Área da Educação	Magistério / Superi
 biguacu	Biguaçu	Prefeitura de Biguaçu	Vários Cargos	Fundamental / Médio / Superior	65			2010-01-28	prefeitura-de-biguacu-sc-oferece-65-vagas-de-ate-4400	ea
 biguacu	Biguaçu	Prefeitura de Biguaçu	Vários Cargos	Magistério / Superior	0			2009-11-26	prefeitura-de-biguacu-sc-abre-vagas-na-area-da-educacao	ea
 biguacu	Biguaçu	Prefeitura de Biguaçu	Ag. Com. de Saúde e Combate a Endemias	Fundamental	0				prefeitura-de-biguacu-sc-suspende-o-edital-de-processo-seletivo	suspenso
+blumenau	Blumenau	FURB - Fundação Universidade Regional de Blumenau	Instrutor de Idiomas	Superior	0		2026-12-23	2027-01-11	furb-sc-abre-processo-seletivo-para-instrutores-de-idiomas-com-salario-de-2433	na
 blumenau	Blumenau	Prefeitura de Blumenau	Coordenador Pedagógico, Professor, Professor I	Superior	19			2026-12-09	prefeitura-de-blumenau-sc-abre-concurso-com-19-vagas-e-cadastro-de-reserva-no-magisterio	na
 blumenau	Blumenau	Prefeitura de Blumenau	Coordenador Pedagógico, Professor de Computação, Professor I	Superior	18			2026-12-09	prefeitura-de-blumenau-sc-abre-concurso-publico-para-a-area-da-educacao	na
-blumenau	Blumenau	IFC - Instituto Federal Catarinense	Professor substituto	Superior	1			2026-12-06	ifc-sc-abre-selecao-para-professor-substituto-de-historia-no-campus-blumenau	na
+blumenau	Blumenau	IFC - Instituto Federal Catarinense	Professor substituto	Superior	1			2026-12-06	ifc-sc-abre-selecao-para-professor-substituto-de-historia-no-campus-blumenau	ea
 blumenau	Blumenau	FURB - Fundação Universidade Regional de Blumenau	Professor Universitário	Superior	10			2026-12-04	furb-sc-abre-concursos-publicos-para-10-vagas-de-professor-universitario-em-blumenau	ea
 blumenau	Blumenau	FAHECE - Fundação de Apoio ao HEMOSC/CEPON	Técnico em Enfermagem I, Médico(a) Regulador(a) das Urgências	Técnico / Superior	1			2026-12-03	fahece-sc-abre-processos-seletivos-para-blumenau-e-balneario-camboriu	ea
 blumenau	Blumenau	HEMOSC - Centro de Hematologia e Hemoterapia de Santa Catarina	Técnico em Enfermagem I	Ensino Técnico	1			2026-12-03	hemosc-sc-abre-processo-seletivo-para-tecnico-em-enfermagem-em-blumenau	ea
@@ -2085,18 +2086,19 @@ blumenau	Blumenau	FURB - Fundação Universidade Regional de Blumenau	Vários Ca
 blumenau	Blumenau	FURB - Fundação Universidade Regional de Blumenau	Professor Universitário	Superior	0			2022-06-10	furb-sc-divulga-dez-novos-processos-seletivos-para-professores	ea
 blumenau	Blumenau	IFC - Instituto Federal de Educação, Ciência e Tecnologia - Blumenau	Professor Substituto	Superior	2			2022-05-16	ifc-um-novo-processo-seletivo-e-realizado-no-campus-blumenau	ea
 blumenau	Blumenau	IFC - Instituto Federal de Educação, Ciência e Tecnologia - Blumenau	Professor Substituto - Letras	Superior	1			2022-05-06	ifc-divulga-processo-seletivo-para-o-campus-de-blumenau	ea
-blumenau	Blumenau	FURB - Fundação Universidade Regional de Blumenau	Vários Cargos	Médio / Superior	0			2022-04-26	processo-seletivo-da-furb-sc-tem-vagas-em-cargos-tecnico-administrativos	ea
-bocaina-do-sul	Bocaína do Sul	Prefeitura de Bocaina do Sul	Vários Cargos	Fundamental / Médio / Técnico / Superior	0			2025-10-22	prefeitura-de-bocaina-do-sul-sc-lanca-abertura-de-edital-de-processo-seletivo	ea
-bocaina-do-sul	Bocaína do Sul	Prefeitura de Bocaina do Sul	Vários Cargos	Fundamental / Médio / Técnico / Superior	0			2025-01-16	prefeitura-de-bocaina-do-sul-sc-informa-a-abertura-de-edital-de-processo-seletivo	ea
-bocaina-do-sul	Bocaína do Sul	Prefeitura de Bocaina do Sul	Vários Cargos	Alfabetizado / Fundamental Incompleto / Fundamental / Médio / Técnico / Superior	23			2024-04-29	prefeitura-de-bocaina-do-sul-sc-retifica-edital-de-concurso-publico	ea
-bocaina-do-sul	Bocaína do Sul	Prefeitura de Bocaina do Sul	Vários Cargos	Alfabetizado / Fundamental Incompleto / Fundamental / Médio / Técnico / Superior	0			2023-01-14	prefeitura-de-bocaina-do-sul-sc-retifica-processo-seletivo-que-visa-formar-cadastro-reserva	ea
-bocaina-do-sul	Bocaína do Sul	Prefeitura de Bocaina do Sul	Contador	Superior	0			2022-03-02	prefeitura-de-bocaina-do-sul-sc-realiza-um-novo-processo-seletivo	ea
-bocaina-do-sul	Bocaína do Sul	Câmara de Bocaina do Sul	Contador	Superior	1			2022-01-06	edital-de-concurso-publico-e-divulgado-pela-camara-de-bocaina-do-sul-sc	ea
-bocaina-do-sul	Bocaína do Sul	Prefeitura e Câmara de Bocaína do Sul	Vários Cargos	Fundamental / Médio / Superior	49			2019-03-15	prefeitura-e-camara-de-bocaina-do-sul-sc-retificam-um-de-dois-concursos-publicos	ea
-bocaina-do-sul	Bocaína do Sul	Prefeitura de Bocaina do Sul	Vários Cargos	Fundamental / Médio / Superior	45			2012-01-17	salarios-de-ate-12-7-mil-na-prefeitura-de-bocaina-do-sul-sc	ea
-bocaina-do-sul	Bocaína do Sul	Prefeitura de Bocaina do Sul	Vários Cargos	Fundamental / Médio / Superior	6			2012-01-17	prefeitura-de-bocaina-do-sul-sc-abre-6-vagas-nas-areas-da-educacao-e-saude	ea
-bocaina-do-sul	Bocaína do Sul	Prefeitura de Bocaina do Sul	Agente Comunitário de Saúde	Fundamental	8			2008-03-20	18-vagas-para-a-prefeitura-de-bocaina-do-sul-sc	ea
-bocaina-do-sul	Bocaína do Sul	Prefeitura de Bocaina do Sul	Vários Cargos	Fundamental / Médio / Superior	42			2007-12-21	prefeitura-de-bocaina-do-sul-sc-abre-42-vagas	ea
+bocaina-do-sul	Bocaina do Sul	Prefeitura de Bocaina do Sul	Vários Cargos	Fundamental / Médio / Técnico / Superior	0			2026-12-27	prefeitura-de-bocaina-do-sul-sc-anuncia-selecao-com-35-cargos-e-ganhos-de-16-mil	na
+bocaina-do-sul	Bocaina do Sul	Prefeitura de Bocaina do Sul	Vários Cargos	Fundamental / Médio / Técnico / Superior	0			2026-12-27	prefeitura-de-bocaina-do-sul-sc-abre-processo-seletivo-com-salarios-de-ate-16330	na
+bocaina-do-sul	Bocaina do Sul	Prefeitura de Bocaina do Sul	Vários Cargos	Fundamental / Médio / Técnico / Superior	0			2025-10-22	prefeitura-de-bocaina-do-sul-sc-lanca-abertura-de-edital-de-processo-seletivo	ea
+bocaina-do-sul	Bocaina do Sul	Prefeitura de Bocaina do Sul	Vários Cargos	Fundamental / Médio / Técnico / Superior	0			2025-01-16	prefeitura-de-bocaina-do-sul-sc-informa-a-abertura-de-edital-de-processo-seletivo	ea
+bocaina-do-sul	Bocaina do Sul	Prefeitura de Bocaina do Sul	Vários Cargos	Alfabetizado / Fundamental Incompleto / Fundamental / Médio / Técnico / Superior	23			2024-04-29	prefeitura-de-bocaina-do-sul-sc-retifica-edital-de-concurso-publico	ea
+bocaina-do-sul	Bocaina do Sul	Prefeitura de Bocaina do Sul	Vários Cargos	Alfabetizado / Fundamental Incompleto / Fundamental / Médio / Técnico / Superior	0			2023-01-14	prefeitura-de-bocaina-do-sul-sc-retifica-processo-seletivo-que-visa-formar-cadastro-reserva	ea
+bocaina-do-sul	Bocaina do Sul	Prefeitura de Bocaina do Sul	Contador	Superior	0			2022-03-02	prefeitura-de-bocaina-do-sul-sc-realiza-um-novo-processo-seletivo	ea
+bocaina-do-sul	Bocaina do Sul	Câmara de Bocaina do Sul	Contador	Superior	1			2022-01-06	edital-de-concurso-publico-e-divulgado-pela-camara-de-bocaina-do-sul-sc	ea
+bocaina-do-sul	Bocaina do Sul	Prefeitura e Câmara de Bocaína do Sul	Vários Cargos	Fundamental / Médio / Superior	49			2019-03-15	prefeitura-e-camara-de-bocaina-do-sul-sc-retificam-um-de-dois-concursos-publicos	ea
+bocaina-do-sul	Bocaina do Sul	Prefeitura de Bocaina do Sul	Vários Cargos	Fundamental / Médio / Superior	45			2012-01-17	salarios-de-ate-12-7-mil-na-prefeitura-de-bocaina-do-sul-sc	ea
+bocaina-do-sul	Bocaina do Sul	Prefeitura de Bocaina do Sul	Vários Cargos	Fundamental / Médio / Superior	6			2012-01-17	prefeitura-de-bocaina-do-sul-sc-abre-6-vagas-nas-areas-da-educacao-e-saude	ea
+bocaina-do-sul	Bocaina do Sul	Prefeitura de Bocaina do Sul	Agente Comunitário de Saúde	Fundamental	8			2008-03-20	18-vagas-para-a-prefeitura-de-bocaina-do-sul-sc	ea
+bocaina-do-sul	Bocaina do Sul	Prefeitura de Bocaina do Sul	Vários Cargos	Fundamental / Médio / Superior	42			2007-12-21	prefeitura-de-bocaina-do-sul-sc-abre-42-vagas	ea
 bom-jardim-da-serra	Bom Jardim da Serra	Prefeitura de Bom Jardim da Serra	Médico Veterinário	Superior	1			2026-07-20	prefeitura-de-bom-jardim-da-serra-sc-abre-concurso-publico-para-medico-veterinario	ea
 bom-jardim-da-serra	Bom Jardim da Serra	Prefeitura de Bom Jardim da Serra	Vários Cargos	Médio / Técnico / Superior	12			2026-06-09	prefeitura-de-bom-jardim-da-serra-sc-abre-processos-seletivos-com-salarios-de-ate-5130	ea
 bom-jardim-da-serra	Bom Jardim da Serra	Prefeitura de Bom Jardim da Serra	Vários Cargos	Médio / Superior	45			2025-12-08	prefeitura-de-bom-jardim-da-serra-sc-abre-45-vagas-em-novo-processo-seletivo	ea
@@ -2602,6 +2604,7 @@ brunopolis	Brunópolis	Prefeitura de Brunópolis	Vários Cargos	Fundamental / Su
 brunopolis	Brunópolis	Prefeitura de Brunópolis	Vários Cargos	Fundamental / Médio / Superior	0			2013-04-15	prefeitura-de-brunopolis-sc-abre-vagas-com-vencimento-de-ate-2550	ea
 brunopolis	Brunópolis	Prefeitura de Brunópolis	Vários Cargos	Fundamental / Médio / Superior	21			2013-02-05	prefeitura-de-brunopolis-sc-abre-vagas-para-todos-os-niveis	ea
 brunopolis	Brunópolis	Prefeitura de Brunópolis	Farmacêutico	Superior	1			2011-12-27	vaga-para-farmaceutico-em-brunopolis-sc	ea
+brusque	Brusque	FEBE - Fundação Educacional de Brusque	Assistente Administrativo Geral I	Superior	1			2027-01-04	febe-sc-abre-processo-seletivo-para-cargo-de-nivel-superior	na
 brusque	Brusque	Prefeitura de Brusque	Agente de Serviços Especiais Zoobotânico	Fundamental	3			2026-12-10	prefeitura-de-brusque-sc-abre-vagas-emergenciais-na-fundacao-zoobotanica	na
 brusque	Brusque	Prefeitura de Brusque	Vários Cargos	Fundamental / Médio / Superior	20			2026-12-06	prefeitura-de-brusque-sc-abre-selecao-com-20-vagas-e-cadastro-reserva-na-educacao	ea
 brusque	Brusque	FAHECE - Fundação de Apoio ao Hemosc e Cepon	Auxiliar de Higienização	Fundamental	1			2026-08-30	fahece-sc-abre-vaga-para-auxiliar-de-higienizacao-no-samu-de-brusque	ea
@@ -2801,7 +2804,6 @@ brusque	Brusque	Prefeitura de Brusque	Eletricista	Ensino Médio	3			2015-03-06	p
 brusque	Brusque	Prefeitura de Brusque (SAMAE)	Ag. de Leitura e Inspeção e Eletricista	Ensino Médio	5			2015-03-05	samae-de-brusque-sc-abre-selecao-com-vagas-para-profissionais-de-nivel-medio	ea
 brusque	Brusque	Prefeitura de Brusque	Vários Cargos	Médio / Superior	3			2015-02-26	prefeitura-de-brusque-sc-anula-prova-de-processo-seletivo	ea
 brusque	Brusque	Prefeitura de Brusque	Servente de Serviços Gerais	Fundamental	4			2015-01-30	prefeitura-de-brusque-sc-seleciona-profissionais-de-nivel-fundamental	ea
-brusque	Brusque	Prefeitura de Brusque	Monitor I	Fundamental	7			2015-01-16	prefeitura-de-brusque-sc-retifica-selecao-com-sete-vagas-imediatas-para-monitor-i	ea
 cacador	Caçador	FAHECE - Fundação de Apoio ao HEMOSC/CEPON	Condutor(a) Socorrista	Ensino Médio	1			2026-12-04	fahece-sc-abre-processo-seletivo-para-condutor-socorrista-em-cacador	ea
 cacador	Caçador	Prefeitura de Caçador	Vários Cargos	Médio / Superior	0	CR		2026-10-22	prefeitura-de-cacador-sc-abre-selecao-para-cadastro-de-reserva-na-educacao	ea
 cacador	Caçador	FAHECE - Fundação de Apoio ao Hemosc e Cepon	Assistente Administrativo I	Ensino Médio	0	CR		2026-08-31	fahece-sc-abre-processo-seletivo-para-assistente-administrativo-i-pcd-em-cacador	ea
@@ -3295,6 +3297,7 @@ canelinha	Canelinha	Prefeitura de Canelinha	Aux. Serv. Gerais e Aux. Enfermagem	
 canelinha	Canelinha	Prefeitura de Canelinha	Vários Cargos	Fundamental / Superior	5			2008-08-28	5-vagas-para-a-prefeitura-de-canelinha-sc	ea
 canelinha	Canelinha	Prefeitura de Canelinha	Vários Cargos	Fundamental / Médio / Superior	104			2007-12-27	prefeitura-de-canelinha-sc-oferece-104-chances-de-trabalho	ea
 canelinha	Canelinha	Prefeitura de Canelinha	Vários Cargos	Alfabetizado / Fundamental / Superior	36				prefeitura-de-canelinha-sc-suspende-concurso-publico-com-36-vagas	suspenso
+canoinhas	Canoinhas	Prefeitura de Canoinhas	Vários Cargos	Médio / Técnico / Superior	0			2026-12-20	prefeitura-de-canoinhas-sc-abre-processo-seletivo-para-profissionais-da-educacao	na
 canoinhas	Canoinhas	FAHECE - Fundação de Apoio ao Hemosc/Cepon	Condutor(a) Socorrista	Ensino Médio	1			2026-06-21	fahece-sc-abre-processo-seletivo-para-condutor-socorrista-em-canoinhas	ea
 canoinhas	Canoinhas	FAHECE - Fundação de Apoio ao HEMOSC/CEPON	Técnico em Enfermagem I, Enfermeiro I	Técnico / Superior	4			2026-05-14	fahece-sc-prorroga-inscricoes-para-processos-seletivos-em-canoinhas	ea
 canoinhas	Canoinhas	Prefeitura de Canoinhas	Vários Cargos	Médio / Superior	0			2025-12-11	prefeitura-de-canoinhas-sc-publica-processo-seletivo-para-formar-cadastro-reserva	ea
@@ -5433,6 +5436,7 @@ forquilhinha	Forquilhinha	Prefeitura de Forquilhinha	Aux. Educação e Professor
 forquilhinha	Forquilhinha	Prefeitura de Forquilhinha	Professores	Magistério / Superior	0			2012-10-30	prefeitura-de-forquilhinha-sc-oferece-vagas-na-area-da-educacao	ea
 forquilhinha	Forquilhinha	Prefeitura de Forquilhinha	Vários Cargos	Fundamental / Médio / Superior	119			2009-11-13	prefeitura-de-forquilhinha-sc-oferece-119-vagas-de-ate-6347	ea
 forquilhinha	Forquilhinha	Câmara de Forquilhinha	Vários Cargos	Fundamental / Médio / Superior	4				camara-de-forquilhinha-sc-suspende-novo-concurso-publico	suspenso
+fraiburgo	Fraiburgo	IFC - Instituto Federal Catarinense	Professor Substituto	Superior	1			2026-12-20	ifc-sc-abre-selecao-para-professor-substituto-em-fraiburgo-com-salarios-de-ate-8340	na
 fraiburgo	Fraiburgo	Prefeitura de Fraiburgo	Vários Cargos	Fundamental / Médio / Técnico / Superior	0	CR		2026-12-02	prefeitura-de-fraiburgo-sc-abre-processo-seletivo-para-cadastro-de-reserva	ea
 fraiburgo	Fraiburgo	SANEFRAI - Autarquia Municipal de Saneamento de Fraiburgo	Vários Cargos	Fundamental / Médio / Superior	0			2026-12-02	sanefrai-sc-abre-processo-seletivo-para-formacao-de-cadastro-de-reserva	ea
 fraiburgo	Fraiburgo	Câmara de Fraiburgo	Vários Cargos	Fundamental / Médio / Técnico / Superior	4			2026-11-05	camara-de-fraiburgo-sc-abre-concurso-publico-com-remuneracoes-de-ate-6747	ea
@@ -5632,7 +5636,6 @@ fraiburgo	Fraiburgo	Prefeitura de Fraiburgo	Vários Cargos	Fundamental	0			2016-
 fraiburgo	Fraiburgo	Prefeitura de Fraiburgo	Auxiliar Educacional - Educação Infantil	Não informada	0			2016-11-30	prefeitura-de-fraiburgo-sc-abre-processo-seletivo	ea
 fraiburgo	Fraiburgo	Prefeitura de Fraiburgo	Fonoaudiólogo	Superior	0			2016-11-30	prefeitura-de-fraiburgo-sc-abre-processo-seletivo-para-fonoaudiologo	ea
 fraiburgo	Fraiburgo	SANEFRAI - Prefeitura de Fraiburgo	Agente Operacional	Fundamental	0			2016-11-30	sanefrai-de-fraiburgo-sc-abre-dois-processos-seletivos	ea
-fraiburgo	Fraiburgo	Prefeitura de Fraiburgo	Auxiliar Educacional	Fundamental	0			2016-11-30	prefeitura-de-fraiburgo-sc-contrata-auxiliar-educacional-em-processo-seletivo	ea
 frei-rogerio	Frei Rogério	Prefeitura de Frei Rogério	Vários Cargos	Fundamental / Médio / Técnico / Superior	0	CR		2026-09-13	prefeitura-de-frei-rogerio-sc-divulga-retificacoes-de-processo-seletivo	ea
 frei-rogerio	Frei Rogério	Prefeitura de Frei Rogério	Vários Cargos	Fundamental / Médio / Superior	4			2025-07-27	prefeitura-de-frei-rogerio-sc-publica-abertura-de-dois-editais-de-concurso-publico	ea
 frei-rogerio	Frei Rogério	Prefeitura de Frei Rogério	Vários Cargos	Fundamental / Médio / Técnico / Superior	27			2023-09-28	prefeitura-de-frei-rogerio-sc-retifica-concurso-publico-e-processo-seletivo-com-29-vagas	ea
@@ -10449,6 +10452,7 @@ maravilha	Maravilha	Prefeitura de Maravilha	Vários Cargos	Fundamental / Médio 
 maravilha	Maravilha	Prefeitura de Maravilha	Médicos	Superior	5			2010-09-06	5-vagas-para-medicos-de-ate-11500-abertas-na-prefeitura-de-maravilha-sc	ea
 maravilha	Maravilha	Prefeitura de Maravilha	Vários Cargos	Fundamental / Médio / Superior	14			2010-07-19	37-vagas-para-diversos-cargos-e-niveis-na-prefeitura-de-maravilha-sc	ea
 maravilha	Maravilha	Prefeitura de Maravilha	Vários Cargos	Fundamental / Médio / Superior	82			2009-06-10	prefeitura-de-maravilha-sc-oferece-82-vagas-de-ate-5469	ea
+marema	Marema	Prefeitura de Marema	Vários Cargos	Fundamental / Médio / Superior	4			2026-12-18	prefeitura-de-marema-sc-abre-processo-seletivo-com-salarios-de-ate-8474	na
 marema	Marema	Câmara de Marema	Faxineira	Fundamental	1			2026-11-06	camara-de-marema-sc-abre-concurso-publico-para-o-cargo-de-faxineira	ea
 marema	Marema	Prefeitura de Marema	Vários Cargos	Fundamental / Médio / Técnico / Superior	12			2026-11-06	prefeitura-de-marema-sc-abre-concurso-com-salarios-de-ate-8976	ea
 marema	Marema	Prefeitura de Marema	Educador Físico,Fonoaudiólogo,Professor Licenciatura	Superior	2			2025-06-30	prefeitura-de-marema-sc-abre-duas-vagas-em-novo-processo-seletivo	ea
@@ -13420,6 +13424,7 @@ rio-rufino	Rio Rufino	Prefeitura de Rio Rufino	Vários Cargos	Fundamental / Méd
 rio-rufino	Rio Rufino	Prefeitura de Rio Rufino	Vários Cargos	Fundamental / Médio / Superior	32			2013-11-26	prefeitura-de-rio-rufino-sc-abre-mais-de-30-vagas-para-todos-os-niveis	ea
 rio-rufino	Rio Rufino	Câmara de Rio Rufino	Advogado e Contador	Superior	2			2013-08-30	camara-de-rio-rufino-sc-abrira-certame-para-os-cargos-de-advogado-e-contador	ea
 rio-rufino	Rio Rufino	Prefeitura de Rio Rufino	Vários Cargos	Fundamental / Médio / Superior	0			2013-03-18	prefeitura-de-rio-rufino-sc-abre-diversas-vagas-em-carater-temporario	ea
+riqueza	Riqueza	Prefeitura de Riqueza	Vários Cargos	Fundamental / Médio / Técnico / Superior	6		2026-12-14	2027-01-14	prefeitura-de-riqueza-sc-abre-concurso-com-salarios-de-ate-7602	na
 riqueza	Riqueza	Prefeitura de Riqueza	Vários Cargos	Médio / Técnico / Superior	13			2026-02-11	prefeitura-de-riqueza-sc-abre-inscricoes-para-concursos-publicos	ea
 riqueza	Riqueza	Prefeitura de Riqueza	Vários Cargos	Fundamental / Médio / Técnico / Superior	0			2025-11-14	prefeitura-de-riqueza-sc-anuncia-abertura-de-inscricoes-para-dois-processos-seletivos	ea
 riqueza	Riqueza	Prefeitura de Riqueza	Vários Cargos	Fundamental / Médio / Técnico / Superior	12			2025-09-09	prefeitura-de-riqueza-sc-divulga-retificacao-de-concurso-publico	ea

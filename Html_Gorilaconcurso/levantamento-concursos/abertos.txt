@@ -776,3 +776,10 @@ SC|IFC - Instituto Federal Catarinense|-|1|Professor substituto (Superior)|28/12
 SC|UDESC - Fundação Universidade do Estado de Santa Catarina|-|6|Professor Universitário (Superior)|04/01/2027>02/02/2027|udesc-sc-abre-concurso-com-6-vagas-para-professores-doutores-e-salarios-de-ate-14232
 SC|UNC - Universidade do Contestado|-|1|Professor de Ensino Superior (Superior)|11/12/2026|unc-sc-abre-processo-seletivo-para-professor-de-ensino-superior-em-fisioterapia
 SC|UNC - Universidade do Contestado|-|2|Professor de Ensino Superior (Superior)|09/12/2026|unc-sc-abre-selecao-para-professores-de-medicina-em-diversas-disciplinas
+PA|Unifesspa - Universidade Federal do Sul e Sudeste do Pará|-|20|Professor substituto (Superior)|15/12/2026>10/01/2027|unifesspa-pa-abre-selecao-com-20-vagas-para-professor-substituto-e-salarios-de-ate-8340
+CE|UFCA - Universidade Federal do Cariri|-|10|professor do magistério superior (Superior)|30/12/2026|ufca-ce-abre-concurso-para-professor-do-magisterio-superior-com-10-vagas-e-cadastro-reserva
+RN|IFRN - Instituto Federal de Educação, Ciência e Tecnologia do Rio Grande do Norte|-|2|Professor Substituto (Superior)|18/12/2026|ifrn-rn-abre-selecao-para-professor-substituto-com-salarios-de-ate-8340
+MG|IF Sudeste MG - Instituto Federal de Educação, Ciência e Tecnologia do Sudeste de Minas Gerais|-|28|Vários Cargos (Médio / Superior)|21/12/2026>04/02/2027|if-sudeste-mg-mg-abre-concurso-publico-com-28-vagas-para-tecnicos-e-analistas
+MG|IF Sudeste MG - Instituto Federal de Educação, Ciência e Tecnologia do Sudeste de Minas Gerais|-|28|Vários Cargos (Médio / Superior)|21/12/2026>04/02/2027|if-sudeste-mg-abre-concurso-publico-para-profissionais-tecnico-administrativos-em-educacao
+RS|IFRS - Instituto Federal de Educação, Ciência e Tecnologia do Rio Grande do Sul|-|1|Professor substituto (Superior)|20/01/2027|ifrs-rs-abre-processo-seletivo-para-professor-substituto-de-informatica
+MT|UFMT - Universidade Federal de Mato Grosso|-|86|Professor do Magistério Superior (Superior)|22/12/2026|ufmt-mt-abre-concurso-publico-com-86-vagas-para-professores-em-5-campi
