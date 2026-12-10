@@ -783,3 +783,19 @@ MG|IF Sudeste MG - Instituto Federal de Educação, Ciência e Tecnologia do Sud
 MG|IF Sudeste MG - Instituto Federal de Educação, Ciência e Tecnologia do Sudeste de Minas Gerais|-|28|Vários Cargos (Médio / Superior)|21/12/2026>04/02/2027|if-sudeste-mg-abre-concurso-publico-para-profissionais-tecnico-administrativos-em-educacao
 RS|IFRS - Instituto Federal de Educação, Ciência e Tecnologia do Rio Grande do Sul|-|1|Professor substituto (Superior)|20/01/2027|ifrs-rs-abre-processo-seletivo-para-professor-substituto-de-informatica
 MT|UFMT - Universidade Federal de Mato Grosso|-|86|Professor do Magistério Superior (Superior)|22/12/2026|ufmt-mt-abre-concurso-publico-com-86-vagas-para-professores-em-5-campi
+RR|UERR - Universidade Estadual de Roraima|-|500|Vários Cargos (Não informada)|21/12/2026|uerr-rr-abre-selecao-para-500-vagas-em-cursos-de-graduacao
+MA|UFMA - Universidade Federal do Maranhão|-|40|Professor (Superior)|11/12/2026>06/01/2027|ufma-ma-abre-concurso-publico-com-40-vagas-para-professores-do-magisterio-superior-na-classe-a
+SE|UFS - Universidade Federal de Sergipe|-|14|Professor substituto (Superior)|20/12/2026|ufs-se-abre-processo-seletivo-para-14-vagas-de-professor-substituto-em-cinco-campi
+SP|CIRSOP - Consórcio Intermunicipal de Resíduos Sólidos do Oeste Paulista|-|0|Assistente Administrativo, Assistente Técnico (Médio / Superior)|14/12/2026>14/01/2027|cirsop-sp-abre-concurso-publico-com-salarios-de-ate-9000-000
+SP|FOP - Faculdade de Odontologia de Piracicaba e HES - Hospital Estadual Sumaré|-|2|Técnico em Saúde Bucal, Auxiliar de Arquivo Médico Hospitalar (Médio / Técnico)|22/12/2026|funcamp-sp-abre-processos-seletivos-para-tecnico-em-saude-bucal-e-auxiliar-de-arquivo-medico-hospitalar
+SP|Funcamp - Fundação de Desenvolvimento da Unicamp|-|2|Analista Fiscal Júnior, Analista Contábil Júnior (Superior)|18/12/2026|funcamp-sp-abre-processos-seletivos-para-analista-fiscal-e-contabil-com-salarios-de-4659
+SP|Funcamp - Fundação de Desenvolvimento da Unicamp|-|2|Técnico de Enfermagem, Assistente Administrativo (Técnico / Superior)|04/01/2027|funcamp-sp-abre-selecoes-para-os-cargos-de-tecnico-de-enfermagem-e-assistente-administrativo
+MG|Fhemig - Fundação Hospitalar do Estado de Minas Gerais|-|31|Médico (Superior)|17/12/2026|fhemig-mg-abre-31-vagas-para-medicos-com-salarios-de-ate-13212
+MG|Fhemig - Fundação Hospitalar do Estado de Minas Gerais|-|1|Enfermeiro Especialista (Superior)|17/12/2026|fhemig-mg-abre-selecao-para-enfermeiro-especialista-com-salario-de-6145
+MG|Fhemig - Fundação Hospitalar do Estado de Minas Gerais|-|1|Médico Auditor (Superior)|17/12/2026|fhemig-mg-abre-selecao-para-medicos-com-salarios-de-7040
+MG|HOB - Hospital Metropolitano Odilon Behrens|-|CR|Médico (Superior)|17/12/2026|hospital-metropolitano-odilon-behrens-mg-abre-selecao-para-medicos-com-salarios-de-ate-18067
+MG|UFMG - Universidade Federal de Minas Gerais|-|1|Professor Assistente (Superior)|08/04/2027|ufmg-mg-abre-concurso-publico-para-professor-assistente-em-genomica-animal
+PR|IFPR - Instituto Federal de Educação, Ciência e Tecnologia do Paraná|-|1|Professor substituto (Superior)|21/12/2026>13/01/2027|ifpr-pr-abre-processo-seletivo-para-professor-substituto-de-engenharia-de-pesca-e-areas-afins
+RS|IFSul - Instituto Federal de Educação, Ciência e Tecnologia Sul-rio-grandense|-|1|Professor substituto (Superior)|16/12/2026|ifsul-rs-abre-processo-seletivo-para-professor-substituto-de-letras-e-ingles
+SC|CIM-AMFRI - Consórcio Intermunicipal Multifinalitário da Região da AMFRI|-|0|Contador, Médico Veterinário (Superior)|18/12/2026|cim-amfri-sc-abre-processo-seletivo-com-salarios-de-11569-para-nivel-superior
+SC|IFC - Instituto Federal de Educação, Ciência e Tecnologia Catarinense|-|2|Professor Substituto (Superior)|31/12/2026|ifc-sc-abre-processos-seletivos-para-professores-em-concordia-e-araquari
