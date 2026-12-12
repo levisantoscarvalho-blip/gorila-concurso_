@@ -626,7 +626,7 @@ RJ|UERJ - Universidade do Estado do Rio de Janeiro|-|1|Professor Assistente (Sup
 RJ|UERJ - Universidade do Estado do Rio de Janeiro|-|1|Professor Assistente (Superior)|13/11/2026|uerj-abre-concurso-publico-para-professor-assistente-na-area-de-pediatria-em-cabo-frio
 RS|FHGV - Fundação Hospitalar Getúlio Vargas|-|0|Médico (Superior)|04/12/2026|fundacao-hospitalar-getulio-vargas-rs-abre-processo-seletivo-para-medicos
 GO|SANEAGO - Saneamento de Goiás S.A.|-|CR|Jovem Aprendiz (Fundamental / Médio)|24/11/2026|saneago-go-abre-processo-seletivo-para-o-programa-jovem-aprendiz
-AC|PCAC - Polícia Civil do Estado do Acre|-|139|Vários Cargos (Superior)|11/11/2026>14/12/2026|policia-civil-do-estado-do-acre-pcac-e-sead-ac-abrem-concurso-publico-com-salarios-de-ate-19505
+AC|PCAC - Polícia Civil do Estado do Acre|-|139|Vários Cargos (Superior)|14/01/2027|policia-civil-do-estado-do-acre-pcac-e-sead-ac-abrem-concurso-publico-com-salarios-de-ate-19505
 SP|UFABC - Fundação Universidade Federal do ABC|-|79|Professor assistente (Superior)|30/11/2026>28/01/2027|ufabc-sp-abre-concurso-publico-para-professores
 MG|IPSEMG - Instituto de Previdência dos Servidores do Estado de Minas Gerais|-|99|Vários Cargos (Superior)|12/11/2026|ipsemg-retifica-processo-seletivo-com-vagas-para-residencia-medica
 MG|UNIFAL - Universidade Federal de Alfenas|-|1|Professor Substituto (Superior)|23/11/2026|unifal-mg-abre-vaga-para-professor-substituto-de-ciencias-atuariais-em-varginha
@@ -809,3 +809,11 @@ SP|Faculdade de Tecnologia de Jahu|-|1|Professor de Ensino Superior (Superior)|1
 MG|CISALP - Consórcio Intermunicipal de Saúde da Microrregião do Alto Paranaíba|-|3|Técnico de Enfermagem, Técnico de Farmácia (Ensino Técnico)|16/12/2026|cisalp-mg-abre-processos-seletivos-para-cadastro-reserva-de-niveis-tecnicos-em-duas-cidades
 ES|INVISA - Instituto Vida e Saúde|-|0|Auxiliar de Serviços Gerais, Cuidador (Fundamental / Médio)|14/12/2026|invisa-es-abre-selecao-para-auxiliar-de-servicos-gerais-e-cuidador-em-quatro-cidades
 GO|IFG - Instituto Federal de Educação, Ciência e Tecnologia de Goiás|-|6|Professor substituto (Superior)|14/12/2026|ifg-go-abre-processo-seletivo-para-professores-substitutos-com-salarios-de-ate-8340
+SP|FASCAMP - Fundação da Área da Saúde de Campinas|-|3|Assistente Social, Eletricista, Recepcionista (Médio / Superior)|05/01/2027|fascamp-sp-anuncia-3-vagas-para-assistente-social-eletricista-e-recepcionista-no-hospital-regional-de-piracicaba
+RS|IFFar - Instituto Federal Farroupilha|-|2|Professor substituto (Superior)|14/12/2026|iffar-rs-abre-vagas-para-professor-substituto-em-frederico-westphalen
+RS|UFRGS - Universidade Federal do Rio Grande do Sul|-|25|Professor do Magistério Superior (Superior)|16/12/2026|ufrgs-rs-abre-concurso-publico-com-25-vagas-para-professores-do-magisterio-superior
+SC|Fundação InoversaSul|-|32|Auxiliar de Sala, Professor (Superior)|15/12/2026|fundacao-inoversasul-sc-abre-32-vagas-para-auxiliar-de-sala-e-professores
+SC|UNC - Universidade do Contestado|-|9|Professor (Superior)|14/12/2026|unc-sc-abre-processo-seletivo-para-9-vagas-de-professor-de-ensino-superior-em-diversas-areas
+SC|UNC - Universidade do Contestado|-|2|Professor de ensino superior (Superior)|14/12/2026|unc-sc-abre-selecao-para-professores-de-medicina-em-duas-areas-especificas
+GO|IFG - Instituto Federal de Educação, Ciência e Tecnologia de Goiás|-|2|Professor substituto (Superior)|14/12/2026|ifg-go-abre-selecao-para-professores-de-engenharia-com-remuneracao-ate-8340
+MT|UFMT - Universidade Federal de Mato Grosso|-|0|Professor substituto (Superior)|25/01/2027>02/02/2027|ufmt-mt-abre-processos-seletivos-para-professores-substitutos-de-arquitetura-e-urbanismo

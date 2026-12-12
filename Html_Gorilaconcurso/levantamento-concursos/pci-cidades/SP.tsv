@@ -4087,7 +4087,7 @@ bilac	Bilac	Prefeitura de Bilac	Professores	Superior	0			2014-08-08	prefeitura-d
 bilac	Bilac	Prefeitura de Bilac	Vários Cargos	Médio / Superior	12			2014-04-30	prefeitura-de-bilac-sp-retifica-cp-e-ps-com-17-vagas-de-todos-os-niveis	ea
 bilac	Bilac	Prefeitura de Bilac	Vários Cargos	Fundamental / Superior	17			2013-09-05	prefeitura-de-bilac-sp-abre-17-vagas-para-cargos-de-nivel-superior-e-fundamental	ea
 bilac	Bilac	Prefeitura de Bilac	Vários Cargos	Fundamental / Médio / Superior	49			2012-03-08	prefeitura-de-bilac-sp-abre-concurso-com-49-vagas-e-salarios-de-ate-2-5-mil	ea
-birigui	Birigüi	Prefeitura de Birigui	Vários Cargos	Fundamental / Médio / Técnico / Superior	171			2026-12-10	prefeitura-de-birigui-sp-abre-concurso-publico-com-salarios-de-ate-13881	da
+birigui	Birigüi	Prefeitura de Birigui	Vários Cargos	Fundamental / Médio / Técnico / Superior	171			2027-01-07	prefeitura-de-birigui-sp-abre-concurso-publico-com-salarios-de-ate-13881	na
 birigui	Birigüi	Prefeitura de Birigui	Professor Auxiliar	Superior	10			2026-10-29	prefeitura-de-birigui-sp-prorroga-inscricoes-de-concurso-publico-para-professores-auxiliares	ea
 birigui	Birigüi	Prefeitura de Birigui	Coletor de Lixo	Fundamental	10			2026-09-16	prefeitura-de-birigui-sp-abre-processo-seletivo-para-coletores-de-lixo	ea
 birigui	Birigüi	Prefeitura de Birigui	Farmacêutico, Fisioterapeuta, Preparador Físico	Médio / Técnico / Superior	8			2026-04-30	prefeitura-de-birigui-sp-abre-processo-seletivo-com-salarios-de-ate-6-4-mil	ea
@@ -5664,9 +5664,11 @@ campina-do-monte-alegre	Campina do Monte Alegre	Prefeitura de Campina do Monte A
 campina-do-monte-alegre	Campina do Monte Alegre	Prefeitura de Campina do Monte Alegre	Vários Cargos	Médio / Superior	35			2009-01-09	40-vagas-para-a-prefeitura-de-campina-do-monte-alegre-sp	ea
 campinas	Campinas	Unicamp - Universidade Estadual de Campinas	Professor Doutor	Superior	1			2027-01-13	unicamp-sp-abre-concurso-publico-para-professor-doutor-com-salario-de-ate-16994	na
 campinas	Campinas	Prefeitura de Campinas	Guarda Municipal	Ensino Médio	100			2027-01-08	prefeitura-de-campinas-sp-abre-100-vagas-para-guarda-municipal-de-3-classe	da
+campinas	Campinas	Funcamp - Fundação de Desenvolvimento da Unicamp	Técnico de Enfermagem, Assistente Administrativo	Técnico / Superior	2			2027-01-04	funcamp-sp-abre-selecoes-para-os-cargos-de-tecnico-de-enfermagem-e-assistente-administrativo	na
 campinas	Campinas	Unicamp - Universidade Estadual de Campinas	Professor Doutor	Superior	1			2026-12-23	unicamp-sp-abre-concurso-para-professor-doutor-na-area-de-neonatologia	na
+campinas	Campinas	Funcamp - Fundação de Desenvolvimento da Unicamp	Analista Fiscal Júnior, Analista Contábil Júnior	Superior	2			2026-12-18	funcamp-sp-abre-processos-seletivos-para-analista-fiscal-e-contabil-com-salarios-de-4659	na
 campinas	Campinas	FCM - Faculdade de Ciências Médicas	Médico	Superior	1			2026-12-16	funcamp-sp-abre-processo-seletivo-para-medico-da-familia-e-comunidade-na-fcm-unicamp	na
-campinas	Campinas	Funcamp - Fundação de Desenvolvimento da Unicamp	Analista em Gestão de Concursos Júnior	Superior	1			2026-12-10	funcamp-sp-abre-processo-seletivo-para-cargo-de-analista-em-gestao-de-concursos-junior	na
+campinas	Campinas	Funcamp - Fundação de Desenvolvimento da Unicamp	Analista em Gestão de Concursos Júnior	Superior	1			2026-12-10	funcamp-sp-abre-processo-seletivo-para-cargo-de-analista-em-gestao-de-concursos-junior	ea
 campinas	Campinas	SETEC - Serviços Técnicos Gerais	Procurador	Superior	1			2026-12-04	setec-campinas-sp-abre-concurso-publico-para-o-cargo-de-procurador	ea
 campinas	Campinas	SETEC - Serviços Técnicos Gerais de Campinas	Vários Cargos	Fundamental / Médio / Técnico / Superior	39			2026-12-04	setec-campinas-sp-abre-concurso-publico-com-salarios-de-ate-10428	ea
 campinas	Campinas	Unicamp - Universidade Estadual de Campinas	Professor Doutor	Superior	1			2026-12-02	unicamp-sp-abre-concurso-para-professor-doutor-na-area-de-engenharia-eletrica-e-computacao	ea
@@ -5860,8 +5862,6 @@ campinas	Campinas	FUNCAMP - Fundação de Desenvolvimento da Unicamp	Auxiliar de
 campinas	Campinas	Unicamp - Universidade Estadual de Campinas	Vários Cargos	Médio / Técnico / Superior	17			2025-08-25	unicamp-sp-divulga-retificacao-de-um-dos-concursos-publicos	ea
 campinas	Campinas	FUNCAMP - Fundação de Desenvolvimento da Unicamp	Técnico em Radiologia	Ensino Técnico	1			2025-08-22	funcamp-lanca-edital-de-processo-seletivo-para-cargo-de-tecnico-em-radiologia	ea
 campinas	Campinas	FUNCAMP - Fundação de Desenvolvimento da Unicamp - Campinas	Médico Clínico Geral	Superior	1			2025-08-22	funcamp-abre-processo-seletivo-para-medico-clinico-geral	ea
-campinas	Campinas	Unicamp - Universidade Estadual de Campinas	Professor Titular	Superior	1			2025-08-08	concurso-publico-para-professor-titular-e-aberto-pela-unicamp	ea
-campinas	Campinas	FCM - Faculdade de Ciências Médicas	Médico Ginecologista	Superior	1			2025-08-07	funcamp-abre-vaga-para-medico-ginecologista-em-campinas-sp	ea
 campo-limpo-paulista	Campo Limpo Paulista	Câmara de Campo Limpo Paulista	Vários Cargos	Médio / Técnico / Superior	3			2026-03-10	camara-de-campo-limpo-paulista-sp-retifica-concurso-publico-com-salarios-de-ate-10-6-mil	ea
 campo-limpo-paulista	Campo Limpo Paulista	Etec - Escola Técnica Estadual de Campo Limpo Paulista	Professor de Ensino Médio e Técnico	Superior	0	CR		2026-01-29	etec-de-campo-limpo-paulista-sp-abre-dois-processos-seletivos-para-docentes	ea
 campo-limpo-paulista	Campo Limpo Paulista	Etec - Escola Técnica - Campo Limpo Paulista	Professor de Ensino Médio e Técnico	Superior	0			2026-01-09	etec-de-campo-limpo-paulista-sp-abre-inscricoes-para-dois-processos-seletivos	ea
@@ -11155,6 +11155,7 @@ guaruja	Guarujá	Prefeitura de Guarujá	Vários Cargos	Médio / Superior	9			200
 guaruja	Guarujá	Prefeitura de Guarujá	Agente de Controle de Endemias	Fundamental	52			2008-06-12	52-vagas-para-agente-de-controle-de-endemias-na-prefeitura-de-guaruja-sp	ea
 guaruja	Guarujá	Prefeitura de Guarujá	Médicos e Psicólogo	Superior	703			2008-04-11	prefeitura-de-guaruja-sp-oferece-703-vagas-de-ate-1464	ea
 guaruja	Guarujá	Prefeitura de Guarujá	Vários Cargos	Fundamental / Médio / Superior	956			2007-10-16	concurso-publico-da-prefeitura-de-guaruja-sp-oferece-956-vagas	ea
+guarulhos	Guarulhos	Prefeitura de Guarulhos	Analista de Tecnologia da Informação	Superior	10			2027-01-20	prefeitura-de-guarulhos-sp-abre-concurso-com-10-vagas-para-analista-de-tecnologia-da-informacao	na
 guarulhos	Guarulhos	Prefeitura de Guarulhos	Vários Cargos	Fundamental	12			2027-01-05	prefeitura-de-guarulhos-sp-abre-concurso-publico-com-12-vagas-para-profissionais-de-manutencao-e-motoristas	na
 guarulhos	Guarulhos	UNIFESP - Universidade Federal de São Paulo	Professor Assistente A Substituto	Superior	1			2026-11-17	unifesp-abre-vaga-para-professor-substituto-na-area-de-linguistica-em-guarulhos-sp	ea
 guarulhos	Guarulhos	Prefeitura de Guarulhos	Vários Cargos	Superior	22			2026-10-29	prefeitura-de-guarulhos-sp-abre-vagas-para-programas-de-residencia-multiprofissional-em-saude	ea
@@ -11354,7 +11355,6 @@ guarulhos	Guarulhos	Prefeitura de Guarulhos	Vários Cargos	Fundamental / Médio	
 guarulhos	Guarulhos	UNIFESP - Universidade Federal de São Paulo	Professor Assistente	Superior	1			2014-05-05	oportunidade-para-professor-assistente-na-unifesp	ea
 guarulhos	Guarulhos	FATEC Guarulhos	Professor Assistente	Superior	1			2014-05-02	fatec-de-guarulhos-sp-abre-uma-vaga-para-professor-assistente	ea
 guarulhos	Guarulhos	FATEC Guarulhos	Professor Pleno	Superior	1			2014-04-16	oportunidade-para-professor-pleno-na-fatec-de-guarulhos-sp	ea
-guarulhos	Guarulhos	Prefeitura de Guarulhos	Médicos	Superior	95			2014-04-16	prefeitura-de-guarulhos-sp-prorroga-inscricoes-de-cp-com-95-vagas-para-medicos	ea
 guatapara	Guatapará	Prefeitura de Guatapará	Agente Comunitário de Saúde, Técnico Agrícola, PEB II	Médio / Técnico / Superior	0	CR		2026-11-01	prefeitura-de-guatapara-sp-abre-selecao-para-cadastro-de-reserva-em-diversas-areas	ea
 guatapara	Guatapará	Prefeitura de Guatapará	Vários Cargos	Fundamental / Médio / Técnico / Superior	0	CR		2026-02-17	prefeitura-de-guatapara-sp-abre-processo-seletivo-para-diversos-cargos	ea
 guatapara	Guatapará	Prefeitura de Guatapará	Vários Cargos	Fundamental / Médio / Superior	0			2024-02-29	prefeitura-de-guatapara-sp-retifica-novamente-edital-do-concurso-publico	ea
@@ -18034,6 +18034,7 @@ matao	Matão	Prefeitura de Matão	Procurador Jurídico	Superior	4			2010-12-10	4
 matao	Matão	Prefeitura de Matão	Ag. Com. Saúde e Ag. Comb. Endemias	Fundamental	80			2010-11-04	prefeitura-de-matao-sp-oferece-vagas-para-diversos-cargos-e-niveis	ea
 matao	Matão	Prefeitura de Matão	Professores	Técnico / Superior	0			2010-02-26	vagas-para-professor-na-prefeitura-de-matao-sp	ea
 matao	Matão	Prefeitura de Matão	Vários Cargos	Superior	4				prefeitura-de-matao-sp-suspende-concurso-publico-de-nivel-superior	suspenso
+maua	Mauá	Prefeitura de Mauá	Médico, Médico Plantonista	Superior	0			2026-12-13	prefeitura-de-maua-sp-abre-processo-seletivo-para-diversas-especialidades-medicas-com-salarios-por-hora	na
 maua	Mauá	Prefeitura de Mauá	Vários Cargos	Superior	3			2026-10-27	prefeitura-de-maua-sp-abre-processo-seletivo-para-medicos-de-diversas-especialidades	ea
 maua	Mauá	Prefeitura do Município de Mauá	Guarda Civil Municipal - 3ª classe	Ensino Médio	100			2026-10-08	prefeitura-de-maua-sp-abre-concurso-com-100-vagas-para-guardas-civis-municipais	ea
 maua	Mauá	Prefeitura de Mauá	Vários Cargos	Superior	3			2026-09-17	prefeitura-de-maua-sp-abre-processo-seletivo-para-medicos-de-diversas-areas	ea
@@ -18233,7 +18234,6 @@ maua	Mauá	FATEC Mauá	Professor Assistente	Superior	1			2013-02-20	fatec-maua-s
 maua	Mauá	FATEC Mauá	Professor Associado	Superior	1			2013-02-13	fatec-maua-abre-inscricoes-para-professor-associado	ea
 maua	Mauá	FATEC Mauá	Professor Associado	Superior	1			2013-02-12	fatec-maua-sp-abre-vaga-para-professor-associado	ea
 maua	Mauá	FATEC Mauá	Professor Associado	Superior	1			2013-01-05	fatec-maua-sp-abre-vaga-para-docente-na-area-de-eletrica-industrial	ea
-maua	Mauá	FATEC Mauá	Professor Associado	Superior	1			2013-01-05	fatec-maua-sp-abre-vaga-para-docente-na-disciplina-de-matematica	ea
 mendonca	Mendonça	Prefeitura de Mendonça	Auxiliar de Desenvolvimento Infantil	Médio / Superior	1			2026-01-23	prefeitura-de-mendonca-sp-abre-novo-processo-seletivo-para-auxiliar-de-desenvolvimento-infantil	ea
 mendonca	Mendonça	Prefeitura de Mendonça	Vários Cargos	Fundamental / Médio / Superior	0			2025-01-06	prefeitura-de-mendonca-sp-abre-processo-seletivo-para-diversos-cargos	ea
 mendonca	Mendonça	Prefeitura de Mendonça	Vários Cargos	Alfabetizado / Fundamental / Médio / Técnico / Superior	0			2023-12-20	prefeitura-de-mendonca-sp-publica-um-novo-edital-de-concurso-publico	ea
@@ -21970,6 +21970,7 @@ pedro-de-toledo	Pedro de Toledo	Prefeitura de Pedro de Toledo	Vários Cargos	Fun
 pedro-de-toledo	Pedro de Toledo	Prefeitura de Pedro de Toledo	Vários Cargos	Médio / Superior	5			2012-02-09	publicada-retificacao-i-da-selecao-de-pedro-de-toledo-sp	ea
 pedro-de-toledo	Pedro de Toledo	Prefeitura de Pedro de Toledo	Vários Cargos	Médio / Superior	12			2010-01-26	prefeitura-pedro-de-toledo-sp-oferece-20-vagas-de-ate-7000	ea
 pedro-de-toledo	Pedro de Toledo	Prefeitura de Pedro de Toledo	Vários Cargos	Fundamental / Médio / Superior	33			2008-04-07	33-vagas-de-ate-1496-para-a-prefeitura-de-pedro-de-toledo-sp	ea
+penapolis	Penápolis	FUNEPE - Fundação Educacional de Penápolis	Auxiliar de Manutenção	Fundamental	0			2027-01-18	funepe-sp-abre-selecao-para-auxiliar-de-manutencao-com-inscricoes-gratuitas	na
 penapolis	Penápolis	Prefeitura de Penápolis	Vários Cargos	Fundamental / Médio / Técnico / Superior	36		2026-12-17	2027-01-13	prefeitura-de-penapolis-sp-abre-concurso-publico-com-36-vagas-e-salarios-de-ate-3955	na
 penapolis	Penápolis	Prefeitura de Penápolis	Merendeira Temporária, Professor II Temporário	Fundamental / Superior	19			2026-09-07	prefeitura-de-penapolis-sp-abre-processo-seletivo-para-merendeira-e-professor-ii	ea
 penapolis	Penápolis	CIMPE - Consórcio Intermunicipal da Microrregião de Penápolis	Terapeuta Ocupacional	Superior	1			2026-06-21	cimpe-sp-abre-vaga-para-terapeuta-ocupacional-com-salario-de-3493	ea
@@ -22988,6 +22989,7 @@ piraju	Piraju	Prefeitura de Piraju	Área da Educação	Superior	101			2010-12-23
 piraju	Piraju	Diretoria de Ensino - Região Piraju	Agente de Serviços Escolares	Fundamental	0			2010-05-28	vagas-para-agente-de-servicos-escolares-na-diretoria-de-ensino-regiao-piraju	ea
 piraju	Piraju	Prefeitura de Piraju	Professores	Magistério / Superior	0			2009-11-16	vagas-para-professores-de-ate-1015-na-prefeitura-de-piraju-sp	ea
 piraju	Piraju	Prefeitura de Piraju	Agente Comunitário de Saúde	Fundamental	6			2009-06-28	32-vagas-para-prefeitura-de-piraju-sp	ea
+pirajui	Pirajuí	Prefeitura de Pirajuí	Vários Cargos	Médio / Superior	13			2026-12-20	prefeitura-de-pirajui-sp-abre-processo-seletivo-com-13-vagas-e-salarios-de-ate-5350	na
 pirajui	Pirajuí	Câmara de Pirajuí	Vários Cargos	Médio / Superior	5			2026-07-26	camara-de-pirajui-sp-divulga-retificacao-de-concurso-publico-com-salarios-de-ate-5269	ea
 pirajui	Pirajuí	SAAE - Serviço Autônomo de Água e Esgoto de Pirajuí	Vários Cargos	Fundamental / Médio / Superior	6			2024-09-26	saae-de-pirajui-sp-abre-inscricoes-para-novo-edital-de-concurso-publico	ea
 pirajui	Pirajuí	Prefeitura de Pirajuí	Vários Cargos	Fundamental / Médio / Superior	14			2024-05-05	prefeitura-de-pirajui-sp-retifica-concurso-publico-com-remuneracoes-de-ate-5-3-mil	ea
@@ -25269,6 +25271,7 @@ ribeirao-pires	Ribeirão Pires	Prefeitura de Ribeirão Pires	Vários Cargos	Fund
 ribeirao-pires	Ribeirão Pires	Prefeitura de Ribeirão Pires	Vários Cargos	Fundamental / Médio / Superior	314			2008-04-30	314-ofertas-de-trabalho-na-prefeitura-de-ribeirao-pires-sp	ea
 ribeirao-preto	Ribeirão Preto	USP - Universidade de São Paulo	Professor Titular	Superior	1			2027-05-31	usp-ribeirao-preto-sp-abre-vaga-para-professor-titular-com-salario-de-25261	na
 ribeirao-preto	Ribeirão Preto	USP - Universidade de São Paulo	Professor Titular	Superior	2			2027-04-16	usp-abre-concursos-para-professores-na-faculdade-de-economia-administracao-e-contabilidade-de-ribeirao-preto-sp	na
+ribeirao-preto	Ribeirão Preto	Prefeitura de Ribeirão Preto	Vários Cargos	Superior	0	CR		2026-12-14	prefeitura-de-ribeirao-preto-sp-abre-processos-seletivos-para-professores-com-foco-em-educacao-especial-e-libras	na
 ribeirao-preto	Ribeirão Preto	HCFMRP - Hospital das Clínicas da Faculdade de Medicina de Ribeirão Preto da Universidade de São Paulo	Médico I	Superior	1			2026-11-27	hcfmrp-usp-abre-concurso-publico-para-medico-na-area-de-alergia-e-imunologia	ea
 ribeirao-preto	Ribeirão Preto	HCFMRP-USP - Hospital das Clínicas da Faculdade de Medicina de Ribeirão Preto da Universidade de São Paulo	Médico I	Superior	3			2026-11-27	hcfmrp-usp-abre-tres-concursos-publicos-para-medicos	ea
 ribeirao-preto	Ribeirão Preto	USP - Faculdade de Direito de Ribeirão Preto da Universidade de São Paulo	Professor Contratado III	Superior	1			2026-11-24	usp-abre-processo-seletivo-para-professor-na-area-de-filosofia-e-sociologia-do-direito-em-ribeirao-preto	ea
@@ -25466,7 +25469,6 @@ ribeirao-preto	Ribeirão Preto	FMRP - Faculdade de Medicina de Ribeirão Preto d
 ribeirao-preto	Ribeirão Preto	FMRP - Faculdade de Medicina de Ribeirão Preto da USP	Professor Doutor	Superior	1			2024-05-20	usp-de-ribeirao-preto-divulga-novo-concurso-publico-na-faculdade-de-medicina	ea
 ribeirao-preto	Ribeirão Preto	USP - Universidade de São Paulo	Professor Doutor	Superior	1			2024-05-20	usp-ffcl-de-ribeirao-preto-promove-um-novo-concurso-publico	ea
 ribeirao-preto	Ribeirão Preto	USP - Universidade de São Paulo	Professor Doutor	Superior	1			2024-05-17	usp-escola-de-enfermagem-de-ribeirao-preto-abre-uma-vaga-em-novo-concurso-publico	ea
-ribeirao-preto	Ribeirão Preto	FMRP - Faculdade de Medicina de Ribeirão Preto da USP	Professor Doutor	Superior	1			2024-05-16	usp-faculdade-de-medicina-de-ribeirao-preto-divulga-um-novo-concurso-publico	ea
 rifaina	Rifaina	Câmara de Rifaina	Vários Cargos	Médio / Superior	4			2026-08-24	camara-de-rifaina-sp-abre-concurso-com-salarios-de-ate-7018	ea
 rifaina	Rifaina	Prefeitura de Rifaina	Professor PEB II	Superior	2			2026-08-06	prefeitura-de-rifaina-sp-anuncia-concurso-publico-para-cargo-de-professor-peb-ii-sala-de-aee	ea
 rifaina	Rifaina	Prefeitura de Rifaina	Vários Cargos	Fundamental / Médio / Superior	17			2025-10-22	prefeitura-de-rifaina-sp-abre-concurso-publico-para-diversas-areas	ea
@@ -29690,6 +29692,7 @@ sao-paulo	São Paulo	USP - Universidade de São Paulo	Vários Cargos	Médio / Su
 sao-paulo	São Paulo	IFSP - Instituto Federal de Educação, Ciência e Tecnologia de São Paulo	Professor substituto	Superior	80			2027-01-05	ifsp-sp-abre-processo-seletivo-para-professor-substituto-com-salarios-de-ate-8340	na
 sao-paulo	São Paulo	IFSP - Instituto Federal de Educação, Ciência e Tecnologia de São Paulo	Técnico de Laboratório, Analista de Tecnologia da Informação, Engenheiro de Segurança do Trabalho	Técnico / Superior	6			2027-01-04	ifsp-abre-concurso-publico-para-cargos-tecnico-administrativos	na
 sao-paulo	São Paulo	HFASP - Hospital de Força Aérea de São Paulo	Vários Cargos	Superior	12			2027-01-04	hfasp-sp-abre-selecao-para-residencia-multiprofissional	na
+sao-paulo	São Paulo	SME - Secretaria Municipal de Educação de São Paulo	Vários Cargos	Médio / Superior	0			2026-12-23	sme-sao-paulo-sp-abre-selecao-para-cadastro-reserva-de-professores-temporarios	na
 sao-paulo	São Paulo	IPA - Instituto de Pesquisas Ambientais	Pesquisador Científico I A	Superior	98			2026-12-22	ipa-sp-abre-concurso-publico-para-pesquisadores-cientificos	na
 sao-paulo	São Paulo	SP-Águas - Agência de Águas do Estado de São Paulo	Vários Cargos	Superior	190			2026-12-17	sp-aguas-sp-abre-concurso-publico-com-salarios-de-ate-12070	da
 sao-paulo	São Paulo	USP - Universidade de São Paulo	Professor Titular	Superior	3			2026-12-14	usp-abre-concursos-publicos-para-professores-titulares-em-diversas-areas-de-atuacao	na
@@ -29868,7 +29871,6 @@ sao-paulo	São Paulo	Fatec - Faculdade de Tecnologia - São Paulo	Professor do E
 sao-paulo	São Paulo	USP - Universidade de São Paulo	Professor Doutor	Superior	2			2026-01-13	usp-abre-concurso-publico-para-dois-professores	ea
 sao-paulo	São Paulo	USP - Universidade de São Paulo	Professor Doutor	Superior	1			2026-01-13	usp-publica-edital-de-concurso-publico-com-uma-vaga-para-cargo-de-professor	ea
 sao-paulo	São Paulo	CRB-8 - Conselho Regional de Biblioteconomia do Estado de São Paulo	Técnico Administrativo, Fiscal / Bibliotecário	Médio / Superior	2			2026-01-12	crb-8-regiao-abre-concurso-publico-com-vagas-em-sao-paulo	ea
-sao-paulo	São Paulo	USP - Universidade de São Paulo	Professor Doutor	Superior	2			2026-01-12	usp-escola-politecnica-abre-dois-concursos-publicos	ea
 sao-pedro	São Pedro	Prefeitura de São Pedro	Vários Cargos	Superior	31			2026-12-27	prefeitura-de-sao-pedro-sp-abre-selecao-com-31-vagas-para-professores-de-nivel-superior	na
 sao-pedro	São Pedro	SAAESP - Serviço Autônomo de Água e Esgoto do Município de São Pedro	Vários Cargos	Fundamental / Médio / Superior	17			2026-07-21	saaesp-de-sao-pedro-sp-publica-edital-retificado-de-concurso-publico	ea
 sao-pedro	São Pedro	Etec - Escola Técnica Estadual Gustavo Teixeira	Professor de Ensino Médio e Técnico	Superior	0	CR		2026-01-29	etec-de-sao-pedro-sp-abre-inscricoes-para-seis-processos-seletivos	ea
@@ -31761,6 +31763,7 @@ tabatinga	Tabatinga	Prefeitura de Tabatinga	Professores	Magistério / Superior	0
 tabatinga	Tabatinga	Prefeitura de Tabatinga	Professores	Magistério / Superior	0			2010-01-15	vagas-para-professores-na-prefeitura-de-tabatinga-sp	ea
 tabatinga	Tabatinga	Prefeitura de Tabatinga	Área da Saúde	Fundamental / Superior	39			2009-09-04	prefeitura-de-tabatinga-sp-oferece-39-vagas-na-area-da-saude	ea
 tabatinga	Tabatinga	Prefeitura de Tabatinga	Vários Cargos	Fundamental / Médio / Superior	272			2009-03-27	prefeitura-de-tabatinga-sp-oferece-272-vagas	ea
+taboao-da-serra	Taboão da Serra	Câmara de Taboão da Serra	Vários Cargos	Fundamental / Médio / Técnico / Superior	21			2027-01-11	camara-de-taboao-da-serra-sp-abre-concurso-publico-com-salarios-de-ate-10882	na
 taboao-da-serra	Taboão da Serra	IBFC - Instituto Brasileiro de Formação e Capacitação	Vários Cargos	Não informada	40			2026-12-01	ibfc-sp-abre-selecao-para-curso-gratuito-de-capacitacao-profissional-em-taboao-da-serra	ea
 taboao-da-serra	Taboão da Serra	Etec - Escola Técnica - Taboão da Serra	Professores de Ensino Médio e Técnico	Superior	0			2025-10-07	etec-de-taboao-da-serra-sp-abre-nove-editais-de-processos-seletivos-para-docentes	ea
 taboao-da-serra	Taboão da Serra	Etec - Escola Técnica - Taboão da Serra	Vários Cargos	Técnico / Superior	0			2025-10-06	etec-de-taboao-da-serra-sp-abre-10-editais-de-processos-seletivos-para-docentes	ea
