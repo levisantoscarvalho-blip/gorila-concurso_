@@ -1,7 +1,10 @@
-ROBÔ DO GORILA — 10/12/2026 20:45 (horário de Brasília)
-PCI hoje: 721 concursos com inscrições abertas
-novos concursos: 52 em cidades + 16 estaduais/sem cidade · 2 com data mudada (prorrogação/retificação)
-notícias: parte 0 pronta (70 nesta rodada)
+ROBÔ DO GORILA — 11/12/2026 21:11 (horário de Brasília)
+PCI hoje: 740 concursos com inscrições abertas
+CONFERIR: 'Prefeitura de Leopoldina' (MG) estava em municipais-previstos.txt e agora abriu inscrições — tirar dos previstos? prefeitura-de-leopoldina-mg-abre-selecao-para-psicologo-na-assistencia-social
+CONFERIR: 'Prefeitura de Leopoldina' (MG) estava em municipais-previstos.txt e agora abriu inscrições — tirar dos previstos? prefeitura-de-leopoldina-mg-abre-selecao-com-8-vagas-e-cadastro-reserva-na-assistencia-social
+CONFERIR: 'Prefeitura de São José dos Pinhais' (PR) estava em municipais-previstos.txt e agora abriu inscrições — tirar dos previstos? prefeitura-de-sao-jose-dos-pinhais-pr-abre-concurso-com-83-vagas-e-cadastro-reserva
+novos concursos: 66 em cidades + 10 estaduais/sem cidade · 7 com data mudada (prorrogação/retificação)
+notícias: parte 0 pronta (83 nesta rodada)
 AVISO GO 17232 vagas sem conferência, ficou 'a definir': seduce-go-retifica-um-dos-dois-processos-seletivos-com-mais-de-17-2-mil-vagas
 AVISO GO 7453 vagas sem conferência, ficou 'a definir': valparaiso-de-goias-go-prorroga-inscricoes-e-retifica-edital-001-2014
 AVISO MT 5156 vagas sem conferência, ficou 'a definir': prefeitura-de-varzea-grande-mt-retifica-processo-seletivo-com-vagas-para-a-educacao
@@ -9,7 +12,7 @@ PE: 2244 concursos em 180 cidades · SEM CÓDIGO IBGE: São Caetano
 AVISO RJ 5146 vagas sem conferência, ficou 'a definir': prefeitura-de-belford-roxo-rj-anuncia-processo-seletivo-com-mais-de-5-mil-vagas
 AVISO RJ 7617 vagas sem conferência, ficou 'a definir': 7617-vagas-na-prefeitura-de-nova-friburgo-rj
 AVISO RO 5089 vagas sem conferência, ficou 'a definir': prefeitura-de-porto-velho-ro-oferece-5089-vagas-de-ate-2339
-SP: 34416 concursos em 645 cidades · SEM CÓDIGO IBGE: Luiz Antônio
+SP: 34422 concursos em 645 cidades · SEM CÓDIGO IBGE: Luiz Antônio
 AVISO salário impossível (R$ 142229.65), não mostrado: fhgv-novo-processo-seletivo-para-contratacao-de-medico-e-anunciado-em-sapucaia-do-sul-rs
 AVISO taxa impossível (R$ 2506.23), não mostrada: concurso-publico-e-retificado-pela-prefeitura-de-quatis-rj
 AVISO salário impossível (R$ 106002.35), não mostrado: prefeitura-de-rio-branco-do-ivai-pr-retifica-processo-seletivo
@@ -28,7 +31,7 @@ AVISO taxa impossível (R$ 1627.28), não mostrada: taboao-da-serra-sp-vagas-par
 AVISO taxa impossível (R$ 4231.6), não mostrada: uem-pr-abre-selecao-para-tecnico-em-laboratorio-com-salario-de-4-2-mil
 AVISO taxa impossível (R$ 2125.02), não mostrada: prefeitura-de-cajamar-sp-retifica-um-dos-editais-de-concursos-publicos
 AUDITORIA: 0 erros, 28 para conferir, 1 info (ver auditoria.txt)
-concursos nas cidades: 143404 (no ar: 143365) · detalhes: 142632 (no ar: 142580)
-levantamento estadual/municipal: 1064 (no ar: 1048)
+concursos nas cidades: 143461 (no ar: 143404) · detalhes: 142698 (no ar: 142632)
+levantamento estadual/municipal: 1074 (no ar: 1064)
 sintaxe conferida com o Node em 82 arquivos
 OK: pode publicar

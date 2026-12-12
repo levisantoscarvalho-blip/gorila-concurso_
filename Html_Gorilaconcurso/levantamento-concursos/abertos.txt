@@ -799,3 +799,13 @@ PR|IFPR - Instituto Federal de Educação, Ciência e Tecnologia do Paraná|-|1|
 RS|IFSul - Instituto Federal de Educação, Ciência e Tecnologia Sul-rio-grandense|-|1|Professor substituto (Superior)|16/12/2026|ifsul-rs-abre-processo-seletivo-para-professor-substituto-de-letras-e-ingles
 SC|CIM-AMFRI - Consórcio Intermunicipal Multifinalitário da Região da AMFRI|-|0|Contador, Médico Veterinário (Superior)|18/12/2026|cim-amfri-sc-abre-processo-seletivo-com-salarios-de-11569-para-nivel-superior
 SC|IFC - Instituto Federal de Educação, Ciência e Tecnologia Catarinense|-|2|Professor Substituto (Superior)|31/12/2026|ifc-sc-abre-processos-seletivos-para-professores-em-concordia-e-araquari
+AP|UNIFAP - Universidade Federal do Amapá|-|25|Professor Formador I ou II, Formador Convidado (Superior)|21/12/2026|unifap-ap-abre-selecao-com-25-vagas-para-professores-bolsistas-no-curso-de-licenciatura-indigena
+AP|UNIFAP - Universidade Federal do Amapá|-|7|Professor substituto (Superior)|21/12/2026>04/01/2027|unifap-ap-abre-processo-seletivo-para-7-vagas-de-professor-substituto-em-diversas-areas-do-conhecimento
+AL|Ufal - Universidade Federal de Alagoas|-|20|Instrutor (Superior)|13/12/2026|ufal-al-abre-selecao-para-bolsistas-com-20-vagas-e-cadastro-reserva-no-ctec-paespe
+BA|SEC - Secretaria da Educação do Estado da Bahia|-|2795|Vários Cargos (Médio / Superior)|22/12/2026|sec-ba-abre-selecao-com-mais-de-14-mil-vagas-para-professores-da-rede-estadual
+CE|ISGH - Instituto de Saúde e Gestão Hospitalar|-|1|Fonoaudiólogo(a) (Superior)|17/12/2026|isgh-ce-abre-processo-seletivo-para-fonoaudiologo-na-casa-de-cuidado-do-ceara
+RN|IFRN - Instituto Federal de Educação, Ciência e Tecnologia do Rio Grande do Norte|-|12|Docente bolsista, Docentes voluntários (Superior)|14/12/2026>20/01/2027|ifrn-rn-abre-processo-seletivo-com-10-vagas-para-docentes-bolsistas-em-projeto-espacial
+SP|Faculdade de Tecnologia de Jahu|-|1|Professor de Ensino Superior (Superior)|11/12/2026|fatec-de-jahu-sp-abre-vaga-para-professor-de-ensino-superior-em-meio-ambiente-e-recursos-hidricos
+MG|CISALP - Consórcio Intermunicipal de Saúde da Microrregião do Alto Paranaíba|-|3|Técnico de Enfermagem, Técnico de Farmácia (Ensino Técnico)|16/12/2026|cisalp-mg-abre-processos-seletivos-para-cadastro-reserva-de-niveis-tecnicos-em-duas-cidades
+ES|INVISA - Instituto Vida e Saúde|-|0|Auxiliar de Serviços Gerais, Cuidador (Fundamental / Médio)|14/12/2026|invisa-es-abre-selecao-para-auxiliar-de-servicos-gerais-e-cuidador-em-quatro-cidades
+GO|IFG - Instituto Federal de Educação, Ciência e Tecnologia de Goiás|-|6|Professor substituto (Superior)|14/12/2026|ifg-go-abre-processo-seletivo-para-professores-substitutos-com-salarios-de-ate-8340
