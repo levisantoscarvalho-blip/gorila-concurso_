@@ -121,6 +121,7 @@ barcarena	Barcarena	Prefeitura de Barcarena	Vários Cargos	Fundamental / Médio 
 barcarena	Barcarena	Prefeitura de Barcarena	Ag. Com. Saúde e Ag. Epidemiológico	Fundamental	119			2011-05-09	prorrogadas-as-inscricoes-do-concurso-001-2011-de-barcarena-para	ea
 barcarena	Barcarena	Prefeitura de Barcarena	Vários Cargos	Superior	220			2007-10-31	inscricoes-abertas-na-prefeitura-de-barcarena-pa	ea
 barcarena	Barcarena	Prefeitura de Barcarena	Fiscal de Tributos Municipais	Superior	5				prefeitura-de-barcarena-pa-suspende-concurso-publico	suspenso
+belem	Belém	UFPA - Universidade Federal do Pará	Professor regente	Superior	20			2026-12-23	ufpa-pa-abre-processo-seletivo-para-professores-de-ciencias-biologicas-com-20-vagas-e-cadastro-reserva	na
 belem	Belém	HOL - Hospital Ophir Loyola	Médico	Superior	54			2026-11-07	hospital-ophir-loyola-pa-anuncia-processos-seletivos-com-vagas-para-medicos	ea
 belem	Belém	FHCGV - Fundação Pública Estadual Hospital de Clínicas Gaspar Vianna	Vários Cargos	Médio / Técnico / Superior	215			2026-10-27	seplad-e-fhcgv-pa-prorrogam-inscricoes-para-concurso-publico	ea
 belem	Belém	CDP - Companhia Docas do Pará	Vários Cargos	Médio / Técnico / Superior	33			2026-08-24	companhia-docas-do-para-reabre-inscricoes-de-concursos-publicos	ea
@@ -320,7 +321,6 @@ belem	Belém	ITERPA - Instituto de Terras do Pará - Belém	Vários Cargos	Médi
 belem	Belém	UFRA - Universidade Federal Rural da Amazônia	Professor Substituto	Superior	26			2020-02-05	ufra-pa-retifica-processo-seletivo-mais-uma-vez	ea
 belem	Belém	HEMOPA - Fundação Centro de Hematologia e Hemoterapia	Vários Cargos	Médio / Superior	6			2019-12-26	hemopa-pa-abre-processo-seletivo-com-vagas-imediatas	ea
 belem	Belém	TRE - Tribunal Regional Eleitoral	Técnicos e Analistas Judiciários	Médio / Superior	3			2019-12-17	tre-pa-retifica-concurso-publico-de-nivel-medio-e-superior	ea
-belem	Belém	SECOM - Secretaria de Estado de Comunicação Social	Vários Cargos	Médio / Superior	6			2019-12-06	secom-pa-divulgou-processo-seletivo-para-capital-belem	ea
 belterra	Belterra	ICMBio - Instituto Chico Mendes de Conservação da Biodiversidade	Brigadista, Chefe de Esquadrão	Fundamental	0	CR		2026-05-08	icmbio-pa-abre-selecao-para-agentes-ambientais-na-flona-do-tapajos	ea
 belterra	Belterra	Prefeitura de Belterra	Agente Comunitário de Saúde	Ensino Médio	1			2026-05-06	prefeitura-de-belterra-pa-abre-selecao-para-agente-comunitario-de-saude	ea
 belterra	Belterra	Prefeitura de Belterra	Agente Comunitário de Saúde	Ensino Médio	4			2025-12-05	prefeitura-de-belterra-pa-retifica-processo-seletivo-para-agentes-comunitarios-de-saude	ea
@@ -480,7 +480,7 @@ chaves	Chaves	Prefeitura de Chaves	Vários Cargos	Fundamental / Médio / Superio
 chaves	Chaves	Prefeitura de Chaves	Vários Cargos	Fundamental / Médio / Superior	541				prefeitura-de-chaves-pa-suspende-concurso-publico	suspenso
 colares	Colares	Prefeitura de Colares	Vários Cargos	Ensino Médio	6			2023-04-05	prefeitura-de-colares-pa-realiza-um-novo-processo-seletivo	ea
 colares	Colares	Prefeitura de Colares	Agente Comunitário de Saúde	Fundamental	10			2011-06-09	colares-pa-divulga-retificacao-de-salario-referente-ao-edital-001-2011	ea
-conceicao-do-araguaia	Conceição do Araguaia	IFPA - Instituto Federal de Educação, Ciência e Tecnologia do Pará	Professor substituto	Superior	2			2026-12-06	ifpa-pa-abre-selecao-para-professores-substitutos-com-salarios-acima-de-5-mil	na
+conceicao-do-araguaia	Conceição do Araguaia	IFPA - Instituto Federal de Educação, Ciência e Tecnologia do Pará	Professor substituto	Superior	2			2026-12-06	ifpa-pa-abre-selecao-para-professores-substitutos-com-salarios-acima-de-5-mil	ea
 conceicao-do-araguaia	Conceição do Araguaia	IFPA - Instituto Federal de Educação, Ciência e Tecnologia	Professor Substituto	Superior	2			2024-08-23	ifpa-conceicao-do-araguaia-abre-inscricoes-para-novo-processo-seletivo	ea
 conceicao-do-araguaia	Conceição do Araguaia	Prefeitura de Conceição do Araguaia	Vários Cargos	Fundamental / Médio / Técnico / Superior	464			2024-07-10	concurso-publico-com-mais-de-460-vagas-da-prefeitura-de-conceicao-do-araguaia-pa-e-retificado	ea
 conceicao-do-araguaia	Conceição do Araguaia	IFPA - Instituto Federal de Educação, Ciência e Tecnologia	Professor Substituto	Superior	1			2023-11-24	ifpa-anuncia-retificacao-em-novo-processo-seletivo-para-docente-substituto	ea
@@ -670,6 +670,7 @@ mae-do-rio	Mãe do Rio	Prefeitura de Mãe do Rio	Vários Cargos	Médio / Superio
 mae-do-rio	Mãe do Rio	Prefeitura de Mãe do Rio	Agente Comunitário de Saúde e Agente de Combate à Endemias	Ensino Médio	34			2024-02-22	novo-processo-seletivo-tem-inscricoes-anunciadas-pela-prefeitura-de-mae-do-rio-pa	ea
 mae-do-rio	Mãe do Rio	Prefeitura de Mãe do Rio	Vários Cargos	Fundamental / Médio / Superior	497			2015-10-08	prefeitura-de-mae-do-rio-pa-retifica-concurso-com-aproximadamente-500-vagas	ea
 magalhaes-barata	Magalhães Barata	Prefeitura de Magalhães Barata	Vários Cargos	Fundamental / Médio / Superior	344			2019-08-30	concurso-publico-e-retificado-pela-prefeitura-de-magalhaes-barata-pa	ea
+maraba	Marabá	Unifesspa - Universidade Federal do Sul e Sudeste do Pará	Professor substituto	Superior	20		2026-12-15	2027-01-10	unifesspa-pa-abre-selecao-com-20-vagas-para-professor-substituto-e-salarios-de-ate-8340	na
 maraba	Marabá	Prefeitura de Marabá	Guarda Municipal	Ensino Médio	60			2026-12-28	prefeitura-de-maraba-pa-abre-concurso-publico-para-guarda-municipal	da
 maraba	Marabá	IFPA - Instituto Federal de Educação, Ciência e Tecnologia do Pará	Professor substituto	Superior	2			2026-11-15	ifpa-abre-selecao-para-professores-substitutos-de-engenharia-eletrica-e-engenharia-mecanica	ea
 maraba	Marabá	SSAM - Serviço de Saneamento Ambiental de Marabá	Vários Cargos	Fundamental / Médio / Técnico / Superior	0	CR		2026-09-25	prefeitura-de-maraba-pa-abre-selecao-para-cadastro-de-reserva-no-ssam	ea
@@ -776,7 +777,7 @@ maracana	Maracanã	Prefeitura de Maracanã	Vários Cargos	Fundamental / Médio /
 maracana	Maracanã	Prefeitura de Maracanã	Vários Cargos	Fundamental / Médio / Superior	143			2019-03-20	prefeitura-de-maracana-pa-retifica-concurso-publico-com-mais-de-140-vagas	ea
 marapanim	Marapanim	Prefeitura de Marapanim	Vários Cargos	Fundamental / Médio / Superior	212			2010-07-16	prefeitura-de-marapanim-pa-informa-que-a-nova-data-do-certame-sera-dia-22	ea
 marapanim	Marapanim	Prefeitura de Marapanim	Vários Cargos	Fundamental Incompleto / Fundamental / Médio / Técnico / Superior	380				prefeitura-de-marapanim-pa-suspende-concurso-publico-com-380-vagas-disponiveis	suspenso
-marituba	Marituba	Prefeitura de Marituba	Guarda Civil Municipal	Ensino Médio	60			2026-12-08	prefeitura-de-marituba-pa-reabre-inscricoes-de-concurso-publico-para-guarda-civil	da
+marituba	Marituba	Prefeitura de Marituba	Guarda Civil Municipal	Ensino Médio	60			2026-12-08	prefeitura-de-marituba-pa-reabre-inscricoes-de-concurso-publico-para-guarda-civil	ea
 marituba	Marituba	EMATER - Empresa de Assistência Técnica e Extensão Rural do Estado do Pará	Vários Cargos	Médio / Superior	28			2026-06-09	emater-pa-publica-editais-de-processos-seletivos-para-contratacao-de-profissionais-em-diversas-areas	ea
 marituba	Marituba	EMATER-PARÁ - Empresa de Assistência Técnica e Extensão Rural do Estado do Pará	Vários Cargos	Fundamental / Médio / Superior	24			2026-03-24	emater-pa-abre-processo-seletivo-com-24-vagas-e-salarios-de-ate-4-7-mil	ea
 marituba	Marituba	Prefeitura de Marituba	Monitores Voluntários	Médio / Superior	0			2025-12-16	prefeitura-de-marituba-pa-abre-processo-seletivo-para-monitores-voluntarios	ea

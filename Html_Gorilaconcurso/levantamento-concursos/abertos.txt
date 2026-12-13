@@ -817,3 +817,4 @@ SC|UNC - Universidade do Contestado|-|9|Professor (Superior)|14/12/2026|unc-sc-a
 SC|UNC - Universidade do Contestado|-|2|Professor de ensino superior (Superior)|14/12/2026|unc-sc-abre-selecao-para-professores-de-medicina-em-duas-areas-especificas
 GO|IFG - Instituto Federal de Educação, Ciência e Tecnologia de Goiás|-|2|Professor substituto (Superior)|14/12/2026|ifg-go-abre-selecao-para-professores-de-engenharia-com-remuneracao-ate-8340
 MT|UFMT - Universidade Federal de Mato Grosso|-|0|Professor substituto (Superior)|25/01/2027>02/02/2027|ufmt-mt-abre-processos-seletivos-para-professores-substitutos-de-arquitetura-e-urbanismo
+MG|SEE - Secretaria de Estado de Educação de Minas Gerais|-|CR|Professor de Educação Básica (Superior)|13/12/2026|see-mg-abre-inscricoes-extemporaneas-para-processos-seletivos-de-cadastro-reserva-no-estado

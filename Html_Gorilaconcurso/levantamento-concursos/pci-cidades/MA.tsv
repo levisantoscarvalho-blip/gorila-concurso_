@@ -131,8 +131,8 @@ axixa	Axixá	CMDCA de Axixá	Conselheiro Tutelar	Ensino Médio	5			2023-05-04	cm
 axixa	Axixá	Prefeitura de Axixá	Agente de Combate às Endemias	Ensino Médio	10			2014-01-24	prefeitura-de-axixa-ma-abre-10-vagas-para-agente-de-combate-as-endemias	ea
 axixa	Axixá	Prefeitura de Axixá	Vários Cargos	Médio / Superior	58			2011-02-04	prefeitura-de-axixa-ma-prorroga-as-inscricoes-exclusivamente-pela-internet	ea
 axixa	Axixá	Prefeitura de Axixá	Vários Cargos	Fundamental / Médio / Superior	125			2010-02-19	125-vagas-de-ate-1000-para-prefeitura-de-axixa-ma	ea
-bacabal	Bacabal	UEMA - Universidade Estadual do Maranhão	Professor Substituto	Superior	4			2026-12-09	uema-ma-abre-processo-seletivo-para-professores-substitutos-no-campus-bacabal	na
-bacabal	Bacabal	UEMA - Universidade Estadual do Maranhão	Professor substituto	Superior	2			2026-12-09	uema-ma-abre-processo-seletivo-para-professores-de-enfermagem-em-bacabal	na
+bacabal	Bacabal	UEMA - Universidade Estadual do Maranhão	Professor Substituto	Superior	4			2026-12-09	uema-ma-abre-processo-seletivo-para-professores-substitutos-no-campus-bacabal	ea
+bacabal	Bacabal	UEMA - Universidade Estadual do Maranhão	Professor substituto	Superior	2			2026-12-09	uema-ma-abre-processo-seletivo-para-professores-de-enfermagem-em-bacabal	ea
 bacabal	Bacabal	SEAP - Secretaria de Estado de Administração Penitenciária	Especialista Penitenciário em Psicologia	Superior	0	CR		2026-06-09	seap-ma-abre-selecao-para-especialista-penitenciario-em-psicologia-em-bacabal	ea
 bacabal	Bacabal	UEMA - Universidade Estadual do Maranhão	Professor Substituto	Superior	2			2026-06-05	uema-abre-processo-seletivo-com-vagas-para-professores-substitutos-no-campus-de-bacabal	ea
 bacabal	Bacabal	UEMA - Universidade Estadual do Maranhão	Professor Substituto	Superior	2			2026-05-13	uema-abre-processo-seletivo-para-professores-substitutos-no-departamento-de-educacao	ea
@@ -830,7 +830,7 @@ imperatriz	Imperatriz	Prefeitura de Imperatriz	Vários Cargos	Fundamental / Méd
 imperatriz	Imperatriz	Prefeitura de Imperatriz	Vários Cargos	Médio / Superior	107			2008-11-29	107-vagas-de-ate-1001-para-a-prefeitura-de-imperatriz-ma	ea
 imperatriz	Imperatriz	Prefeitura de Imperatriz	Vários Cargos	Fundamental / Médio / Superior	856			2008-03-13	856-ofertas-de-trabalho-na-prefeitura-de-imperatriz-ma	ea
 imperatriz	Imperatriz	Câmara de Imperatriz	Vários Cargos	Fundamental / Médio / Técnico / Superior	33				camara-de-imperatriz-ma-tem-edital-de-concurso-publico-suspenso	suspenso
-itaipava-do-grajau	Itaipava do Grajaú	Câmara de Itaipava do Grajaú	Vários Cargos	Fundamental / Médio / Superior	7		2026-12-11	2027-01-04	camara-de-itaipava-do-grajau-ma-anuncia-concurso-com-salarios-de-ate-5495	na
+itaipava-do-grajau	Itaipava do Grajaú	Câmara de Itaipava do Grajaú	Vários Cargos	Fundamental / Médio / Superior	7			2027-01-04	camara-de-itaipava-do-grajau-ma-anuncia-concurso-com-salarios-de-ate-5495	na
 itaipava-do-grajau	Itaipava do Grajaú	Prefeitura de Itaipava do Grajaú	Agente Comunitário de Saúde, Agente de Combate às Endemias	Ensino Médio	11			2026-05-29	prefeitura-de-itaipava-do-grajau-ma-abre-selecao-para-agentes-de-saude-de-endemias	ea
 itaipava-do-grajau	Itaipava do Grajaú	Prefeitura de Itaipava do Grajaú	Vários Cargos	Fundamental / Médio / Superior	102			2020-02-02	concurso-publico-e-prorrogado-pela-prefeitura-de-itaipava-do-grajau-ma	ea
 itapecuru-mirim	Itapecuru Mirim	Prefeitura de Itapecuru-Mirim - Secretaria Municipal de Educação	Vários Cargos	Médio / Superior	299			2026-02-03	prefeitura-de-itapecuru-mirim-ma-abre-processo-seletivo-com-304-vagas-na-educacao	ea
@@ -1404,7 +1404,7 @@ sao-jose-de-ribamar	São José de Ribamar	Prefeitura de São José de Ribamar	Ag
 sao-jose-de-ribamar	São José de Ribamar	Prefeitura de São José de Ribamar	Professor Superior	Superior	950				prefeitura-de-sao-jose-de-ribamar-ma-suspende-concurso-publico-para-professores	suspenso
 sao-jose-dos-basilios	São José dos Basílios	Prefeitura de São José dos Basílios	Vários Cargos	Médio / Técnico / Superior	40			2023-05-10	concurso-publico-com-40-vagas-e-aberto-em-sao-jose-dos-basilios-ma	ea
 sao-jose-dos-basilios	São José dos Basílios	Prefeitura de São José dos Basílios	Vários Cargos	Fundamental / Médio / Superior	143			2018-03-02	processo-seletivo-e-aberto-em-sao-jose-dos-basilios-ma-pela-prefeitura	ea
-sao-luis	São Luís	SEAD - Secretaria de Estado da Administração	Vários Cargos	Médio / Superior	446		2027-01-05	2027-02-04	sead-ma-abre-concurso-publico-com-446-vagas-e-salarios-de-ate-11662	na
+sao-luis	São Luís	UFMA - Universidade Federal do Maranhão	Professor	Superior	40			2027-01-06	ufma-ma-abre-concurso-publico-com-40-vagas-para-professores-do-magisterio-superior-na-classe-a	na
 sao-luis	São Luís	UEMA - Universidade Estadual do Maranhão	Professor substituto	Superior	9			2026-12-02	uema-ma-abre-seletivos-para-professores-substitutos-com-salarios-de-ate-6886	ea
 sao-luis	São Luís	UEMA - Universidade Estadual do Maranhão	Professor substituto	Superior	11			2026-11-18	uema-abre-selecoes-para-professores-substitutos-no-campus-sao-luis	ea
 sao-luis	São Luís	UEMA - Universidade Estadual do Maranhão	Professor Substituto	Superior	5			2026-11-18	uema-abre-selecao-para-professores-substitutos-no-departamento-de-geografia-em-sao-luis	ea

@@ -932,7 +932,7 @@ corumba	Corumbá	Prefeitura de Corumbá	Vários Cargos	Médio / Superior	776			2
 corumba	Corumbá	Prefeitura de Corumbá	Vários Cargos	Técnico / Superior	35			2011-07-29	processo-seletivo-contrata-35-profissionais-da-area-de-saude-em-corumba-ms	ea
 corumba	Corumbá	Prefeitura de Corumbá	Vários Cargos	Fundamental / Médio / Superior	138			2008-02-11	prefeitura-de-corumba-ms-abre-138-vagas	ea
 costa-rica	Costa Rica	Prefeitura de Costa Rica	Guarda Civil Municipal	Ensino Médio	20		2026-12-14	2027-01-10	prefeitura-de-costa-rica-ms-abre-concurso-com-80-vagas-para-guarda-civil-municipal	na
-costa-rica	Costa Rica	Prefeitura de Costa Rica	Vários Cargos	Fundamental / Médio	0			2026-12-08	prefeitura-de-costa-rica-ms-abre-processo-seletivo-para-cadastro-reserva-na-educacao	na
+costa-rica	Costa Rica	Prefeitura de Costa Rica	Vários Cargos	Fundamental / Médio	0			2026-12-08	prefeitura-de-costa-rica-ms-abre-processo-seletivo-para-cadastro-reserva-na-educacao	ea
 costa-rica	Costa Rica	Prefeitura de Costa Rica	Professor de Educação Infantil, Professor de Ensino Fundamental	Médio / Superior	12			2026-03-22	prefeitura-de-costa-rica-ms-altera-edital-de-concurso-publico-para-professores	ea
 costa-rica	Costa Rica	Prefeitura de Costa Rica	Guarda Civil Municipal	Ensino Médio	25			2025-08-10	edital-de-concurso-publico-e-lancado-pela-prefeitura-de-costa-rica-ms	ea
 costa-rica	Costa Rica	Prefeitura de Costa Rica	Vários Cargos	Médio / Superior	3			2023-08-20	novo-concurso-publico-e-promovido-pela-prefeitura-de-costa-rica-ms	ea
@@ -978,6 +978,7 @@ coxim	Coxim	UEMS - Universidade Estadual de Mato Grosso do Sul	Professor Tempor�
 coxim	Coxim	UEMS - Universidade Estadual de Mato Grosso do Sul	Professor Temporário	Superior	0			2013-03-27	uems-abre-vaga-para-professor-de-quimica-na-unidade-de-coxim	ea
 coxim	Coxim	TJ - Tribunal de Justiça - Comarca de Coxim	Estagiários	Superior Incompleto	0			2012-05-11	comarca-de-coxim-ms-abre-inscricao-para-estagio-em-direito	ea
 coxim	Coxim	Prefeitura de Coxim	Agente Comunitário de Sáude	Fundamental	62			2008-05-06	prefeitura-de-coxim-ms-abre-vagas-para-agente-comunitario-de-saude	ea
+deodapolis	Deodápolis	Prefeitura de Deodápolis	Auxiliar de Apoio à Inclusão, Profissional de Apoio Escolar	Médio / Superior	0			2026-12-14	prefeitura-de-deodapolis-ms-abre-processo-seletivo-com-salarios-de-ate-4425	na
 deodapolis	Deodápolis	SEMECET - Secretaria Municipal de Educação, Cultura, Esporte e Turismo de Deodápolis	Professor	Superior	0			2026-11-10	prefeitura-de-deodapolis-ms-prorroga-inscricoes-de-processo-seletivo-para-professores	ea
 deodapolis	Deodápolis	Prefeitura de Deodápolis	Vários Cargos	Médio / Superior	0			2024-12-30	prefeitura-de-deodapolis-ms-retifica-processo-seletivo-com-vagas-de-nivel-medio-e-superior	ea
 deodapolis	Deodápolis	Prefeitura de Deodápolis	Vários Cargos	Alfabetizado / Fundamental Incompleto / Fundamental / Médio / Técnico / Superior	0			2024-06-17	prefeitura-de-deodapolis-ms-retifica-novo-processo-seletivo	ea
@@ -1003,8 +1004,8 @@ douradina	Douradina	Prefeitura de Douradina	Vários Cargos	Fundamental / Médio 
 douradina	Douradina	Prefeitura de Douradina	Zelador de Abrigo e Médico-veterinário	Fundamental / Superior	3			2015-08-28	prefeitura-de-douradina-ms-realiza-processo-seletivo	ea
 douradina	Douradina	Prefeitura de Douradina	Professores	Médio / Superior	18			2015-01-23	prefeitura-de-douradina-ms-abre-selecao-para-professores	ea
 douradina	Douradina	Prefeitura de Douradina	Vários Cargos	Fundamental / Superior	15			2014-07-30	prefeitura-de-douradina-ms-abre-selecao-com-15-vagas	ea
-dourados	Dourados	Semed - Secretaria Municipal de Educação de Dourados	Professor	Superior	0			2026-12-11	semed-de-dourados-ms-abre-processos-seletivos-para-professores-com-salarios-de-ate-7301	na
-dourados	Dourados	SEMED - Secretaria Municipal de Educação	Agente de Apoio Educacional	Fundamental	0			2026-12-11	semed-de-dourados-ms-abre-processo-seletivo-para-agente-de-apoio-educacional	na
+dourados	Dourados	Semed - Secretaria Municipal de Educação de Dourados	Professor	Superior	0			2026-12-11	semed-de-dourados-ms-abre-processos-seletivos-para-professores-com-salarios-de-ate-7301	ea
+dourados	Dourados	SEMED - Secretaria Municipal de Educação	Agente de Apoio Educacional	Fundamental	0			2026-12-11	semed-de-dourados-ms-abre-processo-seletivo-para-agente-de-apoio-educacional	ea
 dourados	Dourados	FUNSAUD - Fundação de Serviços de Saúde de Dourados	Vários Cargos	Fundamental / Médio / Técnico / Superior	0	CR		2026-11-05	funsaud-ms-abre-processo-seletivo-para-cadastro-de-reserva	ea
 dourados	Dourados	UEMS - Universidade Estadual de Mato Grosso do Sul	Vários Cargos	Superior	0	CR		2026-10-09	uems-abre-processo-seletivo-para-docentes-em-dourados-ms	ea
 dourados	Dourados	FUNSAUD - Fundação de Serviços de Saúde de Dourados	Vários Cargos	Fundamental / Médio / Técnico / Superior	0	CR		2026-10-02	funsaud-ms-abre-processo-seletivo-para-formacao-de-cadastro-de-reserva-em-diversos-cargos	ea
@@ -1415,7 +1416,7 @@ gloria-de-dourados	Glória de Dourados	Prefeitura de Glória de Dourados	Vários
 gloria-de-dourados	Glória de Dourados	Prefeitura de Glória de Dourados	Vários Cargos	Fundamental / Médio / Superior	37			2010-12-17	prefeitura-de-gloria-de-dourados-ms-oferece-37-vagas-para-varios-cargos	ea
 gloria-de-dourados	Glória de Dourados	Prefeitura de Glória de Dourados	Vários Cargos	Médio / Superior	43			2010-06-11	prefeitura-de-gloria-de-dourados-ms-oferece-43-vagas-para-diversos-cargos	ea
 gloria-de-dourados	Glória de Dourados	Prefeitura de Glória de Dourados	Médico Clínico Geral	Superior	5			2010-03-10	prefeitura-de-gloria-de-dourados-ms-abre-5-vagas-para-area-de-saude	ea
-guia-lopes-da-laguna	Guia Lopes da Laguna	Semed - Secretaria Municipal de Educação de Guia Lopes da Laguna	Vários Cargos	Superior	0	CR		2026-12-08	semed-de-guia-lopes-da-laguna-ms-abre-selecao-para-cadastro-reserva-de-professores-temporarios-com-nivel-superior	na
+guia-lopes-da-laguna	Guia Lopes da Laguna	Semed - Secretaria Municipal de Educação de Guia Lopes da Laguna	Vários Cargos	Superior	0	CR		2026-12-08	semed-de-guia-lopes-da-laguna-ms-abre-selecao-para-cadastro-reserva-de-professores-temporarios-com-nivel-superior	ea
 guia-lopes-da-laguna	Guia Lopes da Laguna	Secretaria Municipal de Educação de Guia Lopes da Laguna	Monitor(a) de Transporte Escolar	Fundamental	6			2026-11-26	secretaria-municipal-de-educacao-de-guia-lopes-da-laguna-ms-abre-selecao-para-monitor-de-transporte-escolar	ea
 guia-lopes-da-laguna	Guia Lopes da Laguna	Prefeitura de Guia Lopes da Laguna	Motorista Geral, Gari, Auxiliar de Serviços Diversos II	Fundamental	0	CR		2026-10-29	prefeitura-de-guia-lopes-da-laguna-ms-abre-selecoes-para-motorista-gari-e-auxiliar-de-servicos-diversos	ea
 guia-lopes-da-laguna	Guia Lopes da Laguna	Prefeitura de Guia Lopes da Laguna	Operador de Máquinas Pesadas, Tratorista, Assistente Social	Fundamental / Superior	0	CR		2026-07-31	prefeitura-de-guia-lopes-da-laguna-ms-abre-selecoes-para-operador-de-maquinas-pesadas-tratorista-e-assistente-social	ea
@@ -1655,7 +1656,7 @@ jaraguari	Jaraguari	Prefeitura de Jaraguari	Enfermeiro	Superior	0			2013-01-14	p
 jaraguari	Jaraguari	Prefeitura de Jaraguari	Médico Plantonista	Superior	0			2013-01-14	prefeitura-de-jaraguari-ms-abre-vagas-para-contratacao-temporaria-de-medicos	ea
 jaraguari	Jaraguari	Prefeitura de Jaraguari	Médicos Clínicos	Superior	0			2012-05-16	prefeitura-de-jaraguari-ms-abre-vagas-temporarias-para-medicos-clinicos	ea
 jaraguari	Jaraguari	Prefeitura de Jaraguari	Médico e Farmacêutico	Superior	0			2012-04-25	prefeitura-de-jaraguari-ms-abre-vagas-para-medicos-e-farmaceutico	ea
-jardim	Jardim	Semed - Secretaria Municipal de Educação de Jardim	Professor, Profissional de Apoio em Ambiente Escolar, Educador Infantil	Médio / Superior	40			2026-12-07	semed-de-jardim-ms-abre-processos-seletivos-com-40-vagas-para-profissionais-da-educacao	na
+jardim	Jardim	Semed - Secretaria Municipal de Educação de Jardim	Professor, Profissional de Apoio em Ambiente Escolar, Educador Infantil	Médio / Superior	40			2026-12-07	semed-de-jardim-ms-abre-processos-seletivos-com-40-vagas-para-profissionais-da-educacao	ea
 jardim	Jardim	IFMS - Instituto Federal de Educação, Ciência e Tecnologia de Mato Grosso do Sul	Professor substituto	Superior	2			2026-11-28	ifms-ms-abre-vagas-para-professores-substitutos-no-campus-jardim	ea
 jardim	Jardim	Câmara de Jardim	Vários Cargos	Fundamental / Médio / Superior	12			2026-07-13	camara-de-jardim-ms-abre-concurso-publico-com-salarios-de-ate-10000	ea
 jardim	Jardim	IFMS - Instituto Federal de Educação, Ciência e Tecnologia de Mato Grosso do Sul	Professor Substituto	Superior	2			2026-06-15	ifms-abre-selecao-para-professores-substitutos-nas-areas-de-administracao-e-engenharia-civil	ea
@@ -1729,36 +1730,36 @@ jatei	Jateí	PREVFOGO/IBAMA em Jateí	Brigadista	Fundamental	15			2012-04-26	jat
 jatei	Jateí	Prefeitura de Jateí	Vários Cargos	Superior	5			2012-02-10	salarios-de-ate-9-7-mil-sao-oferecidos-pela-prefeitura-de-jatei-ms	ea
 jatei	Jateí	Prefeitura de Jateí	Vários Cargos	Médio / Superior	25			2010-12-22	25-vagas-para-cargos-de-ate-4576-ofertadas-na-prefeitura-de-jatei-ms	ea
 jatei	Jateí	Prefeitura de Jateí	Vários Cargos	Fundamental / Médio / Superior	98			2007-05-11	otimas-chances-de-emprego-em-jatei-ms	ea
-juti	Juti	SEMECE - Secretaria Municipal de Educação, Cultura e Esporte de Juti	Professor	Superior	38			2026-12-17	semece-de-juti-ms-abre-processo-seletivo-para-professores-com-salarios-de-3030	na
-juti	Juti	Prefeitura de Juti	Vários Cargos	Fundamental / Médio / Técnico / Superior	84			2026-01-28	prefeitura-de-juti-ms-publica-edital-de-processo-seletivo-com-vagas-imediatas-e-cadastro-reserva	ea
-juti	Juti	Prefeitura de Juti	Monitor De Ensino, Motorista De Transporte Escolar	Fundamental / Médio	27			2026-01-16	prefeitura-de-juti-ms-abre-inscricoes-para-edital-de-processo-seletivo	ea
-juti	Juti	Prefeitura de Juti	Professor da Educação Indígena	Superior	2			2025-12-17	prefeitura-de-juti-ms-abre-processos-seletivos-para-professores-de-educacao-indigena	ea
-juti	Juti	Prefeitura de Juti	Professor	Superior	39			2025-12-17	prefeitura-de-juti-ms-abre-39-vagas-em-novo-processo-seletivo	ea
-juti	Juti	Prefeitura de Juti	Vários Cargos	Fundamental / Médio / Técnico / Superior	37			2024-05-31	prefeitura-de-juti-ms-retifica-edital-de-concurso-publico-com-remuneracoes-de-ate-11-9-mil	ea
-juti	Juti	Prefeitura de Juti	Vários Cargos	Alfabetizado / Médio / Magistério / Superior	10			2024-01-31	prefeitura-de-juti-ms-abre-tres-novos-editais-de-processo-seletivo	ea
-juti	Juti	Prefeitura de Jutí	Vários Cargos	Superior	0			2024-01-23	prefeitura-de-juti-ms-divulga-processo-seletivo-para-professores	ea
-juti	Juti	Prefeitura de Juti	Professores Indígena	Superior	0			2023-02-07	prefeitura-de-juti-ms-anuncia-dois-novos-processos-seletivos	ea
-juti	Juti	Prefeitura de Juti	Enfermeiro	Superior	0			2022-11-24	prefeitura-de-juti-ms-anuncia-novo-processo-seletivo	ea
-juti	Juti	Prefeitura de Juti	Professores	Superior	0			2022-11-22	prefeitura-de-juti-ms-promove-um-novo-processo-seletivo	ea
-juti	Juti	Prefeitura de Jutí	Técnicos em Enfermagem	Ensino Técnico	15			2022-06-07	prefeitura-de-juti-ms-divulga-processo-seletivo-com-15-vagas-para-tecnico-em-enfermagem	ea
-juti	Juti	Prefeitura de Juti	Vários Cargos	Fundamental Incompleto / Fundamental	42			2022-04-13	prefeitura-de-juti-ms-retifica-processo-seletivo-com-42-vagas	ea
-juti	Juti	Prefeitura de Juti	Vários Cargos	Alfabetizado / Fundamental / Médio	15			2022-02-25	novo-processo-seletivo-e-disponibilizado-pela-prefeitura-de-juti-ms	ea
-juti	Juti	Prefeitura de Juti	Professor Indígena	Superior	4			2022-02-08	prefeitura-de-juti-ms-divulga-dois-editais-de-processo-seletivo	ea
-juti	Juti	Prefeitura de Juti	Professor	Superior	0			2021-12-06	prefeitura-de-juti-ms-anuncia-processo-seletivo-para-professor	ea
-juti	Juti	Prefeitura de Juti	Técnico de Enfermagem	Ensino Técnico	10			2021-04-27	prefeitura-de-juti-ms-divulga-novo-processo-seletivo-para-admissao-de-tecnicos-em-enfermagem	ea
-juti	Juti	Prefeitura de Juti	Professor Indígena para Educação Indígena	Magistério / Superior	2			2021-03-26	prefeitura-de-juti-ms-anuncia-um-novo-processo-seletivo	ea
-juti	Juti	Prefeitura de Juti	Professor Temporário	Superior	0			2021-02-05	prefeitura-de-juti-ms-divulga-retificacao-de-novo-processo-seletivo-para-professor	ea
-juti	Juti	Prefeitura de Juti	Professor Indígena	Superior	2			2019-04-12	prefeitura-de-juti-ms-abre-processo-seletivo-destinados-a-contratacao-de-professor-indigena	ea
-juti	Juti	Prefeitura de Jutí	Professores	Magistério / Superior	2			2019-03-19	prefeitura-de-juti-ms-divulga-abertura-de-processo-seletivo	ea
-juti	Juti	Prefeitura de Juti	Vários Cargos	Fundamental / Médio / Superior	53			2019-03-07	prefeitura-municipal-de-juti-ms-retifica-novamente-concurso-publico	ea
-juti	Juti	Prefeitura de Juti	Professor Indígena	Magistério / Superior	2			2019-02-12	encerram-hoje-12-as-inscricoes-para-o-processo-seletivo-da-prefeitura-de-juti-ms	ea
-juti	Juti	Prefeitura de Juti	Professores	Superior	0			2018-12-21	processo-seletivo-com-inscricoes-abertas-e-divulgado-pela-prefeitura-de-juti-ms	ea
-juti	Juti	Prefeitura de Juti	Professores	Superior	0			2017-12-28	prefeitura-de-juti-ms-anuncia-processo-seletivo-para-professores	ea
-juti	Juti	Prefeitura de Juti	Professores Indígenas	Ensino Médio	4			2017-12-20	processo-seletivo-sera-aberto-pela-secretaria-de-educacao-de-juti-ms	ea
-juti	Juti	Prefeitura de Juti	Vários Cargos	Fundamental / Médio / Superior	55			2015-11-18	prefeitura-de-juti-ms-abre-concurso-com-salario-de-ate-9-mil	ea
-juti	Juti	Prefeitura de Juti	Vários Cargos	Fundamental / Médio / Superior	100			2010-11-05	100-vagas-para-diversos-cargos-e-niveis-ofertadas-na-prefeitura-de-juti-ms	ea
-juti	Juti	Prefeitura de Juti	Vários Cargos	Fundamental / Médio / Superior	106			2010-01-29	106-vagas-de-ate-5100-para-prefeitura-de-juti-ms	ea
-juti	Juti	Prefeitura de Juti	Vários Cargos	Fundamental / Médio / Superior	56				prefeitura-de-juti-ms-suspende-o-concurso-com-mais-50-vagas	suspenso
+juti	Jutí	SEMECE - Secretaria Municipal de Educação, Cultura e Esporte de Juti	Professor	Superior	38			2026-12-17	semece-de-juti-ms-abre-processo-seletivo-para-professores-com-salarios-de-3030	na
+juti	Jutí	Prefeitura de Juti	Vários Cargos	Fundamental / Médio / Técnico / Superior	84			2026-01-28	prefeitura-de-juti-ms-publica-edital-de-processo-seletivo-com-vagas-imediatas-e-cadastro-reserva	ea
+juti	Jutí	Prefeitura de Juti	Monitor De Ensino, Motorista De Transporte Escolar	Fundamental / Médio	27			2026-01-16	prefeitura-de-juti-ms-abre-inscricoes-para-edital-de-processo-seletivo	ea
+juti	Jutí	Prefeitura de Juti	Professor da Educação Indígena	Superior	2			2025-12-17	prefeitura-de-juti-ms-abre-processos-seletivos-para-professores-de-educacao-indigena	ea
+juti	Jutí	Prefeitura de Juti	Professor	Superior	39			2025-12-17	prefeitura-de-juti-ms-abre-39-vagas-em-novo-processo-seletivo	ea
+juti	Jutí	Prefeitura de Juti	Vários Cargos	Fundamental / Médio / Técnico / Superior	37			2024-05-31	prefeitura-de-juti-ms-retifica-edital-de-concurso-publico-com-remuneracoes-de-ate-11-9-mil	ea
+juti	Jutí	Prefeitura de Juti	Vários Cargos	Alfabetizado / Médio / Magistério / Superior	10			2024-01-31	prefeitura-de-juti-ms-abre-tres-novos-editais-de-processo-seletivo	ea
+juti	Jutí	Prefeitura de Jutí	Vários Cargos	Superior	0			2024-01-23	prefeitura-de-juti-ms-divulga-processo-seletivo-para-professores	ea
+juti	Jutí	Prefeitura de Juti	Professores Indígena	Superior	0			2023-02-07	prefeitura-de-juti-ms-anuncia-dois-novos-processos-seletivos	ea
+juti	Jutí	Prefeitura de Juti	Enfermeiro	Superior	0			2022-11-24	prefeitura-de-juti-ms-anuncia-novo-processo-seletivo	ea
+juti	Jutí	Prefeitura de Juti	Professores	Superior	0			2022-11-22	prefeitura-de-juti-ms-promove-um-novo-processo-seletivo	ea
+juti	Jutí	Prefeitura de Jutí	Técnicos em Enfermagem	Ensino Técnico	15			2022-06-07	prefeitura-de-juti-ms-divulga-processo-seletivo-com-15-vagas-para-tecnico-em-enfermagem	ea
+juti	Jutí	Prefeitura de Juti	Vários Cargos	Fundamental Incompleto / Fundamental	42			2022-04-13	prefeitura-de-juti-ms-retifica-processo-seletivo-com-42-vagas	ea
+juti	Jutí	Prefeitura de Juti	Vários Cargos	Alfabetizado / Fundamental / Médio	15			2022-02-25	novo-processo-seletivo-e-disponibilizado-pela-prefeitura-de-juti-ms	ea
+juti	Jutí	Prefeitura de Juti	Professor Indígena	Superior	4			2022-02-08	prefeitura-de-juti-ms-divulga-dois-editais-de-processo-seletivo	ea
+juti	Jutí	Prefeitura de Juti	Professor	Superior	0			2021-12-06	prefeitura-de-juti-ms-anuncia-processo-seletivo-para-professor	ea
+juti	Jutí	Prefeitura de Juti	Técnico de Enfermagem	Ensino Técnico	10			2021-04-27	prefeitura-de-juti-ms-divulga-novo-processo-seletivo-para-admissao-de-tecnicos-em-enfermagem	ea
+juti	Jutí	Prefeitura de Juti	Professor Indígena para Educação Indígena	Magistério / Superior	2			2021-03-26	prefeitura-de-juti-ms-anuncia-um-novo-processo-seletivo	ea
+juti	Jutí	Prefeitura de Juti	Professor Temporário	Superior	0			2021-02-05	prefeitura-de-juti-ms-divulga-retificacao-de-novo-processo-seletivo-para-professor	ea
+juti	Jutí	Prefeitura de Juti	Professor Indígena	Superior	2			2019-04-12	prefeitura-de-juti-ms-abre-processo-seletivo-destinados-a-contratacao-de-professor-indigena	ea
+juti	Jutí	Prefeitura de Jutí	Professores	Magistério / Superior	2			2019-03-19	prefeitura-de-juti-ms-divulga-abertura-de-processo-seletivo	ea
+juti	Jutí	Prefeitura de Juti	Vários Cargos	Fundamental / Médio / Superior	53			2019-03-07	prefeitura-municipal-de-juti-ms-retifica-novamente-concurso-publico	ea
+juti	Jutí	Prefeitura de Juti	Professor Indígena	Magistério / Superior	2			2019-02-12	encerram-hoje-12-as-inscricoes-para-o-processo-seletivo-da-prefeitura-de-juti-ms	ea
+juti	Jutí	Prefeitura de Juti	Professores	Superior	0			2018-12-21	processo-seletivo-com-inscricoes-abertas-e-divulgado-pela-prefeitura-de-juti-ms	ea
+juti	Jutí	Prefeitura de Juti	Professores	Superior	0			2017-12-28	prefeitura-de-juti-ms-anuncia-processo-seletivo-para-professores	ea
+juti	Jutí	Prefeitura de Juti	Professores Indígenas	Ensino Médio	4			2017-12-20	processo-seletivo-sera-aberto-pela-secretaria-de-educacao-de-juti-ms	ea
+juti	Jutí	Prefeitura de Juti	Vários Cargos	Fundamental / Médio / Superior	55			2015-11-18	prefeitura-de-juti-ms-abre-concurso-com-salario-de-ate-9-mil	ea
+juti	Jutí	Prefeitura de Juti	Vários Cargos	Fundamental / Médio / Superior	100			2010-11-05	100-vagas-para-diversos-cargos-e-niveis-ofertadas-na-prefeitura-de-juti-ms	ea
+juti	Jutí	Prefeitura de Juti	Vários Cargos	Fundamental / Médio / Superior	106			2010-01-29	106-vagas-de-ate-5100-para-prefeitura-de-juti-ms	ea
+juti	Jutí	Prefeitura de Juti	Vários Cargos	Fundamental / Médio / Superior	56				prefeitura-de-juti-ms-suspende-o-concurso-com-mais-50-vagas	suspenso
 ladario	Ladário	Marinha do Brasil - Comando do 6º Distrito Naval	Vários Cargos	Superior	17			2027-01-11	marinha-do-brasil-ms-abre-17-vagas-e-cadastro-reserva-para-oficiais-temporarios-em-ladario	na
 ladario	Ladário	Com6ºDN - Comando do 6º Distrito Naval	Oficial da Reserva de 2ª Classe da Marinha	Superior	1			2026-12-18	marinha-do-brasil-ms-abre-vaga-para-oficial-da-reserva-na-area-de-informatica-em-ladario	na
 ladario	Ladário	Prefeitura de Ladário	Odontólogo ESF	Superior	4			2026-04-30	prefeitura-de-ladario-ms-abre-processo-seletivo-para-cargo-de-odontologo-esf	ea
@@ -1800,7 +1801,7 @@ ladario	Ladário	Prefeitura de Ladário	Técnico de Serviços de Assistência I	
 ladario	Ladário	Prefeitura de Ladário	Agente Comunitário de Saúde	Fundamental	17			2012-05-16	prefeitura-de-ladario-ms-abre-17-vagas-para-agente-comunitario-de-saude	ea
 ladario	Ladário	Prefeitura de Ladário	Aux. Cons. Dentário e Ag. de Endemias	Fundamental / Médio	10			2012-01-26	prefeitura-de-ladario-ms-abre-10-vagas-para-profissionais-da-saude	ea
 ladario	Ladário	Prefeitura de Ladário	Guarda Municipal	Fundamental	37			2010-08-20	497-vagas-para-diversos-cargos-de-ate-6312-na-prefeitura-de-ladario-ms	ea
-laguna-carapa	Laguna Carapã	Prefeitura de Laguna Carapã	Professor, Auxiliar de Educação Infantil	Médio / Superior	43			2026-12-10	prefeitura-de-laguna-carapa-ms-abre-selecao-para-professores-e-auxiliares	na
+laguna-carapa	Laguna Carapã	Prefeitura de Laguna Carapã	Professor, Auxiliar de Educação Infantil	Médio / Superior	43			2026-12-10	prefeitura-de-laguna-carapa-ms-abre-selecao-para-professores-e-auxiliares	ea
 laguna-carapa	Laguna Carapã	Prefeitura de Laguna Carapã	Assistente Social, Nutricionista	Superior	2			2026-11-04	prefeitura-de-laguna-carapa-ms-abre-processo-seletivo-para-assistente-social-e-nutricionista	ea
 laguna-carapa	Laguna Carapã	Prefeitura de Laguna Carapã	Auxiliar de Educação Infantil, Motorista, Tratorista	Fundamental / Médio	4			2026-09-09	prefeitura-de-laguna-carapa-ms-abre-selecoes-para-cargos-de-nivel-fundamental-e-medio	ea
 laguna-carapa	Laguna Carapã	Prefeitura de Laguna Carapã	Operador de Máquinas Pesadas	Fundamental	1			2026-08-19	prefeitura-de-laguna-carapa-ms-abre-selecao-para-operador-de-maquinas-pesadas	ea
@@ -1903,7 +1904,7 @@ mundo-novo	Mundo Novo	TJ - Tribunal de Justiça - Mundo Novo	Estagiário - Direi
 mundo-novo	Mundo Novo	Prefeitura de Mundo Novo	Vários Cargos	Fundamental / Médio / Superior	72			2019-11-11	prefeitura-de-mundo-novo-ms-anuncia-concurso-publico	ea
 mundo-novo	Mundo Novo	Prefeitura de Mundo Novo	Vários Cargos	Fundamental / Médio / Superior	132			2015-05-07	prefeitura-de-mundo-novo-ms-retifica-novamente-concurso-com-mais-de-100-vagas	ea
 mundo-novo	Mundo Novo	UEMS - Universidade Estadual de Mato Grosso do Sul	Professor Temporário	Superior	0			2013-11-21	uems-de-mundo-novo-abre-selecao-para-docentes-de-diversas-areas	ea
-navirai	Naviraí	IFMS - Instituto Federal de Educação, Ciência e Tecnologia de Mato Grosso do Sul	Professor substituto	Superior	4			2026-12-10	ifms-ms-abre-selecao-para-professores-substitutos-com-salarios-de-ate-8340	na
+navirai	Naviraí	IFMS - Instituto Federal de Educação, Ciência e Tecnologia de Mato Grosso do Sul	Professor substituto	Superior	4			2026-12-10	ifms-ms-abre-selecao-para-professores-substitutos-com-salarios-de-ate-8340	ea
 navirai	Naviraí	GEMED - Gerência Municipal de Educação e Cultura de Naviraí	Vários Cargos	Superior	0	CR		2026-11-25	gerencia-de-educacao-de-navirai-ms-abre-processo-seletivo-para-professores	ea
 navirai	Naviraí	Prefeitura de Naviraí	Pedreiro	Fundamental	3			2026-10-23	prefeitura-de-navirai-ms-abre-processo-seletivo-para-pedreiros	ea
 navirai	Naviraí	Prefeitura de Naviraí	Auxiliar de Serviços Diversos	Fundamental	12			2026-08-27	prefeitura-de-navirai-ms-abre-processo-seletivo-para-auxiliar-de-servicos-diversos-na-area-da-saude	ea
@@ -2442,6 +2443,7 @@ rio-verde-de-mato-grosso	Rio Verde de Mato Grosso	Prefeitura de Rio Verde de Mat
 rio-verde-de-mato-grosso	Rio Verde de Mato Grosso	TJ - Tribunal de Justiça - Comarca de Rio Verde de Mato Grosso	Estagiários	Superior Incompleto	0			2012-03-16	abertas-inscricoes-para-estagiarios-no-tj-de-rio-verde-de-mato-grosso-ms	ea
 rio-verde-de-mato-grosso	Rio Verde de Mato Grosso	Prefeitura de Rio Verde de Mato Grosso	Vários Cargos	Fundamental / Médio / Superior	150			2009-07-24	150-vagas-de-ate-4366-para-prefeitura-de-rio-verde-de-mato-grosso-ms	ea
 rio-verde-de-mato-grosso	Rio Verde de Mato Grosso	Prefeitura de Rio Verde de Mato Grosso	Vários Cargos	Fundamental / Médio / Superior	153			2008-11-07	prefeitura-de-rio-verde-de-mato-grosso-ms-oferece-153-vagas	ea
+rochedo	Rochedo	Prefeitura de Rochedo	Professor, Atendente de Educação Infantil	Médio / Superior	39			2026-12-18	prefeitura-de-rochedo-ms-abre-selecao-para-professores-e-atendentes	na
 rochedo	Rochedo	Prefeitura de Rochedo	Vários Cargos	Superior	52			2015-01-09	rochedo-ms-prorroga-inscricoes-para-concurso-com-vagas-imediatas-e-cadastro-reserva	ea
 rochedo	Rochedo	Prefeitura de Rochedo	Vários Cargos	Fundamental / Médio / Superior	96			2011-02-25	prorrogada-as-inscricoes-para-a-prefeitura-de-rochedo-ms	ea
 santa-rita-do-pardo	Santa Rita do Pardo	Prefeitura de Santa Rita do Pardo	Vários Cargos	Fundamental / Médio / Técnico / Superior	75			2022-06-02	prefeitura-de-santa-rita-do-pardo-ms-divulga-retificacao-de-concurso-publico-com-75-vagas	ea

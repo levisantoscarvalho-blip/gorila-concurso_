@@ -499,7 +499,6 @@ catole-do-rocha	Catolé do Rocha	Prefeitura de Catolé do Rocha	Vários Cargos	F
 catole-do-rocha	Catolé do Rocha	Prefeitura de Catolé do Rocha	Vários Cargos	Fundamental / Médio / Superior	509			2009-07-24	509-vagas-de-ate-5500-para-prefeitura-de-catole-do-rocha-pb	ea
 caturite	Caturité	Prefeitura de Caturité	Vários Cargos	Médio / Técnico / Superior	22			2023-05-01	prefeitura-de-caturite-pb-promove-concurso-publico-com-22-vagas	ea
 caturite	Caturité	Prefeitura de Caturité	Vários Cargos	Fundamental / Médio / Superior	80			2015-02-19	prefeitura-de-caturite-pb-retifica-concurso-com-mais-de-70-vagas	ea
-conceicao	Conceição	Prefeitura de Conceição	Vários Cargos	Fundamental / Médio / Técnico / Superior	129			2026-11-08	prefeitura-de-conceicao-pb-reabre-inscricoes-para-concurso-publico	ea
 conceicao	Conceição	Câmara de Conceição	Vários Cargos	Fundamental / Médio / Técnico	5			2024-11-17	camara-municipal-de-conceicao-pb-reabre-inscricoes-para-novo-concurso-publico	ea
 conceicao	Conceição	Prefeitura de Conceição	Vários Cargos	Fundamental / Médio / Técnico / Superior	86			2024-08-18	prefeitura-de-conceicao-pb-retifica-concurso-publico-com-remuneracoes-de-ate-5-mil	ea
 conceicao	Conceição	Prefeitura de Conceição (Semed)	Assistentes de Alfabetização	Ensino Médio	0			2022-04-28	semed-de-conceicao-pb-anuncia-processo-seletivo-para-assistentes-de-alfabetizacao	ea
@@ -512,6 +511,7 @@ conceicao	Conceição	Prefeitura de Conceição	Professores e Coordenadores	Méd
 conceicao	Conceição	Prefeitura de Conceição (CMDCA)	Conselheiros Tutelares	Ensino Médio	5			2015-04-30	cmdca-de-conceicao-pb-retifica-processo-de-escolha-para-conselheiros-tutelares	ea
 conceicao	Conceição	Prefeitura de Conceição	Professor Bolsista	Magistério / Superior	0			2014-07-18	prefeitura-de-conceicao-pb-abre-selecoes-para-bolsistas	ea
 conceicao	Conceição	Prefeitura de Conceição	Vários Cargos	Fundamental / Médio / Superior	429			2011-09-30	conceicao-pb-prorroga-inscricoes-de-concurso-destinado-a-429-vagas	ea
+conceicao	Conceição	Prefeitura de Conceição	Vários Cargos	Fundamental / Médio / Técnico / Superior	129				prefeitura-de-conceicao-pb-suspende-provas-de-concurso-com-vagas-de-ate-7-mil	suspenso
 condado	Condado	Prefeitura de Condado	Vários Cargos	Fundamental / Médio / Técnico / Superior	22			2025-12-14	prefeitura-de-condado-pb-informa-abertura-de-concurso-publico-com-diversos-cargos	ea
 condado	Condado	Prefeitura de Condado	Agente Comunitário de Saúde	Ensino Médio	1			2019-10-18	processo-seletivo-e-realizado-pela-prefeitura-de-condado-pb	ea
 conde	Conde	Prefeitura de Conde	Vários Cargos	Fundamental / Médio / Técnico / Superior	152			2024-01-22	prefeitura-de-conde-pb-retifica-concurso-publico-com-152-vagas	ea
@@ -636,7 +636,7 @@ gurinhem	Gurinhém	Prefeitura de Gurinhém	Vários Cargos	Não informada	0			202
 gurinhem	Gurinhém	Prefeitura de Gurinhém	vários cargos	Fundamental / Médio / Superior	110			2020-01-07	prefeitura-de-gurinhem-pb-retifica-novamente-edital-de-concurso-publico	ea
 gurinhem	Gurinhém	Prefeitura de Gurinhém	Vários Cargos	Fundamental / Médio / Superior	38			2019-12-18	prefeitura-de-gurinhem-processo-seletivo-para-38-vagas	ea
 gurinhem	Gurinhém	Prefeitura de Gurinhém	Vários Cargos	Fundamental / Médio / Superior	225			2009-05-22	225-vagas-para-a-prefeitura-de-gurinhem-pb	ea
-gurjao	Gurjão	Prefeitura de Gurjão	Vários Cargos	Fundamental / Médio / Técnico / Superior	42		2026-12-07	2027-01-07	prefeitura-de-gurjao-pb-abre-concurso-publico-com-40-vagas-e-salarios-de-ate-14000	na
+gurjao	Gurjão	Prefeitura de Gurjão	Vários Cargos	Fundamental / Médio / Técnico / Superior	42			2027-01-07	prefeitura-de-gurjao-pb-abre-concurso-publico-com-40-vagas-e-salarios-de-ate-14000	na
 gurjao	Gurjão	Prefeitura de Gurjão	Vários Cargos	Fundamental / Médio / Técnico / Superior	34			2023-02-01	prefeitura-de-gurjao-pb-divulga-processo-seletivo-com-mais-de-30-vagas	ea
 gurjao	Gurjão	Prefeitura de Gurjão	Vários Cargos	Fundamental / Médio / Superior	53			2017-03-05	prefeitura-de-gurjao-pb-realiza-concurso-publico-destinado-a-varios-cargos	ea
 gurjao	Gurjão	Prefeitura de Gurjão	Vários Cargos	Fundamental / Médio / Superior	54			2010-07-23	54-vagas-de-diversos-cargos-e-niveis-sao-oferecidas-na-prefeitura-de-gurjao-pb	ea
@@ -995,7 +995,7 @@ olivedos	Olivedos	Prefeitura de Olivedos	Vários Cargos	Fundamental / Médio / T
 ouro-velho	Ouro Velho	Prefeitura de Ouro Velho	Assistente de Apoio Escolar	Ensino Médio	11			2025-09-30	prefeitura-de-ouro-velho-pb-abre-edital-de-processo-seletivo-para-cargo-de-assistente-de-apoio-escolar	ea
 ouro-velho	Ouro Velho	Prefeitura de Ouro Velho	Vários Cargos	Fundamental / Médio / Técnico / Superior	78			2025-05-30	prefeitura-de-ouro-velho-pb-retifica-editais-de-concurso-publico-e-processo-seletivo	ea
 ouro-velho	Ouro Velho	Prefeitura de Ouro Velho	Médico	Superior	3			2016-03-15	prefeitura-de-ouro-velho-pb-informa-abertura-das-inscricoes-do-concurso	ea
-parari	Parari	Prefeitura de Parari	Vários Cargos	Fundamental / Médio / Técnico / Superior	29			2026-12-09	prefeitura-de-parari-pb-abre-concurso-publico-com-salarios-de-ate-10000	na
+parari	Parari	Prefeitura de Parari	Vários Cargos	Fundamental / Médio / Técnico / Superior	29			2026-12-09	prefeitura-de-parari-pb-abre-concurso-publico-com-salarios-de-ate-10000	ea
 parari	Parari	Prefeitura de Parari	Vários Cargos	Médio / Técnico / Superior	45			2023-02-08	prefeitura-de-parari-pb-divulga-processo-seletivo-com-45-vagas	ea
 parari	Parari	Prefeitura de Parari	Vários Cargos	Fundamental / Médio / Superior	28			2018-08-30	prefeitura-de-parari-pb-reabre-as-inscricoes-do-concurso-publico-com-28-vagas	ea
 passagem	Passagem	Prefeitura de Passagem	Cuidador Escolar	Ensino Médio	5			2022-09-21	prefeitura-de-passagem-pb-anuncia-um-novo-concurso-publico	ea
@@ -1127,7 +1127,7 @@ pirpirituba	Pirpirituba	Prefeitura de Pirpirituba	Vários Cargos	Fundamental / M
 pirpirituba	Pirpirituba	Prefeitura de Pirpirituba	Vários Cargos	Médio / Superior	6			2013-08-02	prefeitura-de-pirpirituba-pb-oferece-6-vagas-de-niveis-medio-e-superior	ea
 pirpirituba	Pirpirituba	Prefeitura de Pirpirituba	Vários Cargos	Médio / Superior	10			2010-11-19	prefeitura-de-pirpirituba-pb-oferece-10-vagas-para-cargos-de-ate-6800	ea
 pirpirituba	Pirpirituba	Prefeitura de Pirpirituba	Vários Cargos	Fundamental / Médio / Superior	139			2009-09-04	prefeitura-de-pirpirituba-pb-oferece-139-vagas-de-ate-1000	ea
-pitimbu	Pitimbu	Secretaria Municipal de Educação de Pitimbu	Vários Cargos	Fundamental / Médio / Superior	146			2026-12-09	secretaria-municipal-de-educacao-de-pitimbu-pb-abre-selecao-com-146-vagas-e-salarios-de-ate-2500	na
+pitimbu	Pitimbu	Secretaria Municipal de Educação de Pitimbu	Vários Cargos	Fundamental / Médio / Superior	146			2026-12-09	secretaria-municipal-de-educacao-de-pitimbu-pb-abre-selecao-com-146-vagas-e-salarios-de-ate-2500	ea
 pitimbu	Pitimbu	Prefeitura de Pitimbu	Vários Cargos	Fundamental Incompleto / Médio / Técnico / Superior	309			2020-08-09	prefeitura-de-pitimbu-pb-retifica-dois-concursos-publicos	ea
 pitimbu	Pitimbu	Prefeitura de Pitimbu	Vários Cargos	Fundamental / Médio / Superior	196			2010-01-15	prefeitura-de-pitimbu-pb-oferece-196-vagas-de-ate-2500	ea
 pocinhos	Pocinhos	Prefeitura de Pocinhos	Vários Cargos	Fundamental / Médio / Técnico / Superior	76			2025-06-17	prefeitura-de-pocinhos-pb-divulga-retificacoes-de-processo-seletivo	ea
@@ -1260,7 +1260,7 @@ santa-helena	Santa Helena	Prefeitura de Santa Helena	Vários Cargos	Fundamental 
 santa-helena	Santa Helena	Prefeitura de Santa Helena	Vigilante Patrimonial	Não informada	16				prefeitura-de-santa-helena-pb-suspende-processo-seletivo-para-vigilante-patrimonial	suspenso
 santa-ines	Santa Inês	Prefeitura de Santa Inês	Vários Cargos	Fundamental / Médio / Superior	108			2016-06-03	prefeitura-de-santa-ines-pb-retifica-edital-de-concurso-publico	ea
 santa-ines	Santa Inês	Prefeitura de Santa Inês	Vários Cargos	Fundamental / Médio / Superior	60			2009-11-28	60-vagas-de-ate-1300-destinadas-a-prefeitura-de-santa-ines-pb	ea
-santa-luzia	Santa Luzia	Prefeitura de Santa Luzia	Vários Cargos	Fundamental / Médio / Técnico / Superior	168		2026-12-08	2027-01-10	prefeitura-de-santa-luzia-pb-abre-concurso-publico-com-168-vagas-em-diversos-niveis	na
+santa-luzia	Santa Luzia	Prefeitura de Santa Luzia	Vários Cargos	Fundamental / Médio / Técnico / Superior	168			2027-01-10	prefeitura-de-santa-luzia-pb-abre-concurso-publico-com-168-vagas-em-diversos-niveis	na
 santa-luzia	Santa Luzia	Câmara de Santa Luzia	Vários	Fundamental / Médio	3			2020-01-07	camara-de-santa-luzia-pb-prorroga-concurso-publico	ea
 santa-luzia	Santa Luzia	Prefeitura de Santa Luzia	Vários Cargos	Fundamental / Médio / Superior	190			2015-07-05	prefeitura-de-santa-luzia-pb-reabre-inscricoes-de-concurso-publico	ea
 santa-luzia	Santa Luzia	Prefeitura de Santa Luzia	Vários Cargos	Fundamental / Médio / Superior	88			2011-10-28	santa-luzia-pb-prorroga-inscricoes-do-edital-001-2011	ea

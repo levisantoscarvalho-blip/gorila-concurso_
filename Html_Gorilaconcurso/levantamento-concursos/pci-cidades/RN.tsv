@@ -448,9 +448,7 @@ equador	Equador	Prefeitura de Equador	Assistentes de Alfabetização Voluntário
 equador	Equador	Prefeitura de Equador	Vários Cargos	Fundamental Incompleto / Médio / Superior	30			2021-10-25	processo-seletivo-e-realizado-pela-prefeitura-de-equador-rn	ea
 equador	Equador	Prefeitura de Equador	Vários Cargos	Fundamental / Médio / Superior	67			2016-01-05	prefeitura-de-equador-rn-abre-concurso-publico-com-mais-de-60-vagas	ea
 espirito-santo	Espírito Santo				0					vazio
-extremoz	Extremoz	Prefeitura de Extremoz	Vários Cargos	Superior	474		2026-12-10	2027-01-08	prefeitura-de-extremoz-rn-abre-concurso-publico-com-474-vagas-de-nivel-superior	na
-extremoz	Extremoz	Prefeitura de Extremoz - Secretaria Municipal de Educação	Vários Cargos	Superior	474		2026-12-10	2027-01-08	prefeitura-de-extremoz-rn-oferece-474-vagas-de-nivel-superior-na-educacao	na
-extremoz	Extremoz	Prefeitura de Extremoz	Vários Cargos	Superior	474		2026-12-10	2027-01-08	prefeitura-de-extremoz-rn-abre-concurso-publico-com-474-vagas-para-a-educacao	na
+extremoz	Extremoz	Prefeitura de Extremoz	Vários Cargos	Superior	474			2027-01-08	prefeitura-de-extremoz-rn-abre-concurso-publico-com-474-vagas-de-nivel-superior	na
 extremoz	Extremoz	Prefeitura de Extremoz	Guarda Civil Municipal	Ensino Médio	40			2019-11-11	prefeitura-de-extremoz-rn-disponibiliza-edital-de-concurso-publico	ea
 extremoz	Extremoz	Prefeitura de Extremoz	Vários Cargos	Médio / Superior	26			2019-11-04	prefeitura-de-extremoz-rn-anuncia-concurso-publico	ea
 extremoz	Extremoz	Prefeitura de Extremoz	Vários Cargos	Fundamental / Médio / Superior	380			2012-12-06	prefeitura-de-extremoz-rn-divulga-retificacao-do-edital-n-001-2012	ea
@@ -1052,6 +1050,7 @@ mossoro	Mossoró	Prefeitura de Mossoró	Procurador	Superior	10			2008-04-18	pref
 mossoro	Mossoró	Prefeitura de Mossoró	Vários Cargos	Médio / Superior	97			2008-04-18	97-vagas-de-ate-640-para-a-prefeitura-de-mossoro-rn	ea
 mossoro	Mossoró	Prefeitura de Mossoró	Área da Saúde e Educação	Médio / Superior	765			2007-08-29	765-vagas-nas-areas-da-saude-e-educacao-na-prefeitura-de-mossoro-rn	ea
 natal	Natal	DPE/RN - Defensoria Pública do Estado do Rio Grande do Norte	Defensor Público Substituto	Superior	10		2026-12-15	2027-01-13	defensoria-publica-do-rio-grande-do-norte-rn-abre-concurso-para-defensor-publico-substituto-com-salario-de-32379	na
+natal	Natal	UFRN - Universidade Federal do Rio Grande do Norte	professor substituto	Superior	36			2026-12-23	ufrn-rn-abre-processo-seletivo-para-docente-com-36-vagas-e-reserva	na
 natal	Natal	SME - Secretaria Municipal de Educação de Natal	Educador Social Voluntário	Ensino Médio	1000			2026-06-19	prefeitura-de-natal-rn-abre-selecao-para-educador-social-voluntario	ea
 natal	Natal	IFRN - Instituto Federal de Educação, Ciência e Tecnologia do Rio Grande do Norte	Professor de Ensino Básico, Técnico e Tecnológico Substituto	Superior	1			2026-06-17	ifrn-abre-processo-seletivo-para-professor-substituto-de-fisica-no-campus-natal-central	ea
 natal	Natal	SEAD-RN - Secretaria de Estado da Administração do Rio Grande do Norte	Vários Cargos	Médio / Técnico / Superior	178			2026-04-30	sead-rn-retifica-concurso-publico-com-vagas-para-ceasa-detran-e-ipern	ea
@@ -1250,7 +1249,6 @@ natal	Natal	Prefeitura de Natal	Vários Cargos	Médio / Superior	0			2015-03-09	
 natal	Natal	IFRN - Instituto Federal de Educação, Ciência e Tecnologia	Professores Substitutos	Superior	3			2015-02-20	ifrn-seleciona-professor-substituto-no-campus-natal-central	ea
 natal	Natal	UFRN - Universidade Federal do Rio Grande do Norte	Professor Substituto e Temporário	Superior	0			2014-12-15	ufrn-retifica-novamente-selecao-014-2014-com-cadastros-para-docentes	ea
 natal	Natal	FUNPEC - Fundação Norte-rio-grandense de Pesquisa e Cultura	Assessor de Avaliação Institucional	Superior	5			2014-11-26	funpec-rn-retifica-novamente-edital-do-processo-seletivo-29-2014-com-5-vagas	ea
-natal	Natal	UFRN - Universidade Federal do Rio Grande do Norte	Professor	Superior	1			2014-10-30	ufrn-divulga-edital-complementar-do-cp-12-2014-para-docentes	ea
 nisia-floresta	Nísia Floresta	Prefeitura e Câmara de Nísia Floresta	Vários Cargos	Médio / Técnico / Superior	61			2026-10-13	prefeitura-e-camara-de-nisia-floresta-rn-divulgam-retificacao-de-concurso-publico	ea
 nisia-floresta	Nísia Floresta	Prefeitura de Nísia Floresta	Guarda Municipal	Ensino Médio	30			2026-10-13	prefeitura-de-nisia-floresta-rn-divulga-retificacao-de-concurso-publico-para-guarda-municipal	ea
 nisia-floresta	Nísia Floresta	ICMBio - Instituto Chico Mendes de Conservação da Biodiversidade	Agente Temporário Ambiental	Fundamental	0	CR		2026-05-22	icmbio-rn-abre-processo-seletivo-para-agente-temporario-ambiental-na-floresta-nacional-de-nisia-floresta	ea
@@ -1320,6 +1318,8 @@ parelhas	Parelhas	Prefeitura de Parelhas	Estagiário	Superior Incompleto	40			20
 parelhas	Parelhas	IFRN - Instituto Federal de Educação, Ciência e Tecnologia	Professor Substituto	Superior	1			2016-04-18	ifrn-realiza-novo-processo-seletivo-para-docente-substituto	ea
 parelhas	Parelhas	Prefeitura e Câmara de Parelhas	Vários Cargos	Fundamental / Médio / Superior	221				prefeitura-de-parelhas-rn-suspende-concurso-publico-n-001-2014	suspenso
 parelhas	Parelhas	Prefeitura de Parelhas	Vários Cargos	Fundamental / Médio / Superior	239				prefeitura-de-parelhas-rn-tem-concurso-001-2014-suspenso	suspenso
+parnamirim	Parnamirim	IFRN - Instituto Federal de Educação, Ciência e Tecnologia do Rio Grande do Norte	Docente bolsista, Docentes voluntários	Superior	12		2026-12-14	2027-01-20	ifrn-rn-abre-processo-seletivo-com-10-vagas-para-docentes-bolsistas-em-projeto-espacial	na
+parnamirim	Parnamirim	IFRN - Instituto Federal de Educação, Ciência e Tecnologia do Rio Grande do Norte	Professor Substituto	Superior	2			2026-12-18	ifrn-rn-abre-selecao-para-professor-substituto-com-salarios-de-ate-8340	na
 parnamirim	Parnamirim	IFRN - Instituto Federal de Educação, Ciência e Tecnologia	Professor Substituto	Superior	1			2024-12-22	ifrn-abre-vaga-para-professor-substituto-em-eletroeletronica-no-campus-parnamirim-rn	ea
 parnamirim	Parnamirim	Prefeitura de Parnamirim	Guarda Municipal	Ensino Médio	50			2024-05-10	concurso-publico-para-guarda-municipal-e-retificado-pela-prefeitura-de-parnamirim-rn	ea
 parnamirim	Parnamirim	IFRN - Instituto Federal de Educação, Ciência e Tecnologia - Parnamirim	Professor Substituto	Superior	1			2023-12-03	ifrn-anuncia-novo-processo-seletivo-no-campus-de-parnamirim	ea
