@@ -818,3 +818,18 @@ SC|UNC - Universidade do Contestado|-|2|Professor de ensino superior (Superior)|
 GO|IFG - Instituto Federal de Educação, Ciência e Tecnologia de Goiás|-|2|Professor substituto (Superior)|14/12/2026|ifg-go-abre-selecao-para-professores-de-engenharia-com-remuneracao-ate-8340
 MT|UFMT - Universidade Federal de Mato Grosso|-|0|Professor substituto (Superior)|25/01/2027>02/02/2027|ufmt-mt-abre-processos-seletivos-para-professores-substitutos-de-arquitetura-e-urbanismo
 MG|SEE - Secretaria de Estado de Educação de Minas Gerais|-|CR|Professor de Educação Básica (Superior)|13/12/2026|see-mg-abre-inscricoes-extemporaneas-para-processos-seletivos-de-cadastro-reserva-no-estado
+PA|UFOPA - Universidade Federal do Oeste do Pará|-|46|Professor (Superior)|10/01/2027|ufopa-pa-retifica-concurso-publico-para-46-vagas-no-magisterio-superior
+PA|UFPA - Universidade Federal do Pará|-|1|Coordenador de Mediação Pedagógica (Superior)|08/01/2027|ufpa-pa-abre-selecao-para-bolsista-com-remuneracao-de-1850
+RR|AgSUS - Agência Brasileira de Apoio à Gestão do SUS|-|12|Vários Cargos (Médio / Técnico / Superior)|30/12/2026>08/01/2027|agsus-rr-abre-selecao-para-o-projeto-saude-nas-fronteiras-com-salarios-de-ate-17-mil
+TO|IFTO - Instituto Federal de Educação, Ciência e Tecnologia do Tocantins|-|0|Professor Substituto (Superior)|22/12/2026|ifto-to-abre-processo-seletivo-para-professor-substituto-com-salario-de-ate-8992
+BA|FESF-SUS - Fundação Estatal Saúde da Família|-|3|Médico(a), Preceptor(a) (Superior)|15/12/2026|fesf-sus-ba-abre-selecao-para-medicos-com-remuneracao-de-ate-16614
+BA|SEC - Secretaria da Educação do Estado da Bahia|-|2795|Vários Cargos (Médio / Superior)|22/12/2026|sec-ba-abre-selecao-interna-para-o-projovem-com-2795-vagas-imediatas
+PE|IFPE - Instituto Federal de Educação, Ciência e Tecnologia de Pernambuco|-|2|Professor (Técnico / Superior)|15/12/2026|ifpe-pe-abre-selecao-de-professores-para-o-programa-mulheres-mil
+RJ|IFFluminense - Instituto Federal de Educação, Ciência e Tecnologia Fluminense|-|40|Professor (Superior)|18/01/2027|iffluminense-rj-abre-concurso-com-40-vagas-para-professores-de-nivel-superior
+RJ|IFFluminense - Instituto Federal de Educação, Ciência e Tecnologia Fluminense|-|91|Vários Cargos (Médio / Técnico / Superior)|18/01/2027|iffluminense-rj-abre-concurso-com-91-vagas-para-cargos-tecnicos-e-analistas
+RJ|UERJ - Universidade do Estado do Rio de Janeiro|-|1|Professor adjunto (Superior)|20/01/2027|uerj-rj-abre-concurso-para-professor-de-historia-com-salario-inicial-de-7341
+RJ|UERJ - Universidade do Estado do Rio de Janeiro|-|1|Professor adjunto (Superior)|20/12/2026>20/01/2027|uerj-rj-abre-concurso-publico-para-professor-na-faculdade-de-educacao-da-baixada-fluminense
+MG|Fhemig - Fundação Hospitalar do Estado de Minas Gerais|-|10|Médico, Médico Especialista (Superior)|22/12/2026|fhemig-mg-abre-selecao-para-medicos-com-salarios-de-ate-7040-na-capital
+ES|Ufes - Universidade Federal do Espírito Santo|-|9|Professor regente (Superior)|27/12/2026|ufes-es-abre-selecao-para-professores-bolsistas-em-especializacao-de-atletismo
+PR|IFPR - Instituto Federal de Educação, Ciência e Tecnologia do Paraná|-|CR|Tradutor e intérprete de Língua Brasileira de Sinais, Cuidador (Médio / Superior)|30/01/2027|ifpr-pr-abre-selecao-para-interpretes-de-libras-e-cuidadores
+DF|IGESDF - Instituto de Gestão Estratégica de Saúde do Distrito Federal|-|CR|Médico, Carregador, Analista I (Fundamental / Superior)|23/12/2026|igesdf-df-anuncia-oito-selecoes-para-medicos-e-cargos-de-apoio-com-salarios-ate-18-mil
