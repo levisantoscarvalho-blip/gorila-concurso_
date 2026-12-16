@@ -616,7 +616,7 @@ SP|SEFAZ - Secretaria da Fazenda e Planejamento|-|60|Analista em Planejamento, O
 SP|PM - Polícia Militar do Estado de São Paulo|-|2000|Aluno-Soldado PM (Ensino Médio)|09/11/2026>22/12/2026|policia-militar-sp-abre-2000-vagas-para-aluno-soldado
 MG|CIS-VERDE - Consórcio Intermunicipal Multifinalitário|-|4|Motorista (Fundamental)|10/11/2026|cis-verde-mg-abre-processo-seletivo-para-o-cargo-de-motorista
 RS|GHC - Grupo Hospitalar Conceição|-|CR|Vários Cargos (Fundamental / Técnico / Superior)|04/12/2026|grupo-hospitalar-conceicao-rs-abre-concurso-para-cadastro-de-reserva-em-diversas-areas
-SC|IMA - Instituto do Meio Ambiente do Estado de Santa Catarina|-|18|Vários Cargos (Técnico / Superior)|13/11/2026>14/12/2026|ima-sc-abre-concurso-publico-com-salarios-de-ate-12300
+SC|IMA - Instituto do Meio Ambiente do Estado de Santa Catarina|-|18|Vários Cargos (Técnico / Superior)|21/12/2026|ima-sc-abre-concurso-publico-com-salarios-de-ate-12300
 DF|IGESDF - Instituto de Gestão Estratégica de Saúde do Distrito Federal|-|CR|Terapeuta Ocupacional, Médico Cirurgião Geral (Superior)|13/11/2026|igesdf-df-anuncia-selecoes-para-terapeuta-ocupacional-e-medico-cirurgiao-geral
 BA|TJBA - Tribunal de Justiça do Estado da Bahia|-|CR|Mediador Judicial (Superior)|08/11/2026|tjba-abre-selecao-para-cadastro-de-reserva-na-funcao-de-mediador-judicial
 MA|UEMA - Universidade Estadual do Maranhão|-|29|Professor Substituto (Superior)|18/11/2026|uema-abre-9-processos-seletivos-para-professores-substitutos
@@ -641,7 +641,7 @@ MG|IFMG - Instituto Federal de Educação, Ciência e Tecnologia de Minas Gerais
 MG|SUDECAP - Superintendência de Desenvolvimento da Capital|-|27|Vários Cargos (Técnico / Superior)|16/11/2026|sudecap-mg-abre-processo-seletivo-com-salarios-de-ate-9375
 MG|UNIFEI - Universidade Federal de Itajubá|-|5|Professor substituto (Superior)|22/11/2026|unifei-mg-abre-processo-seletivo-para-professores-substitutos
 RS|Fundação Escola Técnica Liberato Salzano Vieira da Cunha|-|34|Vários Cargos (Médio / Superior)|08/12/2026|fundacao-escola-tecnica-liberato-salzano-vieira-da-cunha-rs-abre-concurso-publico-para-diversos-cargos
-SP|CETESB - Companhia Ambiental do Estado de São Paulo|-|107|Vários Cargos (Médio / Técnico / Superior)|12/11/2026>14/12/2026|cetesb-sp-abre-concursos-publicos-para-diversos-cargos
+SP|CETESB - Companhia Ambiental do Estado de São Paulo|-|107|Vários Cargos (Médio / Técnico / Superior)|11/01/2027|cetesb-sp-abre-concursos-publicos-para-diversos-cargos
 MG|HOB - Hospital Metropolitano Odilon Behrens|-|0|Médico (Superior)|19/11/2026|hospital-metropolitano-odilon-behrens-mg-abre-selecao-para-medicos
 PR|Unespar - Universidade Estadual do Paraná|-|13|Vários Cargos (Superior)|30/11/2026|unespar-pr-abre-processo-seletivo-para-agente-universitario-profissional
 SC|SES - Secretaria de Estado da Saúde|-|6|Motorista Socorrista, Psicólogo (Médio / Superior)|24/11/2026|secretaria-de-estado-da-saude-sc-abre-vagas-para-motorista-socorrista-e-psicologo
@@ -833,3 +833,15 @@ MG|Fhemig - Fundação Hospitalar do Estado de Minas Gerais|-|10|Médico, Médic
 ES|Ufes - Universidade Federal do Espírito Santo|-|9|Professor regente (Superior)|27/12/2026|ufes-es-abre-selecao-para-professores-bolsistas-em-especializacao-de-atletismo
 PR|IFPR - Instituto Federal de Educação, Ciência e Tecnologia do Paraná|-|CR|Tradutor e intérprete de Língua Brasileira de Sinais, Cuidador (Médio / Superior)|30/01/2027|ifpr-pr-abre-selecao-para-interpretes-de-libras-e-cuidadores
 DF|IGESDF - Instituto de Gestão Estratégica de Saúde do Distrito Federal|-|CR|Médico, Carregador, Analista I (Fundamental / Superior)|23/12/2026|igesdf-df-anuncia-oito-selecoes-para-medicos-e-cargos-de-apoio-com-salarios-ate-18-mil
+AP|UNIFAP - Universidade Federal do Amapá|-|4|Professor Regente (Superior)|28/12/2026|unifap-ap-abre-selecao-para-professores-regentes-com-bolsas-de-1850
+PA|Unifesspa - Universidade Federal do Sul e Sudeste do Pará|-|23|Professor substituto (Superior)|21/12/2026>10/01/2027|unifesspa-pa-adia-abertura-das-inscricoes-para-selecao-de-professores-substitutos
+SP|COMAER - Comando da Aeronáutica|-|173|Sargento da Aeronáutica (Médio / Técnico)|05/01/2027|comando-da-aeronautica-sp-processo-seletivo-abre-173-vagas-para-sargentos-na-eear
+SP|CONISCA - Consórcio Intermunicipal de Saúde do Circuito das Águas|-|25|Vários Cargos (Fundamental / Médio / Técnico / Superior)|21/12/2026>03/02/2027|conisca-sp-abre-selecao-publica-com-25-vagas-para-niveis-fundamental-medio-tecnico-e-superior
+RJ|SEPM - Secretaria de Estado de Polícia Militar|-|100|Oficial do Quadro de Oficiais do Estado Maior (Superior)|16/12/2026>12/01/2027|sepm-rj-abre-concurso-publico-para-o-curso-de-formacao-de-oficiais-da-pmerj
+RJ|UFF - Universidade Federal Fluminense|-|1|Professor Substituto (Superior)|18/12/2026>05/01/2027|uff-rj-abre-processo-seletivo-para-professor-substituto-de-servico-social-em-campos
+RJ|UFF - Universidade Federal Fluminense|-|1|Professor substituto (Superior)|04/01/2027>15/02/2027|uff-rj-abre-processo-seletivo-para-professor-substituto-de-engenharia-eletrica
+MG|CIMERP - Consórcio Intermunicipal Multifinalitário dos Municípios da Microrregião do Médio Rio Pomba|-|0|Técnico Agropecuário, Fiscal Sanitário de Inspeção (Técnico / Superior)|18/12/2026|cimerp-mg-abre-processo-seletivo-para-cargos-de-niveis-tecnico-e-superior-em-muriae
+ES|UFES - Universidade Federal do Espírito Santo|-|1|Professor visitante brasileiro (Superior)|28/12/2026>25/01/2027|ufes-es-abre-vaga-para-professor-visitante-com-salario-de-26326
+RS|IFFar - Instituto Federal de Educação, Ciência e Tecnologia Farroupilha|-|3|Professor Substituto (Superior)|22/12/2026|iffar-rs-abre-selecao-para-professores-de-sociologia-educacao-especial-e-ciencias-da-natureza
+RS|IFRS - Instituto Federal de Educação, Ciência e Tecnologia do Rio Grande do Sul|-|1|Professor Substituto (Superior)|31/01/2027|ifrs-rs-abre-selecao-para-professor-substituto-de-matematica-no-campus-sertao
+MT|Unemat - Universidade do Estado de Mato Grosso|-|0|Mediador pedagógico (Superior)|31/12/2026|unemat-mt-abre-processo-seletivo-para-mediadores-pedagogicos-com-bolsas-de-1100
