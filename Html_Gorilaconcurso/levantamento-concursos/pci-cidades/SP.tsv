@@ -1788,6 +1788,7 @@ arandu	Arandu	Prefeitura de Arandu	Professores	Magistério / Superior	0			2011-1
 arandu	Arandu	Prefeitura de Arandu	Vários Cargos	Fundamental / Médio / Superior	9			2011-05-20	prefeitura-de-arandu-sp-disponibiliza-vagas-para-todos-os-niveis-de-ensino	ea
 arandu	Arandu	Prefeitura de Arandu	Vários Cargos	Médio / Superior	7			2010-12-30	divulgada-retificacao-do-edital-n-01-2010-da-prefeitura-de-arandu-sp	ea
 arandu	Arandu	Prefeitura de Arandu	Professores	Superior	0			2010-12-30	prefeitura-de-arandu-sp-divulga-retificacao-do-edital-n-02-2010	ea
+arapei	Arapeí	Prefeitura de Arapeí	Motorista	Fundamental	5			2026-12-23	prefeitura-de-arapei-sp-abre-selecao-com-5-vagas-imediatas-para-motorista	na
 arapei	Arapeí	Câmara de Arapeí	Estagiário	Superior Incompleto	0			2023-09-14	camara-de-arapei-sp-divulga-processo-seletivo-para-estagiarios	ea
 arapei	Arapeí	Prefeitura de Arapei	Vários Cargos	Fundamental / Médio / Superior	31			2023-06-30	prefeitura-de-arapei-sp-promove-31-vagas-em-novo-concurso-publico	ea
 arapei	Arapeí	Prefeitura de Arapeí	Assistente Social e Psicólogo	Superior	2			2022-09-12	prefeitura-de-arapei-sp-promove-novo-processo-seletivo	ea
@@ -2381,6 +2382,7 @@ aspasia	Aspásia	Câmara de Aspásia	Contador e Tesoureiro	Superior	2			2013-11-
 aspasia	Aspásia	Prefeitura de Aspásia	Vários Cargos	Fundamental / Médio / Superior	47			2011-02-10	prefeitura-de-aspasia-sp-abre-concurso-para-o-preenchimento-de-47-vagas	ea
 aspasia	Aspásia	Prefeitura de Aspásia	Professores	Superior	0			2011-02-04	vagas-para-professores-de-diversas-areas-na-prefeitura-de-aspasia-sp	ea
 aspasia	Aspásia	Prefeitura de Aspásia	Professores	Superior	0			2010-02-24	vagas-para-assistente-social-e-professores-na-prefeitura-de-aspasia-sp	ea
+assis	Assis	Unesp - Universidade Estadual Paulista	Professor Assistente	Superior	1		2027-01-04	2027-02-03	unesp-sp-abre-concurso-para-professor-assistente-em-assis	na
 assis	Assis	UNESP - Universidade Estadual Paulista "Júlio de Mesquita Filho"	Professor Substituto	Superior	5			2026-12-08	unesp-abre-quatro-concursos-para-professores-substitutos-na-faculdade-de-ciencias-e-letras-de-assis-sp	ea
 assis	Assis	UNESP - Universidade Estadual Paulista "Júlio de Mesquita Filho"	Professor Substituto	Superior	2			2026-11-27	unesp-sp-abre-concursos-para-professores-substitutos-na-faculdade-de-ciencias-e-letras-de-assis	ea
 assis	Assis	UNESP - Universidade Estadual Paulista "Júlio de Mesquita Filho"	Professor Substituto	Superior	1			2026-11-24	unesp-abre-concurso-para-professor-substituto-na-faculdade-de-ciencias-e-letras-de-assis-sp	ea
@@ -2580,7 +2582,6 @@ assis	Assis	FATEC - Faculdade de Tecnologia - Assis	Professor de Ensino Superior
 assis	Assis	UNESP - Universidade Estadual Paulista - Assis	Professor Substituto - Ciências Biológicas	Superior	1			2022-02-22	unesp-abre-inscricoes-de-concurso-publico-em-assis	ea
 assis	Assis	Etec - Escola Técnica - Assis	Professores de Ensino Médio - Técnico	Superior	0			2022-02-22	etec-sp-divulga-dois-processos-seletivos-na-cidade-de-assis	ea
 assis	Assis	FATEC - Faculdade de Tecnologia - Assis	Professor de Ensino Superior	Superior	1			2022-02-21	processo-seletivo-para-docente-e-divulgado-pela-fatec-na-cidade-de-assis	ea
-assis	Assis	Etec - Escola Técnica - Assis	Professores de Ensino Médio - Técnico	Superior	0			2022-02-14	etec-de-assis-divulga-quatro-processos-seletivos	ea
 atibaia	Atibaia	Prefeitura de Atibaia	Coveiro	Fundamental	6			2026-05-21	prefeitura-de-atibaia-sp-abre-processo-seletivo-para-o-cargo-de-coveiro	ea
 atibaia	Atibaia	Etec - Escola Técnica - Atibaia	Química, História, Geografia	Superior	0			2026-01-09	etec-de-atibaia-sp-divulga-tres-processos-seletivos-para-professores-de-ensino-medio-e-tecnico	ea
 atibaia	Atibaia	Etec - Escola Técnica - Atibaia	Professor de Ensino Médio e Técnico (Ações de Enfermagem no cuidado ao idoso)	Superior	0			2025-11-06	etec-anuncia-processo-seletivo-com-cadastro-de-reserva-para-professores-em-atibaia-sp	ea
@@ -8530,7 +8531,9 @@ dourado	Dourado	Prefeitura de Dourado	Professores	Magistério / Superior	0			201
 dourado	Dourado	Prefeitura de Dourado	Médico PSF	Superior	3			2009-04-24	16-vagas-para-a-prefeitura-de-dourado-sp	ea
 dourado	Dourado	Prefeitura de Dourado	Professores	Magistério / Superior	0			2008-11-07	vagas-para-professores-na-prefeitura-de-dourado-sp	ea
 dourado	Dourado	Prefeitura de Dourado	Vários Cargos	Fundamental / Médio / Superior	13			2008-03-07	prefeitura-de-dourado-sp-preenchera-13-vagas	ea
-dracena	Dracena	FCAT - Faculdade de Ciências Agrárias e Tecnológicas da Universidade Estadual Paulista (Unesp)	Assistente Administrativo II	Ensino Médio	1		2026-12-16	2027-01-26	unesp-dracena-sp-abre-concurso-publico-com-salario-de-6537-para-nivel-medio	na
+dracena	Dracena	FCAT - Faculdade de Ciências Agrárias e Tecnológicas da Universidade Estadual Paulista (Unesp)	Assistente Administrativo II	Ensino Médio	1			2027-01-26	unesp-dracena-sp-abre-concurso-publico-com-salario-de-6537-para-nivel-medio	na
+dracena	Dracena	Prefeitura de Dracena	Vários Cargos	Superior	0	CR		2027-01-05	prefeitura-de-dracena-sp-abre-selecao-para-cadastro-reserva-de-professores-eventuais	na
+dracena	Dracena	Prefeitura de Dracena	Vários Cargos	Fundamental / Médio / Técnico / Superior	0			2026-12-26	prefeitura-de-dracena-sp-abre-selecao-para-cadastro-de-reserva-na-educacao	na
 dracena	Dracena	Irmandade da Santa Casa de Misericórdia e Maternidade de Dracena	Vários Cargos	Médio / Técnico / Superior	15			2026-12-10	santa-casa-de-dracena-sp-abre-processo-seletivo-com-salarios-de-ate-5231	ea
 dracena	Dracena	UNESP - Universidade Estadual Paulista "Júlio de Mesquita Filho"	Professor Assistente	Superior	1			2026-11-26	unesp-abre-concurso-para-professor-assistente-de-ciencias-agrarias-em-dracena-sp	ea
 dracena	Dracena	UNESP - Universidade Estadual Paulista "Júlio de Mesquita Filho"	Professor Substituto	Superior	1			2026-11-24	unesp-abre-concurso-publico-para-professor-substituto-na-area-de-ciencias-agrarias-em-dracena-sp	ea
@@ -8728,8 +8731,6 @@ dracena	Dracena	Prefeitura de Dracena	Professores	Magistério / Superior	0			201
 dracena	Dracena	ETEC Profa. Carmelina Barbosa - Dracena	Professores	Superior	0			2012-11-30	etec-de-dracena-sp-abre-vaga-para-docente-em-varias-areas	ea
 dracena	Dracena	UNESP - Universidade Estadual Paulista - Dracena	Professor Assistente	Superior	1			2012-07-13	unesp-de-dracena-prorroga-inscricao-para-professor-no-curso-de-zootecnia	ea
 dracena	Dracena	Prefeitura de Dracena	Vários Cargos	Médio / Técnico	3			2012-06-03	empresa-municipal-de-saude-de-dracena-sp-oferece-3-vagas-de-nivel-medio	ea
-dracena	Dracena	Prefeitura de Dracena	Vários Cargos	Fundamental	63			2012-05-24	dracena-sp-abre-63-vagas-para-o-56-jogos-regionais	ea
-dracena	Dracena	Prefeitura de Dracena	Auxiliar de Enfermagem	Ensino Médio	0			2012-05-20	dracena-sp-altera-escolaridade-de-cargo-ofertado-no-edital-002-2012	ea
 duartina	Duartina	Prefeitura de Duartina	Vários Cargos	Fundamental / Médio / Técnico / Superior	55			2027-01-08	prefeitura-de-duartina-sp-abre-3-concursos-com-55-vagas-e-salarios-de-ate-12865	na
 duartina	Duartina	Câmara de Duartina	Vários Cargos	Médio / Superior	5			2026-04-09	camara-de-duartina-sp-abre-concurso-publico-com-salarios-de-ate-5500	ea
 duartina	Duartina	Prefeitura de Duartina - Secretaria de Educação, Cultura e Esportes	Merendeira	Fundamental	0			2025-09-19	processo-seletivo-para-merendeira-e-divulgado-pela-prefeitura-de-duartina-sp	ea
@@ -28447,6 +28448,7 @@ sao-caetano-do-sul	São Caetano do Sul	FATEC São Caetano do Sul	Professor Assis
 sao-caetano-do-sul	São Caetano do Sul	USCS - Universidade Municipal de São Caetano do Sul	Intérprete de Libras	Superior	6			2012-03-02	uscs-sp-abre-inscricoes-para-concurso-com-6-vagas-para-interprete-de-libras	ea
 sao-caetano-do-sul	São Caetano do Sul	FATEC São Caetano do Sul	Professor Assistente	Superior	1			2012-01-28	professor-de-tecnologia-em-secretariado-i-e-ii-na-fatec-sao-caetano-do-sul-sp	ea
 sao-carlos	São Carlos	IFSC - Instituto de Física de São Carlos da Universidade de São Paulo	Professor Titular	Superior	1		2026-12-17	2027-06-14	usp-ifsc-sp-instituto-abre-vaga-para-professor-titular-com-salario-acima-de-25-mil	na
+sao-carlos	São Carlos	IQSC - Instituto de Química de São Carlos da Universidade de São Paulo	Professor Doutor	Superior	1		2027-01-11	2027-04-12	usp-sao-carlos-sp-abre-concurso-publico-para-professor-doutor-na-area-de-quimica-ambiental	na
 sao-carlos	São Carlos	USP - Universidade de São Paulo	Professor Titular	Superior	1			2027-04-06	usp-abre-vaga-para-professor-titular-no-instituto-de-quimica-de-sao-carlos	na
 sao-carlos	São Carlos	USP - Universidade de São Paulo	Professor Doutor	Superior	1			2027-01-18	usp-abre-concurso-publico-para-professor-doutor-na-escola-de-engenharia-de-sao-carlos-sp	na
 sao-carlos	São Carlos	Prefeitura de São Carlos	Vários Cargos	Médio / Superior	21			2026-12-01	prefeitura-de-sao-carlos-sp-abre-concurso-publico-com-salarios-de-ate-9701	ea
@@ -28645,7 +28647,6 @@ sao-carlos	São Carlos	EESC - Escola de Engenharia de São Carlos	Professor Cont
 sao-carlos	São Carlos	Etec - Escola Técnica - São Carlos	Professor de Ensino Médio - Técnico	Superior	0			2022-05-12	etec-promove-edital-de-processo-seletivo-na-cidade-de-sao-carlos	ea
 sao-carlos	São Carlos	Etec - Escola Técnica - São Carlos	Professor de Ensino Médio - Técnico	Superior	0			2022-04-14	edital-de-processo-seletivo-e-divulgado-pela-etec-de-sao-carlos	ea
 sao-carlos	São Carlos	Etec - Escola Técnica - São Carlos	Professor de Ensino Médio - Técnico	Superior	0			2022-03-29	etec-divulga-novo-edital-de-selecao-na-cidade-de-sao-carlos	ea
-sao-carlos	São Carlos	UFSCAR - Universidade Federal de São Carlos	Professor Substituto da Carreira de Magistério Superior	Superior	1			2022-03-16	ufscar-promove-um-novo-processo-seletivo	ea
 sao-francisco	São Francisco	Câmara de São Francisco	Vários Cargos	Médio / Superior	2			2024-05-14	camara-de-sao-francisco-sp-altera-edital-do-concurso-publico	ea
 sao-francisco	São Francisco	Prefeitura de São Francisco	Vários Cargos	Fundamental / Médio / Técnico / Superior	55			2023-08-17	prefeitura-de-sao-francisco-sp-altera-edital-do-concurso-publico-com-55-vagas	ea
 sao-francisco	São Francisco	Câmara de São Francisco	Auxiliar de Serviços Gerais	Fundamental	1			2017-02-26	camara-de-sao-francisco-sp-realiza-concurso-publico-para-auxiliar-de-servicos-gerais	ea
@@ -29680,6 +29681,7 @@ sao-miguel-arcanjo	São Miguel Arcanjo	Prefeitura de São Miguel Arcanjo	Vários
 sao-miguel-arcanjo	São Miguel Arcanjo	Prefeitura de São Miguel Arcanjo	Vários Cargos	Fundamental / Médio / Superior	11			2009-10-13	prefeitura-de-sao-miguel-arcanjo-sp-oferece-19-vagas-de-ate-2602	ea
 sao-miguel-arcanjo	São Miguel Arcanjo	Prefeitura de São Miguel Arcanjo	Vários Cargos	Fundamental / Médio / Superior	32			2008-05-16	prefeitura-de-sao-miguel-arcanjo-sp-oferece-salarios-de-ate-2448	ea
 sao-miguel-arcanjo	São Miguel Arcanjo	Prefeitura de São Miguel Arcanjo	Vários Cargos	Fundamental / Médio / Superior	179			2007-04-27	vagas-em-sao-miguel-arcanjo-sp	ea
+sao-paulo	São Paulo	USP - Universidade de São Paulo	Professor Titular	Superior	1		2026-12-18	2027-06-15	usp-sp-abre-concurso-publico-para-professor-titular-no-instituto-de-matematica-e-estatistica	na
 sao-paulo	São Paulo	USP - Universidade de São Paulo	Professor Titular	Superior	2		2026-12-17	2027-06-15	usp-sp-abre-vagas-para-professor-titular-na-faculdade-de-odontologia	na
 sao-paulo	São Paulo	USP - Universidade de São Paulo	Professor Titular	Superior	1		2026-12-17	2027-06-14	usp-sp-abre-concurso-publico-para-professor-titular-com-salario-de-25261	na
 sao-paulo	São Paulo	USP - Universidade de São Paulo	Professor Titular	Superior	1			2027-06-11	usp-sp-abre-concurso-para-professor-titular-na-escola-de-comunicacoes-e-artes	na
@@ -29879,7 +29881,6 @@ sao-paulo	São Paulo	USP - Universidade de São Paulo	Hematologia, Hemoterapia e
 sao-paulo	São Paulo	Unifesp - Universidade Federal de São Paulo	Professor - Direito / Instituições de Direito Civil	Superior	1			2026-01-14	processo-seletivo-com-uma-vaga-para-cargo-de-professor-e-lancado-pela-unifesp	ea
 sao-paulo	São Paulo	USP - Universidade de São Paulo	Professor Doutor - Física Médica	Superior	1			2026-01-14	usp-faculdade-de-medicina-abre-concurso-publico-para-professor	ea
 sao-paulo	São Paulo	USP - Universidade de São Paulo	Professor Doutor	Superior	1			2026-01-14	usp-promove-concurso-publico-para-professor-doutor-na-area-de-psiquiatria-geral	ea
-sao-paulo	São Paulo	Fatec - Faculdade de Tecnologia - São Paulo	Professor do Ensino Superior	Superior	1			2026-01-13	fatec-abre-processo-seletivo-para-professor-de-ensino-superior-em-sao-paulo	ea
 sao-pedro	São Pedro	Prefeitura de São Pedro	Vários Cargos	Superior	31			2026-12-27	prefeitura-de-sao-pedro-sp-abre-selecao-com-31-vagas-para-professores-de-nivel-superior	na
 sao-pedro	São Pedro	SAAESP - Serviço Autônomo de Água e Esgoto do Município de São Pedro	Vários Cargos	Fundamental / Médio / Superior	17			2026-07-21	saaesp-de-sao-pedro-sp-publica-edital-retificado-de-concurso-publico	ea
 sao-pedro	São Pedro	Etec - Escola Técnica Estadual Gustavo Teixeira	Professor de Ensino Médio e Técnico	Superior	0	CR		2026-01-29	etec-de-sao-pedro-sp-abre-inscricoes-para-seis-processos-seletivos	ea
@@ -31099,6 +31100,8 @@ sete-barras	Sete Barras	Câmara de Sete Barras	Contador e Controlador Interno	Su
 sete-barras	Sete Barras	Prefeitura de Sete Barras	Professor	Superior	0			2022-11-18	processo-seletivo-para-contratacao-de-professores-tem-inscricoes-abertas-pela-prefeitura-de-sete-barras-sp	ea
 sete-barras	Sete Barras	Prefeitura de Sete Barras	Vários Cargos	Fundamental / Médio / Superior	40			2018-02-28	processo-seletivo-com-40-oportunidades-e-anunciado-pela-prefeitura-de-sete-barras-sp	ea
 sete-barras	Sete Barras	Prefeitura de Sete Barras	Vários Cargos	Fundamental / Médio / Superior	71			2011-04-29	71-vagas-com-salarios-de-ate-3980-em-sete-barras-sp	ea
+severinia	Severínia	Prefeitura de Severínia	Professor de Educação Básica I, Professor de Educação Básica II	Superior	0	CR		2026-12-30	prefeitura-de-severinia-sp-abre-processo-seletivo-para-professores-temporarios-em-diversas-areas	na
+severinia	Severínia	Prefeitura de Severínia	Professor de Educação Básica I, Professor de Educação Básica II	Superior	0			2026-12-30	prefeitura-de-severinia-sp-abre-processo-seletivo-para-cadastro-reserva-de-professores-temporarios	na
 severinia	Severínia	Prefeitura de Severínia	Vários Cargos	Fundamental / Médio	0	CR		2026-06-01	prefeitura-de-severinia-sp-abre-processo-seletivo-para-formacao-de-cadastro-de-reserva	ea
 severinia	Severínia	Prefeitura de Severínia	Professores	Médio / Superior	0			2025-09-30	prefeitura-de-severinia-sp-publica-edital-de-processo-seletivo	ea
 severinia	Severínia	Prefeitura de Severínia	Vários Cargos	Alfabetizado / Fundamental	16			2024-06-10	prefeitura-de-severinia-sp-anuncia-retificacao-de-concurso-publico-com-16-vagas	ea

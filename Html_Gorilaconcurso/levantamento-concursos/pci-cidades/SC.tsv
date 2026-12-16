@@ -2609,6 +2609,7 @@ brunopolis	Brunópolis	Prefeitura de Brunópolis	Vários Cargos	Fundamental / Su
 brunopolis	Brunópolis	Prefeitura de Brunópolis	Vários Cargos	Fundamental / Médio / Superior	0			2013-04-15	prefeitura-de-brunopolis-sc-abre-vagas-com-vencimento-de-ate-2550	ea
 brunopolis	Brunópolis	Prefeitura de Brunópolis	Vários Cargos	Fundamental / Médio / Superior	21			2013-02-05	prefeitura-de-brunopolis-sc-abre-vagas-para-todos-os-niveis	ea
 brunopolis	Brunópolis	Prefeitura de Brunópolis	Farmacêutico	Superior	1			2011-12-27	vaga-para-farmaceutico-em-brunopolis-sc	ea
+brusque	Brusque	FEBE - Fundação Educacional de Brusque	Orientador Pedagógico	Superior	1			2027-01-06	febe-sc-abre-processo-seletivo-para-o-cargo-de-orientador-pedagogico-no-colegio-universitario	na
 brusque	Brusque	FEBE - Fundação Educacional de Brusque	Assistente Administrativo Geral I	Superior	1			2027-01-04	febe-sc-abre-processo-seletivo-para-cargo-de-nivel-superior	na
 brusque	Brusque	Prefeitura de Brusque	Agente de Serviços Especiais Zoobotânico	Fundamental	3			2026-12-10	prefeitura-de-brusque-sc-abre-vagas-emergenciais-na-fundacao-zoobotanica	ea
 brusque	Brusque	Prefeitura de Brusque	Vários Cargos	Fundamental / Médio / Superior	20			2026-12-06	prefeitura-de-brusque-sc-abre-selecao-com-20-vagas-e-cadastro-reserva-na-educacao	ea
@@ -2808,7 +2809,6 @@ brusque	Brusque	Prefeitura de Brusque	Monitor Escolar II	Ensino Médio	5			2015-
 brusque	Brusque	Prefeitura de Brusque	Eletricista	Ensino Médio	3			2015-03-06	prefeitura-de-brusque-sc-abre-selecao-com-vagas-para-eletricistas	ea
 brusque	Brusque	Prefeitura de Brusque (SAMAE)	Ag. de Leitura e Inspeção e Eletricista	Ensino Médio	5			2015-03-05	samae-de-brusque-sc-abre-selecao-com-vagas-para-profissionais-de-nivel-medio	ea
 brusque	Brusque	Prefeitura de Brusque	Vários Cargos	Médio / Superior	3			2015-02-26	prefeitura-de-brusque-sc-anula-prova-de-processo-seletivo	ea
-brusque	Brusque	Prefeitura de Brusque	Servente de Serviços Gerais	Fundamental	4			2015-01-30	prefeitura-de-brusque-sc-seleciona-profissionais-de-nivel-fundamental	ea
 cacador	Caçador	FAHECE - Fundação de Apoio ao HEMOSC/CEPON	Condutor(a) Socorrista	Ensino Médio	1			2026-12-04	fahece-sc-abre-processo-seletivo-para-condutor-socorrista-em-cacador	ea
 cacador	Caçador	Prefeitura de Caçador	Vários Cargos	Médio / Superior	0	CR		2026-10-22	prefeitura-de-cacador-sc-abre-selecao-para-cadastro-de-reserva-na-educacao	ea
 cacador	Caçador	FAHECE - Fundação de Apoio ao Hemosc e Cepon	Assistente Administrativo I	Ensino Médio	0	CR		2026-08-31	fahece-sc-abre-processo-seletivo-para-assistente-administrativo-i-pcd-em-cacador	ea
@@ -8250,6 +8250,8 @@ itapiranga	Itapiranga	Prefeitura de Itapiranga	Professores	Magistério / Superio
 itapiranga	Itapiranga	Prefeitura de Itapiranga	Vários Cargos	Fundamental / Médio / Superior	18			2013-08-09	prefeitura-de-itapiranga-sc-abre-concurso-com-diversas-vagas	ea
 itapiranga	Itapiranga	Prefeitura de Itapiranga	Professores	Superior Incompleto / Superior	39			2012-11-09	prefeitura-de-itapiranga-sc-abre-42-vagas-nas-areas-da-educacao-e-saude	ea
 itapiranga	Itapiranga	Câmara de Itapiranga	Aux. Serv. Gerais e Secretário	Ensino Médio	2			2012-11-09	camara-de-itapiranga-sc-abre-selecao-com-2-vagas-de-niveis-medio	ea
+itapoa	Itapoá	Prefeitura de Itapoá	Fonoaudiólogo	Superior	1			2027-01-03	prefeitura-de-itapoa-sc-abre-processo-seletivo-para-fonoaudiologo-com-salario-superior-a-8-mil	na
+itapoa	Itapoá	Prefeitura de Itapoá	Médico	Superior	1			2027-01-03	prefeitura-de-itapoa-sc-abre-selecao-para-medico-com-salario-superior-a-16-mil	na
 itapoa	Itapoá	Prefeitura de Itapoá	Instrutor Escolar	Não informada	0	CR		2026-11-23	prefeitura-de-itapoa-sc-abre-selecao-para-instrutores-escolares	ea
 itapoa	Itapoá	SME - Secretaria Municipal de Educação de Itapoá	Fonoaudiólogo(a)	Superior	0	CR		2026-10-09	prefeitura-de-itapoa-sc-abre-processo-seletivo-para-fonoaudiologo	ea
 itapoa	Itapoá	Prefeitura de Itapoá	Professor de Inglês	Superior	0	CR		2026-08-20	prefeitura-de-itapoa-sc-abre-processo-seletivo-para-professores-de-ingles	ea
@@ -8448,8 +8450,6 @@ itapoa	Itapoá	Prefeitura de Itapoá	Enfermeiro	Superior	1			2018-11-22	prefeitu
 itapoa	Itapoá	Prefeitura de Itapoá	Professores	Superior	0			2018-11-22	prefeitura-de-itapoa-no-estado-de-santa-catarina-realiza-processo-seletivo	ea
 itapoa	Itapoá	Prefeitura de Itapoá	Médico Clínico Geral	Superior	1			2018-11-21	prefeitura-de-itapoa-sc-anuncia-processo-seletivo-medico-clinico-geral	ea
 itapoa	Itapoá	Prefeitura de Itapoá	Agente Administrativo	Não informada	0			2018-10-30	prefeitura-de-itapoa-sc-divulga-processo-seletivo-na-cidade	ea
-itapoa	Itapoá	Prefeitura de Itapoá	Médico Clínico Geral	Superior	1			2018-10-23	prefeitura-de-itapoa-sc-anuncia-processo-seletivo-para-medico	ea
-itapoa	Itapoá	Prefeitura de Itapoá	Orientador Educacional	Não informada	0			2018-10-19	prefeitura-de-itapoa-no-estado-de-santa-catarina-anuncia-processo-seletivo	ea
 ituporanga	Ituporanga	Câmara de Vereadores de Ituporanga	Procurador Legislativo	Superior	1			2026-11-11	camara-de-ituporanga-sc-abre-processo-seletivo-para-procurador-legislativo	ea
 ituporanga	Ituporanga	Prefeitura e Câmara de Ituporanga	Vários Cargos	Fundamental / Médio / Técnico / Superior	89			2026-08-10	prefeitura-e-camara-de-ituporanga-sc-lancam-quatro-editais-de-concurso-publico	ea
 ituporanga	Ituporanga	Câmara de Ituporanga	Auxiliar de Serviços Gerais, Técnico em Informática	Fundamental / Médio	2			2025-12-06	camara-de-ituporanga-sc-abre-inscricoes-para-edital-de-processo-seletivo	ea
@@ -12827,6 +12827,7 @@ quilombo	Quilombo	Prefeitura de Quilombo	Vários Cargos	Fundamental / Médio / S
 quilombo	Quilombo	Câmara de Quilombo	Contador	Superior	1			2017-09-17	camara-municipal-de-quilombo-sc-abre-novo-processo-seletivo	ea
 quilombo	Quilombo	Prefeitura de Quilombo	Vários Cargos	Fundamental / Médio / Superior	8			2017-09-08	em-santa-catarina-prefeitura-de-quilombo-retifica-processo-seletivo	ea
 quilombo	Quilombo	Prefeitura de Quilombo	Técnico de Enfermagem	Ensino Técnico	1			2016-05-25	prefeitura-de-quilombo-sc-divulga-edital-de-processo-seletivo	ea
+rancho-queimado	Rancho Queimado	Prefeitura de Rancho Queimado	Condutor de Ambulância	Ensino Médio	1			2026-12-17	prefeitura-de-rancho-queimado-sc-abre-selecao-para-condutor-de-ambulancia	na
 rancho-queimado	Rancho Queimado	Prefeitura de Rancho Queimado	Fisioterapeuta, Odontólogo, Técnico em Enfermagem	Técnico / Superior	2			2026-11-29	prefeitura-de-rancho-queimado-sc-abre-selecao-para-cargos-de-niveis-medio-tecnico-e-superior	ea
 rancho-queimado	Rancho Queimado	Prefeitura de Rancho Queimado	Vários Cargos	Fundamental / Médio / Superior	0			2026-11-29	prefeitura-de-rancho-queimado-sc-abre-processo-seletivo-para-formacao-de-cadastro-de-reserva	ea
 rancho-queimado	Rancho Queimado	Prefeitura de Rancho Queimado	Assistente Administrativo	Ensino Médio	1			2026-10-27	prefeitura-de-rancho-queimado-sc-abre-processo-seletivo-para-assistente-administrativo	ea

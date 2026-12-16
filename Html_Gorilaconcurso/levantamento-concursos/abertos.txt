@@ -845,3 +845,15 @@ ES|UFES - Universidade Federal do Espírito Santo|-|1|Professor visitante brasil
 RS|IFFar - Instituto Federal de Educação, Ciência e Tecnologia Farroupilha|-|3|Professor Substituto (Superior)|22/12/2026|iffar-rs-abre-selecao-para-professores-de-sociologia-educacao-especial-e-ciencias-da-natureza
 RS|IFRS - Instituto Federal de Educação, Ciência e Tecnologia do Rio Grande do Sul|-|1|Professor Substituto (Superior)|31/01/2027|ifrs-rs-abre-selecao-para-professor-substituto-de-matematica-no-campus-sertao
 MT|Unemat - Universidade do Estado de Mato Grosso|-|0|Mediador pedagógico (Superior)|31/12/2026|unemat-mt-abre-processo-seletivo-para-mediadores-pedagogicos-com-bolsas-de-1100
+BA|CIS Alto Sertão - Consórcio Interfederativo de Saúde do Alto Sertão|-|1|Enfermeiro (Superior)|18/12/2026|cis-alto-sertao-ba-abre-vaga-e-cadastro-reserva-para-enfermeiro
+PI|IFPI - Instituto Federal de Educação, Ciência e Tecnologia do Piauí|-|1|Professor substituto (Superior)|17/12/2026|ifpi-pi-abre-processo-seletivo-para-professor-substituto-com-salarios-de-ate-8058
+PR|CIMVAP - Consórcio Intermunicipal Multifinalitário Vale do Piquiri|-|3|Vários Cargos (Superior)|14/01/2027|cimvap-pr-abre-processo-seletivo-com-salarios-de-ate-5340-e-inscricoes-gratuitas
+RS|IFFar - Instituto Federal de Educação, Ciência e Tecnologia Farroupilha|-|2|Professor Substituto (Superior)|22/12/2026>03/01/2027|iffar-rs-abre-selecao-para-professores-substitutos-no-campus-alegrete
+RS|IFFar - Instituto Federal Farroupilha|-|1|Professor substituto (Superior)|28/12/2026|iffar-rs-abre-processo-seletivo-para-professor-substituto-de-administracao-em-frederico-westphalen
+SC|UNC - Universidade do Contestado|-|2|Professor de Educação Básica (Superior)|01/02/2027|universidade-do-contestado-sc-abre-processos-seletivos-para-professores-em-mafra-e-canoinhas
+SC|UNC - Universidade do Contestado|-|1|Auxiliar de Serviços Gerais (Fundamental)|31/01/2027|unc-sc-abre-vaga-para-auxiliar-de-servicos-gerais-com-salario-de-2245
+SC|UNC - Universidade do Contestado|-|3|Professor de Ensino Superior, Professor de Educação Básica (Superior)|02/02/2027|unc-sc-abre-processos-seletivos-para-professores-com-3-vagas-em-mafra-e-canoinhas
+DF|SES - Secretaria de Estado de Saúde do Distrito Federal|-|322|Especialista em Saúde (Superior)|17/02/2027>09/03/2027|ses-df-abre-concurso-com-322-vagas-imediatas-para-especialistas-em-saude
+MT|Prefeitura de Santo Antônio do Leverger|-|92|Vários Cargos (Fundamental / Médio / Técnico / Superior)|29/12/2026|prefeitura-de-santo-antonio-do-leverger-mt-abre-92-vagas-e-cadastro-reserva
+MT|TRT-23 - Tribunal Regional do Trabalho da 23ª Região|-|0|Analista Judiciário, Técnico Judiciário (Superior)|11/01/2027>12/02/2027|trt-23-mt-abre-concurso-para-cadastro-reserva-de-analistas-e-tecnicos-judiciarios
+MT|UFMT - Universidade Federal de Mato Grosso|-|0|Professor substituto (Superior)|02/02/2027|ufmt-mt-abre-processo-seletivo-para-professor-substituto-com-salario-de-8058
