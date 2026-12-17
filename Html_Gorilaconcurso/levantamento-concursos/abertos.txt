@@ -857,3 +857,7 @@ DF|SES - Secretaria de Estado de Saúde do Distrito Federal|-|322|Especialista e
 MT|Prefeitura de Santo Antônio do Leverger|-|92|Vários Cargos (Fundamental / Médio / Técnico / Superior)|29/12/2026|prefeitura-de-santo-antonio-do-leverger-mt-abre-92-vagas-e-cadastro-reserva
 MT|TRT-23 - Tribunal Regional do Trabalho da 23ª Região|-|0|Analista Judiciário, Técnico Judiciário (Superior)|11/01/2027>12/02/2027|trt-23-mt-abre-concurso-para-cadastro-reserva-de-analistas-e-tecnicos-judiciarios
 MT|UFMT - Universidade Federal de Mato Grosso|-|0|Professor substituto (Superior)|02/02/2027|ufmt-mt-abre-processo-seletivo-para-professor-substituto-com-salario-de-8058
+BA|UESC - Universidade Estadual de Santa Cruz|-|6|Professor, Professor formador (Superior)|15/01/2027|uesc-ba-abre-processos-seletivos-com-6-vagas-para-professor-bolsista
+MG|HOB - Hospital Metropolitano Odilon Behrens|-|0|Enfermeiro Supervisor (Superior)|27/12/2026|hospital-metropolitano-odilon-behrens-mg-abre-selecao-para-enfermeiro-supervisor
+ES|HIFA - Hospital Materno Infantil Francisco de Assis|-|11|Vários Cargos (Superior)|28/12/2026|hospital-materno-infantil-francisco-de-assis-es-abre-11-vagas-para-residencia-multiprofissional
+SC|UNESC - Universidade do Extremo Sul Catarinense|-|36|Vários Cargos (Superior)|04/02/2027|unesc-sc-abre-36-vagas-de-residencia-multiprofissional-com-bolsa-superior-a-4-mil

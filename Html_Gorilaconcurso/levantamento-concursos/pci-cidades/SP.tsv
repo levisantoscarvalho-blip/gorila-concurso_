@@ -577,6 +577,7 @@ aluminio	Alumínio	Câmara de Alumínio	Vários Cargos	Fundamental / Superior	6	
 aluminio	Alumínio	Prefeitura de Alumínio	Vários Cargos	Fundamental / Médio / Superior	0			2023-12-01	prefeitura-de-aluminio-sp-prorroga-inscricoes-dos-processos-seletivos	ea
 aluminio	Alumínio	Prefeitura de Alumínio	Vários Cargos	Fundamental / Médio / Superior	94			2016-05-06	prefeitura-de-aluminio-sp-retifica-concurso-publico-com-94-vagas	ea
 aluminio	Alumínio	Prefeitura de Alumínio	Vários Cargos	Fundamental / Médio / Superior	148			2011-02-28	148-vagas-para-diversos-cargos-de-ate-3283-na-prefeitura-de-aluminio-sp	ea
+alvares-florence	Álvares Florence	Prefeitura de Álvares Florence	Vários Cargos	Fundamental / Médio / Superior	8			2027-01-11	prefeitura-de-alvares-florence-sp-abre-processo-seletivo-para-diversos-niveis-de-escolaridade	na
 alvares-florence	Álvares Florence	Prefeitura de Álvares Florence	Vários Cargos	Alfabetizado / Fundamental / Médio / Superior	9			2026-01-19	prefeitura-de-alvares-florence-sp-abre-processo-seletivo-para-diversos-cargos	ea
 alvares-florence	Álvares Florence	Prefeitura de Álvares Florence	Vários Cargos	Fundamental / Médio / Superior	15			2023-11-14	prefeitura-de-alvares-florence-sp-retifica-concurso-publico-com-15-vagas	ea
 alvares-florence	Álvares Florence	Prefeitura de Álvares Florence	Vários Cargos	Fundamental Incompleto / Fundamental / Médio / Técnico / Superior	94			2022-09-26	prefeitura-de-alvares-florence-sp-retifica-concurso-publico-com-94-vagas	ea
@@ -3606,12 +3607,13 @@ batatais	Batatais	Prefeitura de Batatais	Professores	Superior	2			2011-05-01	pre
 batatais	Batatais	Prefeitura de Batatais	Vários Cargos	Fundamental / Médio / Superior	56			2010-04-06	prefeitura-de-batatais-sp-oferece-100-vagas-para-diversos-cargos	ea
 batatais	Batatais	Prefeitura de Batatais	Professor de História	Superior	1			2009-01-23	vagas-na-area-da-educacao-para-a-prefeitura-de-batatais-sp	ea
 bauru	Bauru	FMB-USP - Faculdade de Medicina de Bauru da Universidade de São Paulo	Professor Titular	Superior	22			2027-06-01	usp-bauru-sp-abre-concursos-para-22-vagas-de-professor-titular	na
-bauru	Bauru	Unesp - Universidade Estadual Paulista "Júlio de Mesquita Filho"	Assistente Administrativo II	Ensino Médio	1		2026-12-16	2027-01-26	unesp-sp-abre-concurso-publico-para-o-cargo-de-assistente-administrativo-ii-na-faculdade-de-ciencias	na
+bauru	Bauru	Unesp - Universidade Estadual Paulista "Júlio de Mesquita Filho"	Assistente Administrativo II	Ensino Médio	1			2027-01-26	unesp-sp-abre-concurso-publico-para-o-cargo-de-assistente-administrativo-ii-na-faculdade-de-ciencias	na
 bauru	Bauru	UNESP - Universidade Estadual Paulista "Júlio de Mesquita Filho"	Professor Titular	Superior	1			2027-01-06	unesp-sp-abre-concurso-publico-para-professor-titular-na-faculdade-de-engenharia-de-bauru	na
 bauru	Bauru	UNESP - Universidade Estadual Paulista "Júlio de Mesquita Filho"	Professor Titular	Superior	1			2027-01-06	unesp-abre-vaga-para-professor-titular-na-faculdade-de-arquitetura-artes-comunicacao-e-design-de-bauru-sp	na
 bauru	Bauru	Unesp - Universidade Estadual Paulista	Professor substituto	Superior	4			2027-01-05	unesp-sp-abre-4-concursos-para-professores-no-departamento-de-computacao-em-bauru	na
 bauru	Bauru	Unesp - Universidade Estadual Paulista Júlio de Mesquita Filho	Professor Substituto	Superior	1			2027-01-05	unesp-sp-abre-concurso-publico-para-professor-substituto-na-faculdade-de-ciencias-de-bauru	na
-bauru	Bauru	Famesp - Fundação para o Desenvolvimento Médico e Hospitalar	Médico	Superior	10			2026-12-27	famesp-sp-abre-processos-seletivos-para-medicos-com-salarios-de-ate-4934-em-bauru	na
+bauru	Bauru	FAMESP - Fundação para o Desenvolvimento Médico e Hospitalar	Vários Cargos	Médio / Técnico	7			2026-12-27	famesp-sp-anuncia-7-vagas-e-cadastro-reserva-com-salarios-de-ate-2456-em-bauru	na
+bauru	Bauru	Famesp - Fundação para o Desenvolvimento Médico e Hospitalar	Médico	Superior	12			2026-12-27	famesp-sp-abre-processos-seletivos-para-medicos-com-salarios-de-ate-4934-em-bauru	na
 bauru	Bauru	FAMESP - Fundação para o Desenvolvimento Médico e Hospitalar	Vários Cargos	Fundamental / Médio / Superior	8			2026-12-27	famesp-sp-abre-oito-processos-seletivos-com-salarios-de-ate-6577-em-bauru-e-botucatu	na
 bauru	Bauru	Unesp - Universidade Estadual Paulista	Professor Substituto	Superior	2			2026-12-14	unesp-sp-abre-dois-novos-concursos-para-professores-substitutos-em-bauru	ea
 bauru	Bauru	Unesp - Universidade Estadual Paulista	Professor substituto	Superior	2			2026-12-14	unesp-bauru-sp-abre-vagas-para-professor-substituto-em-arquitetura-e-urbanismo	ea
@@ -3804,7 +3806,6 @@ bauru	Bauru	UNESP - Universidade Estadual Paulista - Bauru	Professor Substituto	
 bauru	Bauru	ETEC - Escola Técnica - Bauru	Professor de Ensino Médio e Técnico	Superior	0			2024-11-21	etec-sete-processos-seletivos-para-docentes-sao-divulgados-em-bauru-sp	ea
 bauru	Bauru	ETEC - Escola Técnica - Bauru	Professor de Ensino Médio e Técnico	Superior	0			2024-11-20	etec-de-bauru-sp-abre-11-editais-de-processos-seletivos-para-docentes	ea
 bauru	Bauru	UNESP - Universidade Estadual Paulista - Bauru	Professor Substituto	Superior	2			2024-11-17	unesp-bauru-sp-dispoe-de-dois-novos-concursos-para-professores-substitutos	ea
-bauru	Bauru	UNESP - Universidade Estadual Paulista - Bauru	Professor Substituto	Superior	2			2024-11-12	unesp-dois-editais-de-concursos-publicos-para-professores-substitutos-sao-divulgados-em-bauru-sp	ea
 bebedouro	Bebedouro	Prefeitura de Bebedouro e BebedouroPrev - Bebedouro Previdência	Vários Cargos	Fundamental / Médio / Técnico / Superior	5			2026-08-20	prefeitura-de-bebedouro-e-bebedouroprev-sp-lancam-editais-para-concurso-e-processo-seletivo	ea
 bebedouro	Bebedouro	Prefeitura de Bebedouro	Profissional de Apoio Escolar, Professor de Educação Infantil, Professor de Ensino Fundamental	Médio / Superior	0	CR		2026-05-07	prefeitura-de-bebedouro-sp-abre-processo-seletivo-para-a-area-da-educacao	ea
 bebedouro	Bebedouro	Fatec - Faculdade de Tecnologia - Bebedouro	Professor de Ensino Superior	Superior	2			2026-01-13	fatec-dois-processos-seletivos-para-professores-de-ensino-superior-sao-divulgados-em-bebedouro-sp	ea
@@ -6321,8 +6322,9 @@ capao-bonito	Capão Bonito	FATEC Capão Bonito	Professor	Superior	1			2011-11-25
 capao-bonito	Capão Bonito	FATEC Capão Bonito	Professor	Superior	1			2011-11-16	fatec-capao-bonito-sp-abre-vaga-para-professor-de-fisiologia-vegetal	ea
 capao-bonito	Capão Bonito	Prefeitura de Capão Bonito	Vários Cargos	Fundamental / Médio / Superior	122			2011-07-31	prorrogadas-as-inscricoes-do-edital-001-2011-de-capao-bonito-sp	ea
 capao-bonito	Capão Bonito	Prefeitura de Capão Bonito	Orientador Social	Superior	3			2008-05-30	24-vagas-para-a-prefeitura-de-capao-bonito-sp	ea
+capela-do-alto	Capela do Alto	Prefeitura de Capela do Alto	Vários Cargos	Médio / Técnico / Superior	0	CR		2026-12-30	prefeitura-de-capela-do-alto-sp-abre-processo-seletivo-para-cadastro-reserva-com-salarios-de-ate-5373	na
 capela-do-alto	Capela do Alto	Prefeitura de Capela do Alto	Vários Cargos	Superior	4			2026-12-28	prefeitura-de-capela-do-alto-sp-abre-concurso-com-vagas-para-professores-e-psicopedagogo	na
-capela-do-alto	Capela do Alto	Prefeitura de Capela do Alto	Operador de máquina	Fundamental	2			2026-12-15	prefeitura-de-capela-do-alto-sp-abre-vagas-para-operador-de-maquina-com-salario-de-3242	na
+capela-do-alto	Capela do Alto	Prefeitura de Capela do Alto	Operador de máquina	Fundamental	2			2026-12-15	prefeitura-de-capela-do-alto-sp-abre-vagas-para-operador-de-maquina-com-salario-de-3242	ea
 capela-do-alto	Capela do Alto	Prefeitura de Capela do Alto	Vários Cargos	Fundamental / Médio / Técnico / Superior	0			2025-11-19	prefeitura-de-capela-do-alto-sp-prorroga-inscricoes-de-processo-seletivo	ea
 capela-do-alto	Capela do Alto	Câmara de Capela do Alto	Assistente Administrativo, Controlador Interno e Motorista	Fundamental / Médio / Superior	3			2024-07-25	concurso-publico-abre-inscricoes-pela-camara-municipal-de-capela-do-alto-sp	ea
 capela-do-alto	Capela do Alto	Prefeitura de Capela do Alto	Vários Cargos	Fundamental Incompleto / Superior	0			2024-04-19	processo-seletivo-tem-inscricoes-abertas-pela-prefeitura-de-capela-do-alto-sp	ea
@@ -13666,6 +13668,7 @@ itapevi	Itapevi	Prefeitura de Itapevi	Auditor Fiscal	Superior	5			2008-03-28	5-v
 itapevi	Itapevi	Prefeitura de Itapevi	Técnico de Vigilância Sanitária	Superior	3			2008-01-30	vagas-para-nivel-superior-em-itapevi-sp	ea
 itapevi	Itapevi	Prefeitura de Itapevi	Vários Cargos	Fundamental / Médio / Superior	535			2008-01-25	535-vagas-para-a-prefeitura-de-itapevi-sp	ea
 itapevi	Itapevi	Câmara de Itapevi	Auxiliar Legislativo I, Técnico em Edificações, Analista do Legislativo - TI	Fundamental / Médio / Técnico / Superior	5				camara-de-itapevi-sp-suspende-concurso-publico-com-salarios-de-ate-10-3-mil	suspenso
+itapira	Itapira	Prefeitura de Itapira	Agente Comunitário de Saúde, Agente de Combate às Endemias	Ensino Médio	0		2027-01-04	2027-02-04	prefeitura-de-itapira-sp-abre-concurso-publico-para-cadastro-reserva-de-nivel-medio	na
 itapira	Itapira	Prefeitura de Itapira	Vários Cargos	Fundamental / Médio / Técnico / Superior	0			2027-01-07	prefeitura-de-itapira-sp-abre-concurso-para-cadastro-reserva-com-salarios-de-ate-10423	na
 itapira	Itapira	Prefeitura de Itapira	Vários Cargos	Superior	0	CR		2026-10-08	prefeitura-de-itapira-sp-abre-concurso-para-professores-de-diversas-areas	ea
 itapira	Itapira	FATEC - Faculdade de Tecnologia - Itapira	Professor de Ensino Superior - Desenvolvimento de Software Multiplataforma	Superior	1			2026-01-09	fatec-de-itapira-sp-publica-abertura-de-edital-de-processo-seletivo-com-uma-vaga	ea
@@ -21262,6 +21265,7 @@ ourinhos	Ourinhos	FATEC Ourinhos	Professor Assistente	Superior	1			2014-05-28	fa
 ourinhos	Ourinhos	FATEC Ourinhos	Professor Assistente	Superior	1			2014-05-13	fatec-de-ourinhos-sp-abre-vaga-para-professor-na-area-de-computacao	ea
 ourinhos	Ourinhos	AME - Ambulatório Médico de Especialidades - Ourinhos	Farmacêutico	Superior	1			2014-04-29	famesp-abre-vaga-para-farmaceutico-no-ame-de-ourinhos-sp	ea
 ouro-verde	Ouro Verde	Prefeitura do Município de Ouro Verde	Vários Cargos	Médio / Superior	0	CR		2026-12-30	prefeitura-de-ouro-verde-sp-abre-processo-seletivo-para-cadastro-de-reserva-na-area-da-educacao	na
+ouro-verde	Ouro Verde	Prefeitura de Ouro Verde	Vários Cargos	Fundamental / Médio / Superior	0	CR		2026-12-28	prefeitura-de-ouro-verde-sp-abre-concurso-publico-para-cadastro-reserva-em-diversas-areas	na
 ouro-verde	Ouro Verde	Prefeitura de Ouro Verde	Vários Cargos	Fundamental / Médio / Superior	0	CR		2026-06-21	prefeitura-de-ouro-verde-sp-divulga-retificacoes-de-concurso-publico	ea
 ouro-verde	Ouro Verde	Prefeitura de Ouro Verde	Vários Cargos	Médio / Superior	0			2025-11-27	prefeitura-de-ouro-verde-sp-divulga-retificacao-de-processo-seletivo-para-professores	ea
 ouro-verde	Ouro Verde	Prefeitura de Ouro Verde	Visitador, Supervisor	Médio / Superior	0			2025-03-05	prefeitura-de-ouro-verde-sp-retifica-edital-de-processo-seletivo	ea
@@ -27186,8 +27190,9 @@ santana-da-ponte-pensa	Santana da Ponte Pensa	Prefeitura de Santana da Ponte Pen
 santana-da-ponte-pensa	Santana da Ponte Pensa	Câmara de Santana da Ponte Pensa	Vários Cargos	Fundamental / Superior	4			2022-11-27	camara-de-santana-da-ponte-pensa-sp-retifica-edital-de-concurso-publico	ea
 santana-da-ponte-pensa	Santana da Ponte Pensa	Prefeitura de Santana da Ponte Pensa	Vários Cargos	Fundamental / Superior	19			2019-08-27	prefeitura-de-santana-da-ponte-pensa-sp-divulga-retificacao-de-processo-seletivo	ea
 santana-da-ponte-pensa	Santana da Ponte Pensa	Prefeitura de Santana da Ponte Pensa	Vários Cargos	Fundamental / Superior	23			2015-09-27	prefeitura-de-santana-da-ponte-pensa-sp-abre-inscricoes-para-concurso-publico	ea
+santana-de-parnaiba	Santana de Parnaíba	Prefeitura do Município de Santana de Parnaíba	Médico, Médico Plantonista	Superior	14			2027-01-14	prefeitura-de-santana-de-parnaiba-sp-abre-concurso-para-medicos-com-14-vagas-e-cadastro-reserva	na
 santana-de-parnaiba	Santana de Parnaíba	Prefeitura do Município de Santana de Parnaíba	Agente de Combate às Endemias, Agente Comunitário de Saúde	Ensino Médio	24			2026-12-17	prefeitura-de-santana-de-parnaiba-sp-abre-concurso-publico-com-salarios-de-3587	na
-santana-de-parnaiba	Santana de Parnaíba	Prefeitura do Município de Santana de Parnaíba	Vice-Diretor de Escola	Superior	2			2026-12-15	prefeitura-de-santana-de-parnaiba-sp-abre-concurso-para-vice-diretor-de-escola	na
+santana-de-parnaiba	Santana de Parnaíba	Prefeitura do Município de Santana de Parnaíba	Vice-Diretor de Escola	Superior	2			2026-12-15	prefeitura-de-santana-de-parnaiba-sp-abre-concurso-para-vice-diretor-de-escola	ea
 santana-de-parnaiba	Santana de Parnaíba	Prefeitura do Município de Santana de Parnaíba	Vários Cargos	Fundamental / Médio / Técnico / Superior	76			2026-12-08	prefeitura-de-santana-de-parnaiba-sp-abre-concurso-publico-com-salarios-de-ate-7497	ea
 santana-de-parnaiba	Santana de Parnaíba	Prefeitura de Santana de Parnaíba	Médico	Superior	0			2026-11-23	prefeitura-de-santana-de-parnaiba-sp-abre-selecao-para-medicos	ea
 santana-de-parnaiba	Santana de Parnaíba	Prefeitura do Município de Santana de Parnaíba	Vários Cargos	Fundamental / Médio / Superior	0	CR		2026-09-30	prefeitura-de-santana-de-parnaiba-sp-abre-selecoes-para-cadastro-de-reserva	ea
@@ -27385,7 +27390,6 @@ santana-de-parnaiba	Santana de Parnaíba	ETEC - Escola de Tecnologia -	Professor
 santana-de-parnaiba	Santana de Parnaíba	Prefeitura de Santana de Parnaíba	Coveiro	Alfabetizado	0			2021-06-15	processo-seletivo-de-santana-de-parnaiba-sp-e-reaberto	ea
 santana-de-parnaiba	Santana de Parnaíba	Prefeitura de Santana de Parnaíba	Médico e outros	Alfabetizado / Médio / Técnico / Superior	0			2021-05-17	prefeitura-de-santana-de-parnaiba-sp-realiza-novo-processo-seletivo-na-area-da-saude	ea
 santana-de-parnaiba	Santana de Parnaíba	ETEC - Escola de Tecnologia - Santana de Parnaíba	Professor de Ensino Médio e Técnico	Superior	0			2021-05-06	etec-de-santana-de-parnaiba-sp-informa-novo-processo-seletivo-para-professor	ea
-santana-de-parnaiba	Santana de Parnaíba	ETEC - Escola de Tecnologia - Santana de Parnaíba	Professor	Superior	0			2021-05-05	etec-de-santana-de-parnaiba-sp-disponibiliza-novo-processo-seletivo-para-docente	ea
 santo-anastacio	Santo Anastácio	Prefeitura de Santo Anastácio	Orientador Social, Assistente Social, Psicólogo	Médio / Superior	5			2026-08-31	prefeitura-de-santo-anastacio-sp-abre-processo-seletivo-com-salarios-de-ate-4098	ea
 santo-anastacio	Santo Anastácio	Prefeitura de Santo Anastácio	Vários Cargos	Fundamental / Médio / Superior	2			2025-11-10	prefeitura-de-santo-anastacio-sp-retifica-edital-de-processo-seletivo	ea
 santo-anastacio	Santo Anastácio	Diretoria de Ensino - Região de Santo Anastácio	Agente de Organização Escolar	Ensino Médio	0			2024-10-04	diretoria-de-ensino-da-regiao-de-santo-anastacio-sp-abre-processo-seletivo-para-agente-de-organizacao-escolar	ea
@@ -29681,9 +29685,10 @@ sao-miguel-arcanjo	São Miguel Arcanjo	Prefeitura de São Miguel Arcanjo	Vários
 sao-miguel-arcanjo	São Miguel Arcanjo	Prefeitura de São Miguel Arcanjo	Vários Cargos	Fundamental / Médio / Superior	11			2009-10-13	prefeitura-de-sao-miguel-arcanjo-sp-oferece-19-vagas-de-ate-2602	ea
 sao-miguel-arcanjo	São Miguel Arcanjo	Prefeitura de São Miguel Arcanjo	Vários Cargos	Fundamental / Médio / Superior	32			2008-05-16	prefeitura-de-sao-miguel-arcanjo-sp-oferece-salarios-de-ate-2448	ea
 sao-miguel-arcanjo	São Miguel Arcanjo	Prefeitura de São Miguel Arcanjo	Vários Cargos	Fundamental / Médio / Superior	179			2007-04-27	vagas-em-sao-miguel-arcanjo-sp	ea
+sao-paulo	São Paulo	EACH - Escola de Artes, Ciências e Humanidades da Universidade de São Paulo	Professor Titular	Superior	6		2027-01-06	2027-07-05	usp-sp-abre-6-concursos-publicos-para-o-cargo-de-professor-titular-em-diversas-areas	na
 sao-paulo	São Paulo	USP - Universidade de São Paulo	Professor Titular	Superior	1		2026-12-18	2027-06-15	usp-sp-abre-concurso-publico-para-professor-titular-no-instituto-de-matematica-e-estatistica	na
-sao-paulo	São Paulo	USP - Universidade de São Paulo	Professor Titular	Superior	2		2026-12-17	2027-06-15	usp-sp-abre-vagas-para-professor-titular-na-faculdade-de-odontologia	na
-sao-paulo	São Paulo	USP - Universidade de São Paulo	Professor Titular	Superior	1		2026-12-17	2027-06-14	usp-sp-abre-concurso-publico-para-professor-titular-com-salario-de-25261	na
+sao-paulo	São Paulo	USP - Universidade de São Paulo	Professor Titular	Superior	2			2027-06-15	usp-sp-abre-vagas-para-professor-titular-na-faculdade-de-odontologia	na
+sao-paulo	São Paulo	USP - Universidade de São Paulo	Professor Titular	Superior	1			2027-06-14	usp-sp-abre-concurso-publico-para-professor-titular-com-salario-de-25261	na
 sao-paulo	São Paulo	USP - Universidade de São Paulo	Professor Titular	Superior	1			2027-06-11	usp-sp-abre-concurso-para-professor-titular-na-escola-de-comunicacoes-e-artes	na
 sao-paulo	São Paulo	USP - Universidade de São Paulo	Professor Titular	Superior	2			2027-06-11	usp-sp-abre-concursos-para-professor-titular-com-salario-de-25261	na
 sao-paulo	São Paulo	FCF/USP - Faculdade de Ciências Farmacêuticas da Universidade de São Paulo	Professor Titular	Superior	1			2027-06-11	fcf-usp-sp-abre-concurso-publico-para-professor-titular-com-salario-de-25261	na
@@ -29880,7 +29885,6 @@ sao-paulo	São Paulo	Hospital Maternidade Leonor Mendes de Barros	Médico - Urol
 sao-paulo	São Paulo	USP - Universidade de São Paulo	Hematologia, Hemoterapia e Hemoterapia Celular, Transtornos da Motricidade Orofacial	Superior	3			2026-01-15	usp-divulga-dois-concursos-publicos-junto-a-faculdade-de-medicina	ea
 sao-paulo	São Paulo	Unifesp - Universidade Federal de São Paulo	Professor - Direito / Instituições de Direito Civil	Superior	1			2026-01-14	processo-seletivo-com-uma-vaga-para-cargo-de-professor-e-lancado-pela-unifesp	ea
 sao-paulo	São Paulo	USP - Universidade de São Paulo	Professor Doutor - Física Médica	Superior	1			2026-01-14	usp-faculdade-de-medicina-abre-concurso-publico-para-professor	ea
-sao-paulo	São Paulo	USP - Universidade de São Paulo	Professor Doutor	Superior	1			2026-01-14	usp-promove-concurso-publico-para-professor-doutor-na-area-de-psiquiatria-geral	ea
 sao-pedro	São Pedro	Prefeitura de São Pedro	Vários Cargos	Superior	31			2026-12-27	prefeitura-de-sao-pedro-sp-abre-selecao-com-31-vagas-para-professores-de-nivel-superior	na
 sao-pedro	São Pedro	SAAESP - Serviço Autônomo de Água e Esgoto do Município de São Pedro	Vários Cargos	Fundamental / Médio / Superior	17			2026-07-21	saaesp-de-sao-pedro-sp-publica-edital-retificado-de-concurso-publico	ea
 sao-pedro	São Pedro	Etec - Escola Técnica Estadual Gustavo Teixeira	Professor de Ensino Médio e Técnico	Superior	0	CR		2026-01-29	etec-de-sao-pedro-sp-abre-inscricoes-para-seis-processos-seletivos	ea

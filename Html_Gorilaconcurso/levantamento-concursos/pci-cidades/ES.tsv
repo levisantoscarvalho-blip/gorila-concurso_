@@ -113,7 +113,8 @@ aguia-branca	Águia Branca	Prefeitura de Águia Branca	Pedagogo e Professores	Su
 aguia-branca	Águia Branca	Prefeitura de Águia Branca	Professores e Pedagogo	Superior	0			2012-03-09	91-vagas-abertas-na-prefeitura-de-aguia-branca-es	ea
 aguia-branca	Águia Branca	Prefeitura de Águia Branca	Vários Cargos	Fundamental / Médio / Superior	124			2008-05-23	prefeitura-de-aguia-branca-es-oferece-124-vagas	ea
 aguia-branca	Águia Branca	Prefeitura de Águia Branca	Vários Cargos	Fundamental / Médio / Superior	127			2007-12-21	aguia-branca-es-abre-127-vagas-para-varios-cargos	ea
-alegre	Alegre	Prefeitura de Alegre	Professor	Superior	8			2026-12-16	prefeitura-de-alegre-es-abre-processo-seletivo-com-8-vagas-para-professores-e-cadastro-de-reserva	na
+alegre	Alegre	Prefeitura de Alegre	Cuidador Escolar	Ensino Médio	55			2026-12-23	prefeitura-de-alegre-es-abre-processo-seletivo-com-55-vagas-para-cuidador-escolar	na
+alegre	Alegre	Prefeitura de Alegre	Professor	Superior	8			2026-12-16	prefeitura-de-alegre-es-abre-processo-seletivo-com-8-vagas-para-professores-e-cadastro-de-reserva	ea
 alegre	Alegre	Prefeitura de Alegre	Professor	Superior	83			2026-12-04	prefeitura-de-alegre-es-abre-83-vagas-para-professores-e-cadastro-de-reserva	ea
 alegre	Alegre	FAFIA - Faculdade de Filosofia, Ciências e Letras de Alegre	Docente, Docente não habilitado, Agente Administrativo	Médio / Superior	10			2026-11-25	fafia-es-abre-processos-seletivos-para-docentes-e-agentes-administrativos	ea
 alegre	Alegre	Prefeitura de Alegre	Cuidador Escolar	Ensino Médio	0	CR		2026-09-11	prefeitura-de-alegre-es-abre-selecao-para-cuidador-escolar	ea
@@ -3357,6 +3358,7 @@ serra	Serra	Prefeitura de Serra	Médicos	Superior	74			2009-05-19	74-vagas-para-
 serra	Serra	Prefeitura de Serra	Médicos	Superior	50			2008-03-05	prefeitura-de-serra-es-oferece-vagas-para-medicos	ea
 serra	Serra	Prefeitura de Serra	Área da Educação	Magistério / Superior	0			2007-08-29	processo-seletivo-simplificado-na-prefeitura-de-serra-es	ea
 sooretama	Sooretama	SEMUMA - Secretaria Municipal de Meio Ambiente de Sooretama	Analista Ambiental	Superior	4			2026-12-29	semuma-de-sooretama-es-abre-selecao-para-analistas-ambientais-com-salarios-de-5175	na
+sooretama	Sooretama	Prefeitura de Sooretama	Operador de Máquina	Fundamental	13			2026-12-28	prefeitura-de-sooretama-es-abre-processo-seletivo-para-operador-de-maquina	na
 sooretama	Sooretama	Prefeitura de Sooretama	Vários Cargos	Fundamental / Médio	0	CR		2026-12-22	prefeitura-de-sooretama-es-abre-selecoes-para-profissionais-da-educacao	na
 sooretama	Sooretama	Prefeitura de Sooretama	Auxiliar de Serviços Gerais	Fundamental	0	CR		2026-07-29	prefeitura-de-sooretama-es-abre-processo-seletivo-para-auxiliar-de-servicos-gerais	ea
 sooretama	Sooretama	Prefeitura de Sooretama	Profissional de Apoio Escolar	Ensino Médio	0	CR		2026-07-07	prefeitura-de-sooretama-es-abre-selecao-para-profissional-de-apoio-escolar	ea
@@ -3704,8 +3706,9 @@ vila-valerio	Vila Valério	Prefeitura de Vila Valério	Vários Cargos	Fundamenta
 vila-valerio	Vila Valério	Prefeitura de Vila Valério	Médicos	Superior	3			2010-08-13	3-vagas-para-medicos-oferecidas-na-prefeitura-de-vila-valerio-es	ea
 vila-valerio	Vila Valério	Prefeitura de Vila Valério	Vários Cargos	Superior	6			2010-04-30	prefeitura-de-vila-valerio-es-oferece-6-vagas-para-medico-e-professor	ea
 vila-valerio	Vila Valério	Prefeitura de Vila Valério	Vários Cargos	Fundamental / Médio / Superior	192			2009-10-30	prefeitura-de-vila-valerio-es-oferece-192-vagas-de-ate-1575	ea
+vila-velha	Vila Velha	Semed - Secretaria Municipal de Educação de Vila Velha	Professor B	Superior	0		2026-12-18	2027-01-11	prefeitura-de-vila-velha-es-abre-selecao-para-cadastro-de-reserva-de-professores-de-ingles	na
 vila-velha	Vila Velha	Semed - Secretaria Municipal de Educação de Vila Velha	Vários Cargos	Superior	0	CR		2026-12-17	prefeitura-de-vila-velha-es-abre-selecao-para-cadastro-de-reserva-no-magisterio-municipal	na
-vila-velha	Vila Velha	Semed - Secretaria Municipal de Educação	Vários Cargos	Superior	0			2026-12-14	prefeitura-de-vila-velha-es-abre-processo-seletivo-para-profissionais-da-educacao-com-nivel-superior	na
+vila-velha	Vila Velha	Semed - Secretaria Municipal de Educação	Vários Cargos	Superior	0			2026-12-14	prefeitura-de-vila-velha-es-abre-processo-seletivo-para-profissionais-da-educacao-com-nivel-superior	ea
 vila-velha	Vila Velha	Ifes - Instituto Federal do Espírito Santo	Professor substituto	Superior	1			2026-11-30	ifes-es-abre-processo-seletivo-para-professor-substituto-em-vila-velha	ea
 vila-velha	Vila Velha	HEVV - Hospital Evangélico de Vila Velha	Médico Residente, Médico Especializando	Superior	40			2026-11-06	hospital-evangelico-de-vila-velha-es-prorroga-inscricoes-de-processo-seletivo-para-residencia-e-especializacao-medica	ea
 vila-velha	Vila Velha	SEMMA - Secretaria Municipal de Meio Ambiente de Vila Velha	Vários Cargos	Técnico / Superior	10			2026-10-21	prefeitura-de-vila-velha-es-republica-edital-de-processo-seletivo	ea

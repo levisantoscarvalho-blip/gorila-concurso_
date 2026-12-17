@@ -1007,6 +1007,7 @@ douradina	Douradina	Prefeitura de Douradina	Professores	Médio / Superior	18			2
 douradina	Douradina	Prefeitura de Douradina	Vários Cargos	Fundamental / Superior	15			2014-07-30	prefeitura-de-douradina-ms-abre-selecao-com-15-vagas	ea
 dourados	Dourados	UFGD - Universidade Federal da Grande Dourados	Professor visitante	Superior	14			2027-01-15	ufgd-ms-abre-selecao-para-professores-visitantes-com-salarios-que-superam-13-mil	na
 dourados	Dourados	UFGD - Universidade Federal da Grande Dourados	Professor substituto	Superior	15			2027-01-15	ufgd-ms-abre-selecao-para-professor-substituto-com-salarios-de-ate-8-3-mil	na
+dourados	Dourados	SEMED - Secretaria Municipal de Educação de Dourados	Professor de Apoio Pedagógico Educacional, Professor	Médio / Superior	0			2026-12-23	prefeitura-de-dourados-ms-abre-selecoes-para-professores-na-rede-municipal	na
 dourados	Dourados	SEMED - Secretaria Municipal de Educação de Dourados	Professor de Apoio Pedagógico Educacional	Superior	0			2026-12-21	semed-dourados-ms-abre-processo-seletivo-para-professores-de-apoio-pedagogico	na
 dourados	Dourados	Semed - Secretaria Municipal de Educação de Dourados	Professor	Superior	0			2026-12-11	semed-de-dourados-ms-abre-processos-seletivos-para-professores-com-salarios-de-ate-7301	ea
 dourados	Dourados	SEMED - Secretaria Municipal de Educação	Agente de Apoio Educacional	Fundamental	0			2026-12-11	semed-de-dourados-ms-abre-processo-seletivo-para-agente-de-apoio-educacional	ea
@@ -1204,7 +1205,6 @@ dourados	Dourados	FUNSAUD - Fundação de Serviços de Saúde de Dourados	Vário
 dourados	Dourados	UFGD - Universidade Federal da Grande Dourados	Professor Substituto	Superior	0			2014-06-20	ufgd-ms-retifica-mais-uma-vez-selecao-28-2014-para-professor-substituto	ea
 dourados	Dourados	UEMS - Universidade Estadual de Mato Grosso do Sul	Professores	Superior	0			2014-05-30	uems-abre-seletiva-para-professores-no-campus-de-dourados	ea
 dourados	Dourados	UFGD - Universidade Federal da Grande Dourados	Professor Substituto	Superior	0			2014-05-12	ufgd-ms-abre-processo-seletivo-com-vagas-imediatas-e-oportunidades-para-cadastro	ea
-dourados	Dourados	UFGD - Universidade Federal da Grande Dourados	Técnicos-Administrativos	Médio / Superior	88			2014-04-25	ufgd-ms-retifica-novamente-edital-020-2014-com-vagas-tecnico-administrativas	ea
 eldorado	Eldorado	Secretaria Municipal de Educação, Esporte e Cultura de Eldorado	Professor, Profissional de Apoio Escolar, Monitor Escolar	Médio / Superior	0	CR		2026-11-16	prefeitura-de-eldorado-ms-abre-selecao-para-profissionais-da-educacao	ea
 eldorado	Eldorado	Prefeitura de Eldorado	Psicólogo, Assistente Social	Superior	2			2026-05-16	prefeitura-de-eldorado-ms-abre-processo-seletivo-para-assistente-social-e-psicologo	ea
 eldorado	Eldorado	Prefeitura de Eldorado	Trabalhador Braçal	Fundamental	4			2026-04-20	prefeitura-de-eldorado-ms-abre-vagas-em-processo-seletivo-para-trabalhador-bracal	ea
@@ -2732,7 +2732,7 @@ sete-quedas	Sete Quedas	Prefeitura de Sete Quedas	Professores	Superior	0			2017-
 sete-quedas	Sete Quedas	Prefeitura de Sete Quedas	Vários Cargos	Fundamental / Médio / Superior	33			2012-02-17	sete-quedas-ms-acrescenta-cargo-ao-concurso-001-2012	ea
 sete-quedas	Sete Quedas	Prefeitura de Sete Quedas	Vários Cargos	Fundamental / Médio / Superior	7			2011-02-25	12-vagas-de-ate-9249-destinadas-a-prefeitura-de-sete-quedas-ms	ea
 sete-quedas	Sete Quedas	Prefeitura de Sete Quedas	Vários Cargos	Fundamental / Médio / Superior	7			2009-12-04	prefeitura-de-sete-quedas-ms-oferece-7-vagas-de-ate-9249	ea
-sidrolandia	Sidrolândia	Prefeitura de Sidrolândia	Professor, Professor Regente	Superior	0			2026-12-16	prefeitura-de-sidrolandia-ms-abre-processo-seletivo-para-professores-com-salarios-de-3078	na
+sidrolandia	Sidrolândia	Prefeitura de Sidrolândia	Professor, Professor Regente	Superior	0			2027-01-04	prefeitura-de-sidrolandia-ms-prorroga-inscricoes-para-selecao-de-professores	na
 sidrolandia	Sidrolândia	Prefeitura de Sidrolândia	Vários Cargos	Fundamental / Médio / Técnico / Superior	0			2025-12-22	prefeitura-de-sidrolandia-ms-anuncia-inscricoes-para-novo-processo-seletivo	ea
 sidrolandia	Sidrolândia	Prefeitura de Sidrolândia	Professores Indígenas	Superior	0			2024-08-03	prefeitura-de-sidrolandia-ms-informa-abertura-de-nova-chamada-publica	ea
 sidrolandia	Sidrolândia	Prefeitura de Sidrolândia	Estagiários - Níveis Médio e Superior	Médio Incompleto / Superior Incompleto	40			2024-02-29	prefeitura-de-sidrolandia-ms-tem-periodo-de-inscricoes-divulgado-para-processo-seletivo-de-estagio	ea
@@ -2905,6 +2905,7 @@ taquarussu	Taquarussu	Prefeitura de Taquarussu	Odontólogo	Superior	1			2014-05-
 taquarussu	Taquarussu	Câmara de Taquarussu	Vários Cargos	Fundamental / Médio / Superior	6			2011-09-13	estendido-prazo-de-inscricao-para-camara-detaquarussu-ms	ea
 taquarussu	Taquarussu	Prefeitura de Taquarussu	Vários Cargos	Fundamental / Médio / Superior	51			2011-02-25	prefeitura-de-taquarussu-ms-prorroga-as-inscricoes-do-concurso-n-1-2011	ea
 taquarussu	Taquarussu	Prefeitura de Taquarussu	Vários Cargos	Fundamental / Médio / Superior	13				prefeitura-de-taquarussu-ms-divulga-suspensao-de-concurso-publico	suspenso
+terenos	Terenos	Prefeitura de Terenos	Docente, Auxiliar de Educação Infantil, Profissional de Apoio à Inclusão	Médio / Superior	5			2027-01-06	prefeitura-de-terenos-ms-abre-processo-seletivo-para-educacao-com-5-vagas-e-cadastro-reserva	na
 terenos	Terenos	Prefeitura de Terenos	Vários Cargos	Médio / Superior	0			2025-01-09	prefeitura-de-terenos-ms-abre-processo-seletivo-para-area-da-educacao	ea
 terenos	Terenos	Prefeitura de Terenos	Professor	Superior	0			2024-12-06	prefeitura-de-terenos-ms-republica-edital-de-processo-seletivo	ea
 terenos	Terenos	Prefeitura de Terenos	Vários Cargos	Fundamental / Médio / Técnico / Superior	0			2024-11-27	prefeitura-de-terenos-ms-retifica-edital-de-processo-seletivo-para-servidores-publicos	ea
