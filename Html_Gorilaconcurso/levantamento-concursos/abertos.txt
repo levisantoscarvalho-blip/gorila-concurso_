@@ -685,7 +685,7 @@ PR|SEED - Secretaria de Estado da Educação|-|1000|Tradutor e Intérprete de L�
 SC|Consórcio Intermunicipal do Serviço Socioassistencial de Alta Complexidade Casa Lar Pequeno Príncipe|-|1|Psicóloga (Superior)|23/11/2026|casa-lar-pequeno-principe-sc-abre-selecao-para-psicologa
 SC|UFSC - Universidade Federal de Santa Catarina|-|40|Professor substituto (Superior)|24/11/2026|ufsc-abre-processo-seletivo-com-vagas-para-professor-substituto-em-diferentes-cidades
 MT|UFMT - Universidade Federal de Mato Grosso|-|4|Professor (Superior)|30/11/2026>22/12/2026|ufmt-mt-abre-concurso-publico-para-professores-do-magisterio-superior
-PA|UFRA - Universidade Federal Rural da Amazônia|-|57|Professor (Superior)|18/12/2026|ufra-pa-abre-concurso-publico-para-professores-do-magisterio-superior
+PA|UFRA - Universidade Federal Rural da Amazônia|-|57|Professor (Superior)|23/12/2026|ufra-pa-abre-concurso-publico-para-professores-do-magisterio-superior
 RS|IFRS - Instituto Federal de Educação, Ciência e Tecnologia do Rio Grande do Sul|-|1|Professor substituto (Superior)|26/11/2026|ifrs-abre-processo-seletivo-para-professor-substituto-de-zootecnia-em-sertao
 RS|UERGS - Universidade Estadual do Rio Grande do Sul|-|2|Professor voluntário (Superior)|29/11/2026|uergs-rs-abre-processo-seletivo-para-professores-voluntarios-em-alegrete
 SC|SAMU - Serviço de Atendimento Móvel de Urgência|-|1|Médico(a) Regulador(a) das Urgências (Superior)|19/11/2026|fahece-sc-abre-processos-seletivos-para-medicos-reguladores-em-florianopolis-e-blumenau
@@ -861,3 +861,17 @@ BA|UESC - Universidade Estadual de Santa Cruz|-|6|Professor, Professor formador 
 MG|HOB - Hospital Metropolitano Odilon Behrens|-|0|Enfermeiro Supervisor (Superior)|27/12/2026|hospital-metropolitano-odilon-behrens-mg-abre-selecao-para-enfermeiro-supervisor
 ES|HIFA - Hospital Materno Infantil Francisco de Assis|-|11|Vários Cargos (Superior)|28/12/2026|hospital-materno-infantil-francisco-de-assis-es-abre-11-vagas-para-residencia-multiprofissional
 SC|UNESC - Universidade do Extremo Sul Catarinense|-|36|Vários Cargos (Superior)|04/02/2027|unesc-sc-abre-36-vagas-de-residencia-multiprofissional-com-bolsa-superior-a-4-mil
+AM|UFAM - Universidade Federal do Amazonas|-|78|Professor substituto (Superior)|22/01/2027|ufam-am-abre-processo-seletivo-para-78-vagas-de-professor-substituto-em-diversas-areas
+PA|Ufopa - Universidade Federal do Oeste do Pará|-|25|Professor substituto, Profissional Técnico Especializado em Linguagem de Sinais (Superior)|24/12/2026>03/01/2027|ufopa-pa-abre-processo-seletivo-com-25-vagas-para-professores-e-tecnicos-em-sinais
+TO|IFTO - Instituto Federal de Educação, Ciência e Tecnologia do Tocantins|-|31|Vários Cargos (Técnico / Superior)|30/12/2026|ifto-to-abre-selecao-com-31-vagas-para-profissionais-de-aee-e-libras
+BA|UESC - Universidade Estadual de Santa Cruz|-|0|Professor Regente (Superior)|18/01/2027|uesc-ba-abre-selecao-para-professores-regentes-em-curso-de-licenciatura-em-matematica-ead
+PB|UFCG - Universidade Federal de Campina Grande|-|1|Professor substituto (Superior)|28/12/2026>11/01/2027|ufcg-pb-abre-processo-seletivo-para-professor-substituto-em-pombal
+RN|IFRN - Instituto Federal de Educação, Ciência e Tecnologia do Rio Grande do Norte|-|3|Professor substituto (Superior)|20/12/2026|ifrn-rn-abre-selecoes-para-professores-substitutos-com-salarios-de-ate-8340
+RJ|UFF - Universidade Federal Fluminense|-|3|Professor substituto (Superior)|22/12/2026>28/01/2027|uff-rj-abre-processos-seletivos-para-professores-com-salarios-de-ate-6157
+MG|UFCIMG - Universidade Federal de Ciência e Inovação de Minas Gerais|-|1|Professor visitante brasileiro (Superior)|29/01/2027|ufcimg-mg-abre-processo-seletivo-para-vaga-de-professor-visitante-brasileiro
+MG|UFV - Universidade Federal de Viçosa|-|1|Professor substituto (Superior)|01/01/2027|ufv-mg-abre-vaga-para-professor-substituto-em-estatistica-e-ciencia-de-dados
+ES|ICEPi - Instituto Capixaba de Ensino, Pesquisa e Inovação em Saúde|-|1|Mediador de orientação de TCC (Superior)|29/12/2026|icepi-es-abre-selecao-para-mediador-de-orientacao-de-tcc-com-bolsa-de-2500
+RS|UFRGS - Universidade Federal do Rio Grande do Sul|-|13|Professor Substituto do Magistério Superior (Superior)|04/01/2027|ufrgs-rs-abre-processo-seletivo-com-13-vagas-para-professor-substituto
+SC|Consórcio Intermunicipal do Serviço Socioassistencial de Alta Complexidade, Casa Lar Pequeno Príncipe|-|1|Psicóloga (Superior)|21/12/2026|casa-lar-pequeno-principe-sc-abre-processo-seletivo-para-cargo-de-psicologa-com-salario-de-4942
+SC|UNC - Universidade do Contestado|-|3|Professor de ensino superior (Superior)|28/01/2027|universidade-do-contestado-sc-abre-selecao-para-professores-de-direito-e-ciencias-contabeis
+DF|MS - Ministério da Saúde|-|791|Médico (Superior)|26/12/2026|mais-medicos-abre-selecao-com-791-vagas-no-46-ciclo

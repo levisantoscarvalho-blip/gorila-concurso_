@@ -1,5 +1,5 @@
-AUDITORIA DO GORILA — 17/12/2026 11:02 (horário de Brasília)
-143676 concursos nas cidades examinados · 0 ERROS · 28 para CONFERIR · 1 INFO
+AUDITORIA DO GORILA — 18/12/2026 10:44 (horário de Brasília)
+143708 concursos nas cidades examinados · 0 ERROS · 28 para CONFERIR · 1 INFO
 ERRO = o robô está perdendo ou estragando dados (corrigir o código) · CONFERIR = uma pessoa olha · INFO = limite conhecido
 
 == CONFERIR ==
@@ -30,7 +30,7 @@ ERRO = o robô está perdendo ou estragando dados (corrigir o código) · CONFER
 - ÓRGÃOS SE: nenhum concurso de Polícia Militar, Polícia Civil, Corpo de Bombeiros, Fazenda / Receita estadual, Tribunal Regional Eleitoral, Detran no levantamento — é real (órgão sem concurso no PCI) ou o robô está perdendo?
 - ÓRGÃOS SP: nenhum concurso de Polícia Civil, Tribunal Regional Eleitoral, Tribunal Regional do Trabalho no levantamento — é real (órgão sem concurso no PCI) ou o robô está perdendo?
 - ÓRGÃOS TO: nenhum concurso de Polícia Militar, Polícia Civil, Corpo de Bombeiros, Fazenda / Receita estadual, Detran no levantamento — é real (órgão sem concurso no PCI) ou o robô está perdendo?
-- PREVISTO JÁ ACONTECEU? 1 previstos cujo órgão já teve concurso no último ano — o previsto é um concurso NOVO ou é o mesmo que já aconteceu (aí tirar de previstos.txt)? RN Defensoria Pública do RN ➔ já teve 'Defensor Público Substituto' (inscrições até 2027-01-13, Natal)
+- PREVISTO JÁ ACONTECEU? 2 previstos cujo órgão já teve concurso no último ano — o previsto é um concurso NOVO ou é o mesmo que já aconteceu (aí tirar de previstos.txt)? RJ Polícia Militar do RJ ➔ já teve 'Oficial do Quadro de Oficiais do Estado Maior' (inscrições até 2027-01-12, Rio de Janeiro) · RN Defensoria Pública do RN ➔ já teve 'Defensor Público Substituto' (inscrições até 2027-01-13, Natal)
 
 == INFO ==
 - LIMITE: 123 cidades têm 200 concursos ou mais no PCI, que só mostra os 200 mais recentes — os mais antigos delas não aparecem: AC/rio-branco, AM/manaus, BA/salvador, CE/fortaleza, DF/brasilia, ES/vitoria, ES/guarapari, GO/goiania, MA/sao-luis, MG/belo-horizonte, MG/betim, MG/juiz-de-fora …
