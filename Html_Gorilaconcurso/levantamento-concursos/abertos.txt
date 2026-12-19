@@ -875,3 +875,11 @@ RS|UFRGS - Universidade Federal do Rio Grande do Sul|-|13|Professor Substituto d
 SC|Consórcio Intermunicipal do Serviço Socioassistencial de Alta Complexidade, Casa Lar Pequeno Príncipe|-|1|Psicóloga (Superior)|21/12/2026|casa-lar-pequeno-principe-sc-abre-processo-seletivo-para-cargo-de-psicologa-com-salario-de-4942
 SC|UNC - Universidade do Contestado|-|3|Professor de ensino superior (Superior)|28/01/2027|universidade-do-contestado-sc-abre-selecao-para-professores-de-direito-e-ciencias-contabeis
 DF|MS - Ministério da Saúde|-|791|Médico (Superior)|26/12/2026|mais-medicos-abre-selecao-com-791-vagas-no-46-ciclo
+RR|IFRR - Instituto Federal de Educação, Ciência e Tecnologia de Roraima|-|20|Professor regente (Superior)|21/12/2026>04/01/2027|ifrr-rr-abre-processo-seletivo-para-professores-regentes-de-pos-graduacao-ead
+TO|PCTO - Polícia Civil do Estado do Tocantins|-|452|Oficial Investigador de Polícia Civil, Delegado de Polícia Civil, Perito Oficial de Polícia Civil (Superior)|11/01/2027>01/02/2027|policia-civil-do-estado-do-tocantins-pcto-abre-452-vagas-para-nivel-superior
+PE|Univasf - Universidade Federal do Vale do São Francisco|-|18|Professor regente (Superior)|21/12/2026>10/01/2027|univasf-pe-abre-processo-seletivo-com-18-vagas-para-professor-regente-em-diversas-areas
+MG|UFMG - Universidade Federal de Minas Gerais|-|1|Professor assistente (Superior)|16/02/2027|ufmg-mg-abre-concurso-publico-para-professor-assistente-com-salario-de-13753
+ES|TJES - Tribunal de Justiça do Estado do Espírito Santo|-|CR|Juiz leigo (Superior)|21/12/2026>27/01/2027|tjes-es-abre-processo-seletivo-para-o-cargo-de-juiz-leigo
+RS|IFRS - Instituto Federal de Educação, Ciência e Tecnologia do Rio Grande do Sul|-|1|Professor substituto (Superior)|10/01/2027|ifrs-rs-abre-processo-seletivo-para-docente-em-veranopolis
+SC|AMUREL - Associação de Municípios da Região de Laguna|-|0|Engenheiro Civil, Engenheiro Agrimensor, Arquiteto e Urbanista (Superior)|22/12/2026>24/01/2027|amurel-sc-abre-processo-seletivo-com-salarios-de-13668-para-profissionais-de-nivel-superior
+SC|UNC - Universidade do Contestado|-|2|Professor de Ensino Superior (Superior)|28/01/2027|unc-sc-abre-processos-seletivos-para-professores-de-ensino-superior-em-duas-areas
