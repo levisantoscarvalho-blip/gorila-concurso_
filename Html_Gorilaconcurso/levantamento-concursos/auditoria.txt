@@ -1,5 +1,5 @@
-AUDITORIA DO GORILA — 19/12/2026 10:00 (horário de Brasília)
-143749 concursos nas cidades examinados · 0 ERROS · 28 para CONFERIR · 1 INFO
+AUDITORIA DO GORILA — 20/12/2026 10:20 (horário de Brasília) — com consulta ao PCI
+143804 concursos nas cidades examinados · 0 ERROS · 28 para CONFERIR · 1 INFO
 ERRO = o robô está perdendo ou estragando dados (corrigir o código) · CONFERIR = uma pessoa olha · INFO = limite conhecido
 
 == CONFERIR ==
@@ -16,7 +16,7 @@ ERRO = o robô está perdendo ou estragando dados (corrigir o código) · CONFER
 - ÓRGÃOS MG: nenhum concurso de Polícia Civil, Tribunal Regional Eleitoral, Tribunal Regional do Trabalho, Detran no levantamento — é real (órgão sem concurso no PCI) ou o robô está perdendo?
 - ÓRGÃOS MS: nenhum concurso de Polícia Militar, Polícia Civil, Tribunal Regional Eleitoral, Tribunal Regional do Trabalho, Detran no levantamento — é real (órgão sem concurso no PCI) ou o robô está perdendo?
 - ÓRGÃOS MT: nenhum concurso de Tribunal de Contas, Polícia Militar, Corpo de Bombeiros, Tribunal Regional Eleitoral, Detran no levantamento — é real (órgão sem concurso no PCI) ou o robô está perdendo?
-- ÓRGÃOS PA: nenhum concurso de Corpo de Bombeiros no levantamento — é real (órgão sem concurso no PCI) ou o robô está perdendo?
+- ÓRGÃOS PA: nenhum concurso de Corpo de Bombeiros, Tribunal Regional Eleitoral no levantamento — é real (órgão sem concurso no PCI) ou o robô está perdendo?
 - ÓRGÃOS PB: nenhum concurso de Tribunal de Contas, Polícia Civil, Fazenda / Receita estadual, Assembleia Legislativa, Detran no levantamento — é real (órgão sem concurso no PCI) ou o robô está perdendo?
 - ÓRGÃOS PE: nenhum concurso de Detran no levantamento — é real (órgão sem concurso no PCI) ou o robô está perdendo?
 - ÓRGÃOS PI: nenhum concurso de Tribunal de Contas, Tribunal de Justiça, Fazenda / Receita estadual, Detran no levantamento — é real (órgão sem concurso no PCI) ou o robô está perdendo?
@@ -30,7 +30,7 @@ ERRO = o robô está perdendo ou estragando dados (corrigir o código) · CONFER
 - ÓRGÃOS SE: nenhum concurso de Polícia Militar, Polícia Civil, Corpo de Bombeiros, Fazenda / Receita estadual, Tribunal Regional Eleitoral, Detran no levantamento — é real (órgão sem concurso no PCI) ou o robô está perdendo?
 - ÓRGÃOS SP: nenhum concurso de Polícia Civil, Tribunal Regional Eleitoral, Tribunal Regional do Trabalho no levantamento — é real (órgão sem concurso no PCI) ou o robô está perdendo?
 - ÓRGÃOS TO: nenhum concurso de Polícia Militar, Corpo de Bombeiros, Fazenda / Receita estadual, Detran no levantamento — é real (órgão sem concurso no PCI) ou o robô está perdendo?
-- PREVISTO JÁ ACONTECEU? 2 previstos cujo órgão já teve concurso no último ano — o previsto é um concurso NOVO ou é o mesmo que já aconteceu (aí tirar de previstos.txt)? RJ Polícia Militar do RJ ➔ já teve 'Oficial do Quadro de Oficiais do Estado Maior' (inscrições até 2027-01-12, Rio de Janeiro) · RN Defensoria Pública do RN ➔ já teve 'Defensor Público Substituto' (inscrições até 2027-01-13, Natal)
+- PREVISTO JÁ ACONTECEU? 5 previstos cujo órgão já teve concurso no último ano — o previsto é um concurso NOVO ou é o mesmo que já aconteceu (aí tirar de previstos.txt)? BA PGE-BA ➔ já teve 'Analista de Procuradoria, Assistente de Procuradoria' (inscrições até 2027-02-19, Salvador) · DF SES-DF (Saúde) ➔ já teve 'Especialista em Saúde' (inscrições até 2027-03-09, Brasília) · RJ Polícia Militar do RJ ➔ já teve 'Oficial do Quadro de Oficiais do Estado Maior' (inscrições até 2027-01-12, Rio de Janeiro) · RN Defensoria Pública do RN ➔ já teve 'Defensor Público Substituto' (inscrições até 2027-01-13, Natal) · TO Polícia Civil do TO ➔ já teve 'Oficial Investigador de Polícia Civil, Delegado de Polícia Civil, Perito Oficial de Polícia Civil' (inscrições até 2027-02-01, Palmas)
 
 == INFO ==
-- LIMITE: 123 cidades têm 200 concursos ou mais no PCI, que só mostra os 200 mais recentes — os mais antigos delas não aparecem: AC/rio-branco, AM/manaus, BA/salvador, CE/fortaleza, DF/brasilia, ES/vitoria, ES/guarapari, GO/goiania, MA/sao-luis, MG/belo-horizonte, MG/betim, MG/juiz-de-fora …
+- LIMITE: 124 cidades têm 200 concursos ou mais no PCI, que só mostra os 200 mais recentes — os mais antigos delas não aparecem: AC/rio-branco, AM/manaus, BA/salvador, CE/fortaleza, DF/brasilia, ES/vitoria, ES/guarapari, GO/goiania, MA/sao-luis, MG/belo-horizonte, MG/betim, MG/juiz-de-fora …

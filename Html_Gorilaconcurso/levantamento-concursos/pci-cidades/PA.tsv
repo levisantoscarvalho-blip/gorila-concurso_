@@ -122,6 +122,7 @@ barcarena	Barcarena	Prefeitura de Barcarena	Vários Cargos	Fundamental / Médio 
 barcarena	Barcarena	Prefeitura de Barcarena	Ag. Com. Saúde e Ag. Epidemiológico	Fundamental	119			2011-05-09	prorrogadas-as-inscricoes-do-concurso-001-2011-de-barcarena-para	ea
 barcarena	Barcarena	Prefeitura de Barcarena	Vários Cargos	Superior	220			2007-10-31	inscricoes-abertas-na-prefeitura-de-barcarena-pa	ea
 barcarena	Barcarena	Prefeitura de Barcarena	Fiscal de Tributos Municipais	Superior	5				prefeitura-de-barcarena-pa-suspende-concurso-publico	suspenso
+belem	Belém	UFPA - Universidade Federal do Pará	Coordenador de Mediação Pedagógica	Superior	1			2027-01-08	ufpa-pa-abre-selecao-para-bolsista-com-remuneracao-de-1850	na
 belem	Belém	UFPA - Universidade Federal do Pará	Professor regente	Superior	20			2026-12-23	ufpa-pa-abre-processo-seletivo-para-professores-de-ciencias-biologicas-com-20-vagas-e-cadastro-reserva	na
 belem	Belém	HOL - Hospital Ophir Loyola	Médico	Superior	54			2026-11-07	hospital-ophir-loyola-pa-anuncia-processos-seletivos-com-vagas-para-medicos	ea
 belem	Belém	FHCGV - Fundação Pública Estadual Hospital de Clínicas Gaspar Vianna	Vários Cargos	Médio / Técnico / Superior	215			2026-10-27	seplad-e-fhcgv-pa-prorrogam-inscricoes-para-concurso-publico	ea
@@ -321,7 +322,6 @@ belem	Belém	UEPA - Universidade do Estado do Pará	Vários Cargos	Fundamental /
 belem	Belém	ITERPA - Instituto de Terras do Pará - Belém	Vários Cargos	Médio / Superior	12			2020-02-11	iterpa-belem-realiza-um-novo-processo-seletivo	ea
 belem	Belém	UFRA - Universidade Federal Rural da Amazônia	Professor Substituto	Superior	26			2020-02-05	ufra-pa-retifica-processo-seletivo-mais-uma-vez	ea
 belem	Belém	HEMOPA - Fundação Centro de Hematologia e Hemoterapia	Vários Cargos	Médio / Superior	6			2019-12-26	hemopa-pa-abre-processo-seletivo-com-vagas-imediatas	ea
-belem	Belém	TRE - Tribunal Regional Eleitoral	Técnicos e Analistas Judiciários	Médio / Superior	3			2019-12-17	tre-pa-retifica-concurso-publico-de-nivel-medio-e-superior	ea
 belterra	Belterra	ICMBio - Instituto Chico Mendes de Conservação da Biodiversidade	Brigadista, Chefe de Esquadrão	Fundamental	0	CR		2026-05-08	icmbio-pa-abre-selecao-para-agentes-ambientais-na-flona-do-tapajos	ea
 belterra	Belterra	Prefeitura de Belterra	Agente Comunitário de Saúde	Ensino Médio	1			2026-05-06	prefeitura-de-belterra-pa-abre-selecao-para-agente-comunitario-de-saude	ea
 belterra	Belterra	Prefeitura de Belterra	Agente Comunitário de Saúde	Ensino Médio	4			2025-12-05	prefeitura-de-belterra-pa-retifica-processo-seletivo-para-agentes-comunitarios-de-saude	ea
@@ -672,7 +672,7 @@ mae-do-rio	Mãe do Rio	Prefeitura de Mãe do Rio	Vários Cargos	Médio / Superio
 mae-do-rio	Mãe do Rio	Prefeitura de Mãe do Rio	Agente Comunitário de Saúde e Agente de Combate à Endemias	Ensino Médio	34			2024-02-22	novo-processo-seletivo-tem-inscricoes-anunciadas-pela-prefeitura-de-mae-do-rio-pa	ea
 mae-do-rio	Mãe do Rio	Prefeitura de Mãe do Rio	Vários Cargos	Fundamental / Médio / Superior	497			2015-10-08	prefeitura-de-mae-do-rio-pa-retifica-concurso-com-aproximadamente-500-vagas	ea
 magalhaes-barata	Magalhães Barata	Prefeitura de Magalhães Barata	Vários Cargos	Fundamental / Médio / Superior	344			2019-08-30	concurso-publico-e-retificado-pela-prefeitura-de-magalhaes-barata-pa	ea
-maraba	Marabá	Unifesspa - Universidade Federal do Sul e Sudeste do Pará	Professor substituto	Superior	20		2026-12-15	2027-01-10	unifesspa-pa-abre-selecao-com-20-vagas-para-professor-substituto-e-salarios-de-ate-8340	na
+maraba	Marabá	Unifesspa - Universidade Federal do Sul e Sudeste do Pará	Professor substituto	Superior	23		2026-12-21	2027-01-10	unifesspa-pa-adia-abertura-das-inscricoes-para-selecao-de-professores-substitutos	na
 maraba	Marabá	Prefeitura de Marabá	Guarda Municipal	Ensino Médio	60			2026-12-28	prefeitura-de-maraba-pa-abre-concurso-publico-para-guarda-municipal	da
 maraba	Marabá	IFPA - Instituto Federal de Educação, Ciência e Tecnologia do Pará	Professor substituto	Superior	2			2026-11-15	ifpa-abre-selecao-para-professores-substitutos-de-engenharia-eletrica-e-engenharia-mecanica	ea
 maraba	Marabá	SSAM - Serviço de Saneamento Ambiental de Marabá	Vários Cargos	Fundamental / Médio / Técnico / Superior	0	CR		2026-09-25	prefeitura-de-maraba-pa-abre-selecao-para-cadastro-de-reserva-no-ssam	ea
@@ -837,7 +837,7 @@ novo-progresso	Novo Progresso	Prefeitura de Novo Progresso	Vários Cargos	Fundam
 novo-progresso	Novo Progresso	Prefeitura de Novo Progresso	Vários Cargos	Fundamental / Médio / Superior	731			2021-12-15	prefeitura-de-novo-progresso-pa-retifica-processo-seletivo-com-mais-de-700-vagas	ea
 novo-progresso	Novo Progresso	Prefeitura de Novo Progresso	Agentes de Saúde	Não informada	42			2016-05-02	prefeitura-de-novo-progresso-pa-prorroga-inscricoes-de-processo-seletivo	ea
 novo-progresso	Novo Progresso	Prefeitura de Novo Progresso	Vários Cargos	Fundamental / Médio / Superior	381			2012-09-10	anunciado-concurso-para-prefeitura-de-novo-progresso-pa	ea
-novo-repartimento	Novo Repartimento	Prefeitura de Novo Repartimento	Vários Cargos	Fundamental / Médio / Técnico / Superior	277			2026-12-16	prefeitura-de-novo-repartimento-pa-abre-277-vagas-na-educacao	na
+novo-repartimento	Novo Repartimento	Prefeitura de Novo Repartimento	Vários Cargos	Fundamental / Médio / Técnico / Superior	277			2026-12-16	prefeitura-de-novo-repartimento-pa-abre-277-vagas-na-educacao	ea
 novo-repartimento	Novo Repartimento	Prefeitura de Novo Repartimento	Técnico em Enfermagem	Ensino Técnico	1			2026-12-02	prefeitura-de-novo-repartimento-pa-anuncia-processo-seletivo-para-tecnico-em-enfermagem	ea
 novo-repartimento	Novo Repartimento	Prefeitura de Novo Repartimento	Técnico em Enfermagem	Ensino Técnico	1			2026-10-26	prefeitura-de-novo-repartimento-pa-abre-selecao-para-tecnico-em-enfermagem	ea
 novo-repartimento	Novo Repartimento	Prefeitura de Novo Repartimento	Auxiliar de Serviços Gerais, Técnico em Enfermagem	Fundamental / Técnico	3			2026-08-05	prefeitura-de-novo-repartimento-pa-abre-vagas-para-auxiliar-de-servicos-gerais-e-tecnico-em-enfermagem	ea
@@ -1066,8 +1066,9 @@ santa-maria-do-para	Santa Maria do Pará	Prefeitura de Santa Maria do Pará	Vár
 santa-maria-do-para	Santa Maria do Pará	Prefeitura de Santa Maria do Pará	Ag. Com Saúde e Ag. Comb. Endemias	Não informada	0			2015-12-22	prefeitura-de-santa-maria-do-para-pa-abre-processo-seletivo	ea
 santana-do-araguaia	Santana do Araguaia	Prefeitura de Santana do Araguaia	Vários Cargos	Fundamental / Médio / Superior	348			2019-12-08	concurso-publico-e-retificado-pela-prefeitura-de-santana-do-araguaia-pa	ea
 santana-do-araguaia	Santana do Araguaia	Prefeitura de Santana do Araguaia	Vários Cargos	Fundamental / Médio / Superior	487			2010-10-30	prefeitura-de-santana-do-araguaia-pa-prorroga-o-prazo-da-inscricao	ea
-santarem	Santarém	IFPA - Instituto Federal de Educação, Ciência e Tecnologia do Pará	Professor substituto	Superior	4		2026-12-17	2027-01-18	ifpa-pa-abre-selecao-para-professor-substituto-com-remuneracao-de-ate-7740-em-santarem	na
-santarem	Santarém	Ufopa - Universidade Federal do Oeste do Pará	Professor	Superior	47			2027-01-10	ufopa-pa-abre-concurso-publico-com-47-vagas-para-professores-de-magisterio-superior	na
+santarem	Santarém	IFPA - Instituto Federal de Educação, Ciência e Tecnologia do Pará	Professor substituto	Superior	4			2027-01-18	ifpa-pa-abre-selecao-para-professor-substituto-com-remuneracao-de-ate-7740-em-santarem	na
+santarem	Santarém	UFOPA - Universidade Federal do Oeste do Pará	Professor	Superior	46			2027-01-10	ufopa-pa-retifica-concurso-publico-para-46-vagas-no-magisterio-superior	na
+santarem	Santarém	Ufopa - Universidade Federal do Oeste do Pará	Professor substituto, Profissional Técnico Especializado em Linguagem de Sinais	Superior	25		2026-12-24	2027-01-03	ufopa-pa-abre-processo-seletivo-com-25-vagas-para-professores-e-tecnicos-em-sinais	na
 santarem	Santarém	Hospital Estadual Materno-Infantil de Santarém	Vários Cargos	Fundamental / Médio / Técnico / Superior	0	CR		2026-07-01	processos-seletivos-em-santarem-pa-oferecem-vagas-em-diversas-areas-para-o-hospital-estadual-materno-infantil	ea
 santarem	Santarém	SEMAP - Secretaria Municipal de Agricultura e Pesca de Santarém	Vários Cargos	Fundamental	26			2026-06-21	prefeitura-de-santarem-pa-abre-vagas-para-agentes-operadores-de-equipamentos-e-veiculos	ea
 santarem	Santarém	ICMBio - Instituto Chico Mendes de Conservação da Biodiversidade	Chefe de Brigada	Fundamental	1			2026-05-20	icmbio-pa-abre-para-o-cargo-de-para-agente-temporario-ambiental-nivel-iii-em-santarem	ea
@@ -1204,7 +1205,7 @@ sao-joao-de-pirabas	São João de Pirabas	Prefeitura de São João de Pirabas	V�
 sao-joao-de-pirabas	São João de Pirabas	Prefeitura de São João de Pirabas	Vários Cargos	Fundamental / Médio / Superior	677			2010-05-19	prefeitura-de-sao-joao-de-pirabas-pa-convoca-aprovados-do-edital-001-2010	ea
 sao-joao-do-araguaia	São João do Araguaia	Prefeitura de São João do Araguaia	Vários Cargos	Fundamental / Médio / Superior	181			2018-06-04	prefeitura-de-sao-joao-do-araguaia-pa-prorroga-inscricoes-e-retifica-concurso	ea
 sao-joao-do-araguaia	São João do Araguaia	Prefeitura de São João do Araguaia	Vários Cargos	Fundamental / Médio / Superior	222			2009-09-18	prefeitura-de-sao-joao-do-araguaia-pa-oferece-222-vagas-de-ate-4000	ea
-sao-miguel-do-guama	São Miguel do Guamá	SMS - Secretaria Municipal de Saúde de São Miguel do Guamá	Agente comunitário de saúde	Ensino Médio	19			2026-12-18	sao-miguel-do-guama-pa-abre-selecao-para-agentes-de-saude-com-19-vagas-e-cadastro-de-reserva	na
+sao-miguel-do-guama	São Miguel do Guamá	SMS - Secretaria Municipal de Saúde de São Miguel do Guamá	Agente comunitário de saúde	Ensino Médio	19			2026-12-18	sao-miguel-do-guama-pa-abre-selecao-para-agentes-de-saude-com-19-vagas-e-cadastro-de-reserva	ea
 sao-miguel-do-guama	São Miguel do Guamá	Prefeitura de São Miguel do Guamá	Agente Comunitário de Saúde	Ensino Médio	30			2021-09-24	prefeitura-de-sao-miguel-do-guama-pa-divulga-retificacao-de-processo-seletivo-com-30-vagas	ea
 sao-miguel-do-guama	São Miguel do Guamá	Prefeitura de São Miguel do Guamá	Agente Municipal de Trânsito	Ensino Médio	8			2019-11-12	concurso-publico-e-anunciado-pela-prefeitura-de-sao-miguel-do-guama-pa	ea
 sao-miguel-do-guama	São Miguel do Guamá	Prefeitura de São Miguel do Guamá	Vários Cargos	Fundamental / Médio / Superior	0			2019-09-05	prefeitura-de-sao-miguel-do-guama-pa-retifica-concurso-publico	ea

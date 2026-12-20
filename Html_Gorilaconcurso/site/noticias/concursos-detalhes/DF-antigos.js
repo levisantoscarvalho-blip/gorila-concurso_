@@ -116,6 +116,4 @@ Object.assign(CONC_DETALHES['DF'] = CONC_DETALHES['DF'] || {}, {
 'unb-df-divulga-inscricoes-para-um-novo-concurso-publico':{"p":"2024-07-29","ti":"UnB - DF divulga inscrições para um novo Concurso Público","smin":10481.64,"smax":10481.64,"v":1,"t":"concurso","e":["EDITAL DE ABERTURA Nº 151/2024"]},
 'ifb-df-divulga-novo-processo-seletivo-no-campus-brasilia':{"p":"2024-09-13","ti":"IFB - DF divulga novo Processo Seletivo no Campus Brasília","smin":1000,"smax":6356.02,"t":"seletivo","e":["EDITAL DE ABERTURA Nº 11/2024"]},
 'ifb-promove-novo-processo-seletivo-no-campus-recanto-das-emas':{"p":"2024-09-12","ti":"IFB promove novo Processo Seletivo no Campus Recanto das Emas","smin":1000,"smax":6356.02,"t":"seletivo","e":["EDITAL DE ABERTURA Nº 27/2024"]},
-'ifb-abre-inscricoes-para-novo-processo-seletivo-no-campus-estrutural':{"p":"2024-09-10","ti":"IFB abre inscrições para novo Processo Seletivo no Campus Estrutural","smin":1000,"smax":3412.63,"t":"seletivo","e":["EDITAL DE ABERTURA Nº 17/2024"]},
-'unb-df-divulga-processo-seletivo-para-professor-substituto-na-area-de-psicologia':{"p":"2024-08-30","ti":"UnB - DF divulga Processo Seletivo para Professor Substituto na área de Psicologia","smin":6356.02,"smax":6356.02,"v":1,"t":"seletivo","e":["EDITAL DE ABERTURA Nº 186"]},
 });
