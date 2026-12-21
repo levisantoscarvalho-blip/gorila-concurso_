@@ -883,3 +883,12 @@ ES|TJES - Tribunal de Justiça do Estado do Espírito Santo|-|CR|Juiz leigo (Sup
 RS|IFRS - Instituto Federal de Educação, Ciência e Tecnologia do Rio Grande do Sul|-|1|Professor substituto (Superior)|10/01/2027|ifrs-rs-abre-processo-seletivo-para-docente-em-veranopolis
 SC|AMUREL - Associação de Municípios da Região de Laguna|-|0|Engenheiro Civil, Engenheiro Agrimensor, Arquiteto e Urbanista (Superior)|22/12/2026>24/01/2027|amurel-sc-abre-processo-seletivo-com-salarios-de-13668-para-profissionais-de-nivel-superior
 SC|UNC - Universidade do Contestado|-|2|Professor de Ensino Superior (Superior)|28/01/2027|unc-sc-abre-processos-seletivos-para-professores-de-ensino-superior-em-duas-areas
+AM|UFAM - Universidade Federal do Amazonas|-|77|Professor substituto (Superior)|22/01/2027|ufam-retifica-selecao-para-77-vagas-de-professor-substituto
+PE|IFPE - Instituto Federal de Educação, Ciência e Tecnologia de Pernambuco|-|CR|Professor (Técnico / Superior)|27/12/2026|ifpe-pe-abre-processo-seletivo-para-professores-no-projeto-pronasci-juventude
+SP|ETEC - Escola Técnica Estadual de Registro|-|CR|Professor de Ensino Médio e Técnico (Superior)|23/12/2026|etec-de-registro-sp-abre-processo-seletivo-para-docente-em-cajati
+SP|HSFA - Hospital São Francisco de Assis|-|7|médicos (Superior)|02/01/2027|hospital-sao-francisco-de-assis-sp-abre-selecao-para-programas-de-residencia-medica-com-7-vagas
+MG|Agência Peixe Vivo - Agência de Bacia Hidrográfica Peixe Vivo|-|4|Vários Cargos (Médio / Superior)|29/01/2027|agencia-peixe-vivo-mg-e-rn-abre-processo-seletivo-para-diversos-cargos-e-cadastro-de-reserva
+PR|UTFPR - Universidade Tecnológica Federal do Paraná|-|2|Professor substituto (Superior)|20/01/2027|utfpr-pr-abre-selecao-para-professor-substituto-com-salario-de-ate-8340
+SC|IMA - Instituto do Meio Ambiente do Estado de Santa Catarina|-|18|Vários Cargos (Técnico / Superior)|11/01/2027|ima-sc-suspende-inscricoes-do-concurso-e-anuncia-reabertura
+DF|ANPD - Agência Nacional de Proteção de Dados|-|50|Especialista em Regulação de Proteção de Dados (Superior)|28/12/2026>25/01/2027|anpd-df-abre-concurso-com-50-vagas-de-especialista-e-salario-de-17726
+DF|SEEC - Secretaria de Estado de Economia do Distrito Federal|-|217|Vários Cargos (Técnico / Superior)|14/01/2027>05/02/2027|seec-df-abre-concurso-com-217-vagas-em-planejamento-urbano-e-infraestrutura
