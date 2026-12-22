@@ -1193,7 +1193,8 @@ guacui	Guaçuí	Prefeitura de Guaçuí	Vários Cargos	Superior Incompleto / Supe
 guacui	Guaçuí	Prefeitura de Guaçuí	Vários Cargos	Técnico / Superior	0			2014-12-19	prefeitura-de-guacui-es-forma-cadastro-reserva-na-area-da-educacao	ea
 guacui	Guaçuí	Prefeitura de Guaçuí	Vários Cargos	Fundamental / Médio / Superior	412			2009-08-14	412-vagas-de-ate-1175-para-prefeitura-de-guacui-es	ea
 guacui	Guaçuí	Prefeitura de Guaçuí	Agente Comunitário de Saúde	Fundamental	11			2008-01-31	vagas-para-agente-comunitario-de-saude-em-guacui-es	ea
-guarapari	Guarapari	SEMED - Secretaria Municipal da Educação de Guarapari	Agente de Serviço Operacional I, Técnico Administrativo Contábil	Fundamental / Médio	0			2026-12-28	guarapari-es-abre-selecao-temporaria-para-auxiliar-escolar-e-assistente-administrativo	na
+guarapari	Guarapari	SEMED - Secretaria Municipal da Educação de Guarapari	Agente de Serviço Operacional I, Técnico Administrativo Contábil	Fundamental / Médio	111			2026-12-28	guarapari-es-abre-selecao-temporaria-para-auxiliar-escolar-e-assistente-administrativo	na
+guarapari	Guarapari	SEMED - Secretaria Municipal da Educação de Guarapari	Intérprete e Tradutor de Libras, Instrutor de Libras, Pedagogo Escolar	Médio / Superior	247			2026-12-27	semed-de-guarapari-es-abre-processos-seletivos-com-247-vagas-para-2027	na
 guarapari	Guarapari	SEMSA - Secretaria Municipal de Saúde	Médico	Superior	30			2026-12-16	prefeitura-de-guarapari-es-abre-selecao-para-medicos-com-ganhos-que-superam-7-5-mil	ea
 guarapari	Guarapari	SEMSA - Secretaria Municipal da Saúde de Guarapari	Vários Cargos	Médio / Técnico / Superior	94			2026-12-04	semsa-de-guarapari-es-abre-selecao-com-94-vagas-e-cadastro-reserva-na-saude	ea
 guarapari	Guarapari	SEMTAC - Secretaria Municipal de Trabalho, Assistência e Cidadania de Guarapari	Vários Cargos	Fundamental / Médio	0	CR		2026-10-02	prefeitura-de-guarapari-es-abre-selecao-para-formacao-de-cadastro-de-reserva	ea
@@ -1392,7 +1393,6 @@ guarapari	Guarapari	Prefeitura de Guarapari	Professores	Magistério / Superior	1
 guarapari	Guarapari	Câmara de Guarapari	Vários Cargos	Fundamental / Médio / Superior	17			2012-08-27	reabertas-inscricoes-do-edital-001-2012-da-camara-de-guarapari-es	ea
 guarapari	Guarapari	Prefeitura de Guarapari	Téc. Radiologia e Médicos	Técnico / Superior	35			2012-03-30	35-vagas-para-tecnico-em-radiologia-e-medicos-na-prefeitura-de-guarapari-es	ea
 guarapari	Guarapari	Prefeitura de Guarapari	Área da Educação	Magistério / Superior	0			2011-12-09	prefeitura-de-guarapari-es-abre-vagas-temporarias-na-educacao	ea
-guarapari	Guarapari	Prefeitura de Guarapari (CODEG)	Vários Cargos	Fundamental	211			2011-02-16	codeg-da-prefeitura-de-guarapari-es-divulga-retificacao-ii-do-concurso	ea
 ibatiba	Ibatiba	IFES - Instituto Federal do Espírito Santo - Campus Ibatiba	Professor Substituto	Superior	1			2026-03-26	ifes-abre-vaga-para-professor-substituto-de-historia-no-campus-ibatiba	ea
 ibatiba	Ibatiba	Prefeitura de Ibatiba	Vários Cargos	Fundamental / Médio / Técnico / Superior	383			2025-12-19	prefeitura-de-ibatiba-es-divulga-abertura-de-processo-seletivo-com-diversas-vagas	ea
 ibatiba	Ibatiba	IFES - Instituto Federal de Educação, Ciência e Tecnologia - Ibatiba	Professor Substituto (Língua Portuguesa)	Superior	1			2025-11-16	ifes-abre-edital-de-processo-seletivo-para-o-campus-de-ibatiba	ea
@@ -3526,7 +3526,8 @@ venda-nova-do-imigrante	Venda Nova do Imigrante	Prefeitura de Venda Nova do Imig
 venda-nova-do-imigrante	Venda Nova do Imigrante	Prefeitura de Venda Nova do Imigrante	Vários Cargos	Fundamental / Médio / Superior	80			2010-12-16	80-vagas-para-diversos-cargos-na-prefeitura-de-venda-nova-do-imigrante-es	ea
 venda-nova-do-imigrante	Venda Nova do Imigrante	Câmara de Venda Nova do Imigrante	Vários Cargos	Fundamental / Médio / Superior	7			2008-09-19	7-vagas-para-a-camara-de-venda-nova-do-imigrante-es	ea
 venda-nova-do-imigrante	Venda Nova do Imigrante	Prefeitura de Venda Nova do Imigrante	Vários Cargos	Fundamental / Médio / Superior	133			2007-05-30	prefeitura-de-venda-nova-do-imigrante-es-ate-1500	ea
-viana	Viana	SEMED - Secretaria Municipal de Educação de Viana	Vários Cargos	Superior	0			2026-12-21	prefeitura-de-viana-es-abre-selecao-para-professores-e-pedagogos-com-nivel-superior	na
+viana	Viana	SEMED - Secretaria Municipal de Educação de Viana	Assistente de Educação Básica	Ensino Médio	0		2026-12-28	2027-01-04	prefeitura-de-viana-es-abre-selecao-para-assistente-de-educacao-basica	na
+viana	Viana	SEMED - Secretaria Municipal de Educação de Viana	Vários Cargos	Superior	0			2026-12-21	prefeitura-de-viana-es-abre-selecao-para-professores-e-pedagogos-com-nivel-superior	ea
 viana	Viana	Cámara Municipal de Viana	Assessor Administrativo Legislativo	Superior	2			2026-06-26	camara-de-viana-es-abre-selecao-para-assessor-administrativo-legislativo	ea
 viana	Viana	Prefeitura de Viana	Professor de Educação Básica, Professor Surdo de Educação Básica, Pedagogo	Superior	0			2026-05-04	prefeitura-de-viana-es-abre-selecao-para-professores-e-pedagogos	ea
 viana	Viana	Prefeitura de Viana	Vários Cargos	Fundamental / Médio	0	CR		2026-02-18	prefeitura-de-viana-es-abre-selecao-para-cadastro-reserva-em-diversos-cargos	ea

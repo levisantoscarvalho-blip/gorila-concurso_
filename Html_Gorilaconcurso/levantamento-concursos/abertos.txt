@@ -892,3 +892,13 @@ PR|UTFPR - Universidade Tecnológica Federal do Paraná|-|2|Professor substituto
 SC|IMA - Instituto do Meio Ambiente do Estado de Santa Catarina|-|18|Vários Cargos (Técnico / Superior)|11/01/2027|ima-sc-suspende-inscricoes-do-concurso-e-anuncia-reabertura
 DF|ANPD - Agência Nacional de Proteção de Dados|-|50|Especialista em Regulação de Proteção de Dados (Superior)|28/12/2026>25/01/2027|anpd-df-abre-concurso-com-50-vagas-de-especialista-e-salario-de-17726
 DF|SEEC - Secretaria de Estado de Economia do Distrito Federal|-|217|Vários Cargos (Técnico / Superior)|14/01/2027>05/02/2027|seec-df-abre-concurso-com-217-vagas-em-planejamento-urbano-e-infraestrutura
+PA|CIABA - Centro de Instrução Almirante Braz de Aguiar|-|240|Marinheiro Fluvial de Máquinas, Moço de Máquinas (Fundamental)|29/01/2027|ciaba-pa-processo-seletivo-oferece-240-vagas-para-cursos-de-formacao-de-aquaviarios
+TO|Unitins - Universidade Estadual do Tocantins|-|0|Professor regente (Superior)|20/01/2027|unitins-to-abre-processo-seletivo-para-professores-regentes-com-bolsas-de-1850
+CE|ISGH - Instituto de Saúde e Gestão Hospitalar|-|2|Analista Contábil I, Auxiliar de Manutenção (Médio / Superior)|23/12/2026|isgh-ce-abre-cinco-processos-seletivos-com-salarios-de-ate-11306
+MA|UEMA - Universidade Estadual do Maranhão|-|4|Professor Substituto (Superior)|30/12/2026|uema-ma-abre-processo-seletivo-para-professores-substitutos-no-curso-de-letras
+SE|Sebrae/SE - Serviço de Apoio às Micro e Pequenas Empresas de Sergipe|-|3|Agente Local de Inovação (Superior)|10/01/2027|sebrae-se-abre-selecao-para-bolsistas-com-remuneracao-de-5000
+RJ|CIAGA - Centro de Instrução Almirante Graça Aranha|-|50|Moço de Máquinas (Fundamental)|14/01/2027|ciaga-rj-abre-50-vagas-para-curso-de-formacao-de-moco-de-maquinas
+RJ|UFF - Universidade Federal Fluminense|-|1|Professor substituto (Superior)|27/01/2027|uff-rj-publica-edital-de-processo-seletivo-para-professor-com-remuneracao-de-6157
+MG|IFSULDEMINAS - Instituto Federal de Educação, Ciência e Tecnologia do Sul de Minas Gerais|-|10|Vários Cargos (Superior)|24/01/2027|ifsuldeminas-mg-abre-selecao-para-programa-de-aprimoramento-em-medicina-veterinaria
+PR|UENP - Universidade Estadual do Norte do Paraná|-|57|Professor de Ensino Superior (Superior)|15/01/2027>11/02/2027|uenp-pr-abre-57-vagas-para-professor-de-ensino-superior
+RS|CISGA - Consórcio Intermunicipal de Desenvolvimento Sustentável da Serra Gaúcha|-|5|Analista Ambiental (Superior)|15/01/2027|cisga-rs-abre-processo-seletivo-com-ate-cinco-vagas-para-analistas-ambientais
