@@ -1193,6 +1193,7 @@ guacui	Guaçuí	Prefeitura de Guaçuí	Vários Cargos	Superior Incompleto / Supe
 guacui	Guaçuí	Prefeitura de Guaçuí	Vários Cargos	Técnico / Superior	0			2014-12-19	prefeitura-de-guacui-es-forma-cadastro-reserva-na-area-da-educacao	ea
 guacui	Guaçuí	Prefeitura de Guaçuí	Vários Cargos	Fundamental / Médio / Superior	412			2009-08-14	412-vagas-de-ate-1175-para-prefeitura-de-guacui-es	ea
 guacui	Guaçuí	Prefeitura de Guaçuí	Agente Comunitário de Saúde	Fundamental	11			2008-01-31	vagas-para-agente-comunitario-de-saude-em-guacui-es	ea
+guarapari	Guarapari	SEMIC - Secretaria Municipal de Integração da Cidade de Guarapari	Agente Operacional de Ordenamento	Fundamental	50			2026-12-28	prefeitura-de-guarapari-es-abre-selecao-com-50-vagas-para-ensino-fundamental	na
 guarapari	Guarapari	SEMED - Secretaria Municipal da Educação de Guarapari	Agente de Serviço Operacional I, Técnico Administrativo Contábil	Fundamental / Médio	111			2026-12-28	guarapari-es-abre-selecao-temporaria-para-auxiliar-escolar-e-assistente-administrativo	na
 guarapari	Guarapari	SEMED - Secretaria Municipal da Educação de Guarapari	Intérprete e Tradutor de Libras, Instrutor de Libras, Pedagogo Escolar	Médio / Superior	247			2026-12-27	semed-de-guarapari-es-abre-processos-seletivos-com-247-vagas-para-2027	na
 guarapari	Guarapari	SEMSA - Secretaria Municipal de Saúde	Médico	Superior	30			2026-12-16	prefeitura-de-guarapari-es-abre-selecao-para-medicos-com-ganhos-que-superam-7-5-mil	ea
@@ -1392,7 +1393,6 @@ guarapari	Guarapari	Prefeitura de Guarapari	Professores não Habilitados	Médio 
 guarapari	Guarapari	Prefeitura de Guarapari	Professores	Magistério / Superior	199			2012-10-03	prefeitura-de-guarapari-es-anuncia-concurso-com-199-vagas-para-professores	ea
 guarapari	Guarapari	Câmara de Guarapari	Vários Cargos	Fundamental / Médio / Superior	17			2012-08-27	reabertas-inscricoes-do-edital-001-2012-da-camara-de-guarapari-es	ea
 guarapari	Guarapari	Prefeitura de Guarapari	Téc. Radiologia e Médicos	Técnico / Superior	35			2012-03-30	35-vagas-para-tecnico-em-radiologia-e-medicos-na-prefeitura-de-guarapari-es	ea
-guarapari	Guarapari	Prefeitura de Guarapari	Área da Educação	Magistério / Superior	0			2011-12-09	prefeitura-de-guarapari-es-abre-vagas-temporarias-na-educacao	ea
 ibatiba	Ibatiba	IFES - Instituto Federal do Espírito Santo - Campus Ibatiba	Professor Substituto	Superior	1			2026-03-26	ifes-abre-vaga-para-professor-substituto-de-historia-no-campus-ibatiba	ea
 ibatiba	Ibatiba	Prefeitura de Ibatiba	Vários Cargos	Fundamental / Médio / Técnico / Superior	383			2025-12-19	prefeitura-de-ibatiba-es-divulga-abertura-de-processo-seletivo-com-diversas-vagas	ea
 ibatiba	Ibatiba	IFES - Instituto Federal de Educação, Ciência e Tecnologia - Ibatiba	Professor Substituto (Língua Portuguesa)	Superior	1			2025-11-16	ifes-abre-edital-de-processo-seletivo-para-o-campus-de-ibatiba	ea
@@ -3171,7 +3171,7 @@ sao-roque-do-canaa	São Roque do Canaã	Prefeitura de São Roque do Canaã	Vári
 sao-roque-do-canaa	São Roque do Canaã	Prefeitura de São Roque do Canaã	Vários Cargos	Fundamental / Médio	33			2013-12-04	sao-roque-do-canaa-es-reabre-edital-para-agentes-e-auxiliares	ea
 sao-roque-do-canaa	São Roque do Canaã	Prefeitura de São Roque do Canaã	Vários Cargos	Superior	20			2013-11-13	sao-roque-do-canaa-es-seleciona-profissionais-da-area-da-saude	ea
 sao-roque-do-canaa	São Roque do Canaã	Prefeitura de São Roque do Canaã	Agente Comunitário de Saúde	Ensino Médio	27			2009-06-15	prefeitura-de-sao-roque-do-canaa-es-oferece-27-vagas	ea
-serra	Serra	SEDU - Secretaria Municipal de Educação da Serra	Professor MaPA, Professor MaPB	Superior	0			2026-12-21	prefeitura-da-serra-es-abre-processo-seletivo-para-professores-com-salarios-de-ate-4978	na
+serra	Serra	SEDU - Secretaria Municipal de Educação da Serra	Professor MaPA, Professor MaPB	Superior	0			2026-12-28	prefeitura-da-serra-es-prorroga-inscricoes-de-selecao-para-professores	na
 serra	Serra	Prefeitura da Serra	Vários Cargos	Médio / Técnico / Superior	0	CR		2026-10-22	prefeitura-da-serra-es-abre-selecao-para-cadastro-de-reserva-na-saude	ea
 serra	Serra	Prefeitura da Serra	Vários Cargos	Superior	0	CR		2026-09-20	prefeitura-da-serra-es-abre-selecao-para-medicos-especialistas	ea
 serra	Serra	SAMU 192 - Serviço de Atendimento Móvel de Urgência / Santa Casa de Misericórdia de Vitória	Médico Socorrista	Superior	0			2026-08-16	samu-192-es-abre-processo-seletivo-para-medicos-socorristas	ea

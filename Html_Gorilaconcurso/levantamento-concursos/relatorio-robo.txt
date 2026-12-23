@@ -1,16 +1,19 @@
-ROBÔ DO GORILA — 22/12/2026 11:48 (horário de Brasília)
-PCI hoje: 823 concursos com inscrições abertas
+ROBÔ DO GORILA — 23/12/2026 11:39 (horário de Brasília)
+PCI hoje: 895 concursos com inscrições abertas
 AVISO: não consegui baixar a cidade PE/sao-caitano (fica como estava)
-novos concursos: 47 em cidades + 10 estaduais/sem cidade · 5 com data mudada (prorrogação/retificação)
-notícias: parte 0 pronta (62 nesta rodada)
+CONFERIR: 'Prefeitura de Pelotas (Saúde)' (RS) estava em municipais-previstos.txt e agora abriu inscrições — tirar dos previstos? prefeitura-de-pelotas-rs-abre-selecao-com-80-vagas-para-auxiliar-de-educacao-infantil
+CONFERIR: 'Prefeitura de Pelotas' (RS) estava em municipais-previstos.txt e agora abriu inscrições — tirar dos previstos? prefeitura-de-pelotas-rs-abre-selecao-com-80-vagas-para-auxiliar-de-educacao-infantil
+CONFERIR: 'Câmara de Cuiabá' (MT) estava em municipais-previstos.txt e agora abriu inscrições — tirar dos previstos? camara-de-cuiaba-mt-reabre-inscricoes-de-concurso-publico-com-26-vagas
+novos concursos: 87 em cidades + 22 estaduais/sem cidade · 6 com data mudada (prorrogação/retificação)
+notícias: parte 0 pronta (116 nesta rodada)
 AVISO GO 17232 vagas sem conferência, ficou 'a definir': seduce-go-retifica-um-dos-dois-processos-seletivos-com-mais-de-17-2-mil-vagas
 AVISO GO 7453 vagas sem conferência, ficou 'a definir': valparaiso-de-goias-go-prorroga-inscricoes-e-retifica-edital-001-2014
 AVISO MT 5156 vagas sem conferência, ficou 'a definir': prefeitura-de-varzea-grande-mt-retifica-processo-seletivo-com-vagas-para-a-educacao
-PE: 2252 concursos em 180 cidades · SEM CÓDIGO IBGE: São Caetano
+PE: 2255 concursos em 180 cidades · SEM CÓDIGO IBGE: São Caetano
 AVISO RJ 5146 vagas sem conferência, ficou 'a definir': prefeitura-de-belford-roxo-rj-anuncia-processo-seletivo-com-mais-de-5-mil-vagas
 AVISO RJ 7617 vagas sem conferência, ficou 'a definir': 7617-vagas-na-prefeitura-de-nova-friburgo-rj
 AVISO RO 5089 vagas sem conferência, ficou 'a definir': prefeitura-de-porto-velho-ro-oferece-5089-vagas-de-ate-2339
-SP: 34466 concursos em 645 cidades · SEM CÓDIGO IBGE: Luiz Antônio
+SP: 34470 concursos em 645 cidades · SEM CÓDIGO IBGE: Luiz Antônio
 AVISO salário impossível (R$ 142229.65), não mostrado: fhgv-novo-processo-seletivo-para-contratacao-de-medico-e-anunciado-em-sapucaia-do-sul-rs
 AVISO taxa impossível (R$ 2506.23), não mostrada: concurso-publico-e-retificado-pela-prefeitura-de-quatis-rj
 AVISO salário impossível (R$ 106002.35), não mostrado: prefeitura-de-rio-branco-do-ivai-pr-retifica-processo-seletivo
@@ -29,7 +32,7 @@ AVISO taxa impossível (R$ 1627.28), não mostrada: taboao-da-serra-sp-vagas-par
 AVISO taxa impossível (R$ 4231.6), não mostrada: uem-pr-abre-selecao-para-tecnico-em-laboratorio-com-salario-de-4-2-mil
 AVISO taxa impossível (R$ 2125.02), não mostrada: prefeitura-de-cajamar-sp-retifica-um-dos-editais-de-concursos-publicos
 AUDITORIA: 0 erros, 28 para conferir, 1 info (ver auditoria.txt)
-concursos nas cidades: 143831 (no ar: 143798) · detalhes: 143066 (no ar: 143024)
-levantamento estadual/municipal: 1167 (no ar: 1157)
+concursos nas cidades: 143888 (no ar: 143831) · detalhes: 143146 (no ar: 143066)
+levantamento estadual/municipal: 1189 (no ar: 1167)
 sintaxe conferida com o Node em 82 arquivos
 OK: pode publicar

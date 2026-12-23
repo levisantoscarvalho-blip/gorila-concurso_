@@ -902,3 +902,25 @@ RJ|UFF - Universidade Federal Fluminense|-|1|Professor substituto (Superior)|27/
 MG|IFSULDEMINAS - Instituto Federal de Educação, Ciência e Tecnologia do Sul de Minas Gerais|-|10|Vários Cargos (Superior)|24/01/2027|ifsuldeminas-mg-abre-selecao-para-programa-de-aprimoramento-em-medicina-veterinaria
 PR|UENP - Universidade Estadual do Norte do Paraná|-|57|Professor de Ensino Superior (Superior)|15/01/2027>11/02/2027|uenp-pr-abre-57-vagas-para-professor-de-ensino-superior
 RS|CISGA - Consórcio Intermunicipal de Desenvolvimento Sustentável da Serra Gaúcha|-|5|Analista Ambiental (Superior)|15/01/2027|cisga-rs-abre-processo-seletivo-com-ate-cinco-vagas-para-analistas-ambientais
+AM|UFAM - Universidade Federal do Amazonas|-|10|Profissional Técnico Especializado em Linguagem de Sinais Nível Superior (Superior)|11/01/2027|ufam-am-abre-selecao-para-tecnicos-em-linguagem-de-sinais-com-10-vagas-profissionais
+CE|ISGH - Instituto de Saúde e Gestão Hospitalar|-|2|Médico, Supervisor de Atendimento ao Cliente (Superior)|29/12/2026|isgh-ce-abre-selecao-para-cargos-de-nivel-superior-com-remuneracao-de-10561
+MA|IFMA - Instituto Federal de Educação, Ciência e Tecnologia do Maranhão|-|2|Professor Visitante, Professor Visitante Estrangeiro (Superior)|09/02/2027|ifma-ma-abre-processo-seletivo-para-professores-visitantes-com-salarios-de-ate-26-3-mil
+MA|Senac - Serviço Nacional de Aprendizagem Comercial|-|6|Vários Cargos (Médio / Técnico / Superior)|28/12/2026|senac-ma-abre-processo-seletivo-com-salarios-de-ate-7289
+PB|UEPB - Universidade Estadual da Paraíba|-|1|Professor Substituto (Superior)|25/01/2027>05/02/2027|uepb-pb-abre-processo-seletivo-para-professor-substituto-de-letras
+PE|PGE - Procuradoria-Geral do Estado de Pernambuco|-|26|Estagiário (Superior)|28/12/2026|pge-pe-abre-processo-seletivo-para-estagio-em-direito-com-26-vagas
+PI|IMPA - Instituto de Matemática Pura e Aplicada|-|3|Professor (Superior)|25/01/2027|impa-pi-abre-processo-seletivo-para-professores-com-salarios-de-ate-24496
+SP|Instituto de Estudos e Pesquisas Humaniza|-|73|Vários Cargos (Fundamental / Médio / Técnico / Superior)|04/01/2027|instituto-humaniza-sp-abre-processo-seletivo-com-73-vagas-para-a-area-da-saude
+SP|Unifesp - Universidade Federal de São Paulo|-|1|Professor Substituto A (Superior)|07/01/2027|unifesp-sp-abre-processo-seletivo-para-professor-substituto-na-baixada-santista
+SP|Unifesp - Universidade Federal de São Paulo|-|1|Professor substituto do magistério superior (Superior)|28/12/2026>26/01/2027|unifesp-sp-abre-vaga-para-professor-substituto-em-engenharia-quimica
+RJ|UFF - Universidade Federal Fluminense|-|2|Professor Substituto (Superior)|04/01/2027>04/02/2027|uff-rj-abre-processos-seletivos-para-professores-de-historia-e-linguistica
+RJ|UFF - Universidade Federal Fluminense|-|1|Professor Substituto (Superior)|29/12/2026>15/01/2027|uff-rj-abre-selecao-para-professor-substituto-com-salario-superior-a-6-mil
+MG|SMSA - Secretaria Municipal de Saúde e HOB - Hospital Metropolitano Odilon Behrens|-|45|Médico (Superior)|12/04/2027>12/05/2027|smsa-e-hospital-odilon-behrens-mg-abrem-concurso-com-45-vagas-para-medicos
+ES|Ufes - Universidade Federal do Espírito Santo|-|25|Professor do Magistério Superior, Professor do Ensino Básico, Técnico e Tecnológico (Superior)|11/01/2027>10/02/2027|ufes-es-abre-concurso-com-25-vagas-para-professores-de-diferentes-niveis-de-ensino
+PR|FUNPAR - Fundação da Universidade Federal do Paraná para o Desenvolvimento da Ciência, da Tecnologia e da Cultura|-|1|Auxiliar Administrativo (Superior)|23/12/2026|funpar-pr-abre-vaga-para-auxiliar-administrativo-com-pacote-atrativo-de-beneficios
+PR|UENP - Universidade Estadual do Norte do Paraná|-|20|Professor de Ensino Superior (Superior)|28/01/2027>10/03/2027|uenp-pr-abre-concurso-com-20-vagas-para-professores-de-ensino-superior
+PR|UFPR - Universidade Federal do Paraná|-|1|Professor de Magistério Superior (Superior)|20/01/2027|ufpr-pr-abre-concurso-para-professor-de-radiologia-odontologica-e-imaginologia
+RS|IFRS - Instituto Federal de Educação, Ciência e Tecnologia do Rio Grande do Sul - Campus Alvorada|-|1|Professor substituto (Superior)|06/01/2027|ifrs-rs-abre-selecao-para-professor-substituto-de-matematica-no-campus-alvorada
+RS|Unipampa - Universidade Federal do Pampa|-|3|Professor Substituto (Superior)|06/01/2027|unipampa-rs-abre-processo-seletivo-para-professores-substitutos-em-dois-campi
+DF|SEEDF - Secretaria de Estado de Educação do Distrito Federal|-|2650|Vários Cargos (Superior)|26/01/2027>08/03/2027|seedf-df-abre-concurso-para-carreiras-de-magisterio-e-gestao-educacional
+GO|UFG - Universidade Federal de Goiás|-|22|Professor substituto (Superior)|06/01/2027|ufg-go-abre-processo-seletivo-simplificado-com-22-vagas-para-professor-substituto
+MT|IFMT - Instituto Federal de Educação, Ciência e Tecnologia de Mato Grosso|-|1|Professor visitante ou visitante estrangeiro (Superior)|10/01/2027|ifmt-mt-abre-processo-seletivo-para-professor-visitante-com-remuneracao-de-ate-8340
