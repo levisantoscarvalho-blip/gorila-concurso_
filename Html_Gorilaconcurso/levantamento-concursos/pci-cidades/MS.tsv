@@ -165,7 +165,7 @@ aral-moreira	Aral Moreira	Prefeitura de Aral Moreira	Auxiliar de Educação Infa
 aral-moreira	Aral Moreira	Prefeitura de Aral Moreira	Auxiliar da Educação Infantil	Ensino Médio	16			2014-02-25	prefeitura-de-aral-moreira-ms-retifica-edital-01-2014-para-auxiliar-de-educacao-infantil	ea
 aral-moreira	Aral Moreira	Prefeitura de Aral Moreira	Vários Cargos	Fundamental / Médio / Superior	204			2012-02-17	prefeitura-de-aral-moreira-ms-abre-204-vagas-para-diversos-cargos-e-niveis	ea
 aral-moreira	Aral Moreira	Prefeitura de Aral Moreira	Vários Cargos	Fundamental / Médio / Superior	86			2007-04-13	prefeitura-de-aral-moreira-ms-oferece-86-vagas	ea
-bandeirantes	Bandeirantes	Prefeitura de Bandeirantes	Professor, Professor Intérprete de Libras	Superior	0	CR		2027-01-08	prefeitura-de-bandeirantes-ms-abre-selecao-para-cadastro-reserva-de-professores-temporarios	na
+bandeirantes	Bandeirantes	Prefeitura de Bandeirantes	Professor, Professor Intérprete de Libras	Superior	0	CR		2027-01-07	prefeitura-de-bandeirantes-ms-abre-selecao-para-cadastro-reserva-de-professores-temporarios	na
 bandeirantes	Bandeirantes	Prefeitura de Bandeirantes	Gestor de Ações Assistenciais I	Superior	0	CR		2026-07-29	prefeitura-de-bandeirantes-ms-abre-selecao-para-assistente-social-e-psicologo	ea
 bandeirantes	Bandeirantes	Câmara de Bandeirantes	Vários Cargos	Fundamental / Médio / Técnico / Superior	6			2026-04-06	camara-de-bandeirantes-ms-retifica-concurso-publico-com-salarios-de-ate-5-mil	ea
 bandeirantes	Bandeirantes	Prefeitura de Bandeirantes	Vários Cargos	Fundamental / Médio / Técnico / Superior	0			2026-03-27	prefeitura-de-bandeirantes-ms-abre-processo-seletivo-com-salarios-de-ate-19-6-mil	ea
@@ -1011,8 +1011,9 @@ douradina	Douradina	Prefeitura de Douradina	Vários Cargos	Fundamental / Superio
 dourados	Dourados	UFGD - Universidade Federal da Grande Dourados	Professor visitante	Superior	14			2027-01-15	ufgd-ms-abre-selecao-para-professores-visitantes-com-salarios-que-superam-13-mil	na
 dourados	Dourados	UFGD - Universidade Federal da Grande Dourados	Professor substituto	Superior	16			2027-01-15	ufgd-ms-abre-selecao-para-professor-substituto-com-salarios-de-ate-8-3-mil	na
 dourados	Dourados	SEMS - Secretaria Municipal de Saúde	Enfermagem, Psicologia, Serviço Social	Superior	9			2027-01-08	prefeitura-de-dourados-ms-abre-selecao-para-residencia-em-saude-mental-com-bolsa-superior-a-4-mil	na
-dourados	Dourados	SEMED - Secretaria Municipal de Educação de Dourados	Professor de Apoio Pedagógico Educacional, Professor	Médio / Superior	0			2026-12-23	prefeitura-de-dourados-ms-abre-selecoes-para-professores-na-rede-municipal	na
-dourados	Dourados	SEMED - Secretaria Municipal de Educação de Dourados	Professor de Apoio Pedagógico Educacional	Superior	0			2026-12-21	semed-dourados-ms-abre-processo-seletivo-para-professores-de-apoio-pedagogico	ea
+dourados	Dourados	SEMED - Secretaria Municipal de Educação de Dourados	Agente de Apoio Educacional (Servente e Zelador)	Fundamental	0	CR		2026-12-29	semed-de-dourados-ms-abre-processo-seletivo-para-servente-e-zelador	na
+dourados	Dourados	SEMED - Secretaria Municipal de Educação de Dourados	Professor de Apoio Pedagógico Educacional, Professor	Médio / Superior	0			2026-12-23	prefeitura-de-dourados-ms-abre-selecoes-para-professores-na-rede-municipal	ea
+dourados	Dourados	SEMED - Secretaria Municipal de Educação de Dourados	Professor de Apoio Pedagógico Educacional	Superior	0			2026-12-23	semed-dourados-ms-prorroga-processo-seletivo-para-professores-de-apoio-pedagogico	ea
 dourados	Dourados	Semed - Secretaria Municipal de Educação de Dourados	Professor	Superior	0			2026-12-11	semed-de-dourados-ms-abre-processos-seletivos-para-professores-com-salarios-de-ate-7301	ea
 dourados	Dourados	SEMED - Secretaria Municipal de Educação	Agente de Apoio Educacional	Fundamental	0			2026-12-11	semed-de-dourados-ms-abre-processo-seletivo-para-agente-de-apoio-educacional	ea
 dourados	Dourados	FUNSAUD - Fundação de Serviços de Saúde de Dourados	Vários Cargos	Fundamental / Médio / Técnico / Superior	0	CR		2026-11-05	funsaud-ms-abre-processo-seletivo-para-cadastro-de-reserva	ea
@@ -1207,7 +1208,6 @@ dourados	Dourados	FUNSAUD - Fundação de Serviços de Saúde de Dourados	Vário
 dourados	Dourados	FUMSAHD	Médicos	Superior	20			2014-10-07	fumsahd-de-dourados-ms-retifica-edital-com-vagas-medicas-para-o-hu-ufgd	ea
 dourados	Dourados	FUNSAUD - Fundação de Serviços de Saúde de Dourados	Vários Cargos	Fundamental / Médio / Superior	28			2014-08-10	funsaud-ms-abre-certame-com-mais-de-20-vagas	ea
 dourados	Dourados	UFGD - Universidade Federal da Grande Dourados	Professor Substituto	Superior	0			2014-06-20	ufgd-ms-retifica-mais-uma-vez-selecao-28-2014-para-professor-substituto	ea
-dourados	Dourados	UEMS - Universidade Estadual de Mato Grosso do Sul	Professores	Superior	0			2014-05-30	uems-abre-seletiva-para-professores-no-campus-de-dourados	ea
 eldorado	Eldorado	Secretaria Municipal de Educação, Esporte e Cultura de Eldorado	Professor, Profissional de Apoio Escolar, Monitor Escolar	Médio / Superior	0	CR		2026-11-16	prefeitura-de-eldorado-ms-abre-selecao-para-profissionais-da-educacao	ea
 eldorado	Eldorado	Prefeitura de Eldorado	Psicólogo, Assistente Social	Superior	2			2026-05-16	prefeitura-de-eldorado-ms-abre-processo-seletivo-para-assistente-social-e-psicologo	ea
 eldorado	Eldorado	Prefeitura de Eldorado	Trabalhador Braçal	Fundamental	4			2026-04-20	prefeitura-de-eldorado-ms-abre-vagas-em-processo-seletivo-para-trabalhador-bracal	ea
