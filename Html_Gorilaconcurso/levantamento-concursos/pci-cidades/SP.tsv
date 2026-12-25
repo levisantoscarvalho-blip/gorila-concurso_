@@ -1457,6 +1457,7 @@ aracariguama	Araçariguama	Prefeitura de Araçariguama	Guarda Municipal	Ensino M
 aracariguama	Araçariguama	Prefeitura de Araçariguama	Vários Cargos	Fundamental / Médio / Superior	56			2012-04-16	retificacao-i-do-edital-003-2012-de-aracariguama-sp-e-publicada	ea
 aracariguama	Araçariguama	Prefeitura de Araçariguama	Vários Cargos	Fundamental / Médio / Superior	164			2012-04-09	prefeitura-de-aracariguama-sp-oferece-salarios-de-ate-3-mil-em-concurso	ea
 aracariguama	Araçariguama	Prefeitura de Araçariguama	Vários Cargos	Fundamental / Médio / Superior	447			2008-03-20	447-vagas-de-ate-1730-para-a-prefeitura-de-aracariguama-sp	ea
+aracatuba	Araçatuba	Unesp - Universidade Estadual Paulista	Professor substituto	Superior	1			2027-01-18	unesp-aracatuba-sp-abre-concurso-para-professor-de-ciencias-humanas-e-sociais-na-faculdade-de-odontologia	na
 aracatuba	Araçatuba	Unesp - Universidade Estadual Paulista Júlio de Mesquita Filho	Professor titular	Superior	1			2027-01-14	unesp-sp-concurso-publico-oferece-vaga-para-professor-titular-com-salario-de-25261	na
 aracatuba	Araçatuba	Unesp - Universidade Estadual Paulista	Professor Substituto	Superior	2			2026-12-18	unesp-aracatuba-sp-abre-concurso-para-professores-substitutos-em-odontologia	ea
 aracatuba	Araçatuba	Unesp - Universidade Estadual Paulista	Professor substituto	Superior	2			2026-12-14	unesp-sp-abre-concursos-para-professor-substituto-em-aracatuba	ea
@@ -1656,7 +1657,6 @@ aracatuba	Araçatuba	Fatec - Faculdade de Tecnologia - Araçatuba	Professor de E
 aracatuba	Araçatuba	Etec - Escola Técnica - Araçatuba	Professor de Ensino Médio e Técnico	Superior	0			2021-10-13	etec-de-aracatuba-sp-abre-tres-novos-processos-seletivos	ea
 aracatuba	Araçatuba	Diretoria de Ensino - Região de Araçatuba	Agentes de Organização Escolar	Ensino Médio	4			2021-09-24	em-aracatuba-sp-a-diretoria-de-ensino-divulga-novo-processo-seletivo	ea
 aracatuba	Araçatuba	ETEC - Escola de Tecnologia - Araçatuba	Professores de Ensino Médio - Técnico	Superior	0			2021-09-24	etec-de-aracatuba-anuncia-quatro-processos-seletivos-para-docentes	ea
-aracatuba	Araçatuba	Prefeitura de Araçatuba	Professor de Ensino Básico I - PEB I	Superior	50			2021-09-20	prefeitura-de-aracatuba-sp-divulga-retificacao-de-novo-processo-seletivo-com-50-vagas	ea
 aracoiaba-da-serra	Araçoiaba da Serra	Prefeitura de Araçoiaba da Serra	Cuidador	Ensino Médio	1			2026-11-13	prefeitura-de-aracoiaba-da-serra-sp-abre-processo-seletivo-para-cuidador	ea
 aracoiaba-da-serra	Araçoiaba da Serra	Prefeitura de Araçoiaba da Serra	Motorista	Fundamental	1			2026-11-04	prefeitura-de-aracoiaba-da-serra-sp-abre-vaga-para-motorista-de-transporte-coletivo	ea
 aracoiaba-da-serra	Araçoiaba da Serra	Prefeitura de Araçoiaba da Serra	Vários Cargos	Médio / Superior	0	CR		2026-10-26	prefeitura-de-aracoiaba-da-serra-sp-abre-selecao-para-cadastro-de-reserva-na-area-da-educacao	ea
@@ -23399,6 +23399,7 @@ poloni	Poloni	Câmara de Poloni	Contador Legislativo	Superior	1			2017-09-28	cam
 poloni	Poloni	Prefeitura de Polini	Médicos	Superior	3			2016-04-24	prefeitura-de-poloni-sp-realiza-concurso-publico-para-contratacao-de-medicos	ea
 poloni	Poloni	Prefeitura de Poloni	Médicos Ambulatorial e Plantonista	Superior	10			2015-04-26	prefeitura-de-poloni-sp-abre-concurso-com-vagas-para-medicos	ea
 poloni	Poloni	Prefeitura de Poloni	Vários Cargos	Fundamental / Médio / Superior	56			2012-01-20	prorrogadas-as-inscricoes-para-o-concurso-de-poloni-sp	ea
+pompeia	Pompéia	Prefeitura de Pompéia	Vários Cargos	Médio / Superior	0	CR	2026-12-28	2027-01-07	prefeitura-de-pompeia-sp-abre-processo-seletivo-para-profissionais-da-educacao	na
 pompeia	Pompéia	SAAE - Serviço Autônomo de Água e Esgoto de Pompeia	Vários Cargos	Fundamental	12			2026-05-27	saae-de-pompeia-sp-abre-concurso-com-12-vagas-para-nivel-fundamental	ea
 pompeia	Pompéia	Prefeitura de Pompéia	Vários Cargos	Superior	0			2025-12-21	prefeitura-de-pompeia-sp-abre-novo-processo-seletivo-para-professor	ea
 pompeia	Pompéia	Fatec - Faculdade de Tecnologia - Pompéia	Professor de Ensino Superior	Superior	2			2025-12-16	fatec-pompeia-sp-abre-inscricoes-para-dois-editais-de-processos-seletivos	ea
@@ -29736,6 +29737,7 @@ sao-paulo	São Paulo	USP - Universidade de São Paulo	Professor Doutor	Superior	
 sao-paulo	São Paulo	Seduc - Secretaria da Educação do Estado de São Paulo	Professor de Ensino Fundamental e Médio	Superior	5000			2027-02-15	seduc-sp-concurso-publico-oferece-5000-vagas-para-professores-de-ensino-fundamental-e-medio	da
 sao-paulo	São Paulo	USP - Instituto de Biociências da Universidade de São Paulo	Professor Doutor	Superior	1			2027-02-12	usp-sp-abre-concurso-publico-para-professor-doutor-com-salario-de-16994	na
 sao-paulo	São Paulo	USP - Universidade de São Paulo	Professor Titular	Superior	1			2027-02-06	usp-abre-concurso-publico-para-professor-titular-nas-areas-de-lepidoptera-e-diptera	na
+sao-paulo	São Paulo	Com8ºDN - Comando do 8º Distrito Naval	Vários Cargos	Médio / Técnico	9			2027-02-03	comando-do-8-distrito-naval-sp-abre-selecao-para-o-servico-militar-voluntario-com-9-vagas-de-nivel-medio-tecnico	na
 sao-paulo	São Paulo	FMVZ-USP - Faculdade de Medicina Veterinária e Zootecnia da Universidade de São Paulo	Professor Titular	Superior	1			2027-02-01	fmvz-usp-sp-abre-concurso-publico-para-professor-titular-com-salario-de-25261	na
 sao-paulo	São Paulo	USP - Escola Politécnica da Universidade de São Paulo	Professor Doutor	Superior	1			2027-02-01	escola-politecnica-da-usp-sp-abre-vaga-para-professor-doutor-com-salario-de-16994	na
 sao-paulo	São Paulo	USP - Universidade de São Paulo	Professor Doutor	Superior	1			2027-01-22	usp-abre-concurso-publico-para-professor-doutor-na-area-de-enfermagem-em-saude-coletiva	na
@@ -29752,6 +29754,7 @@ sao-paulo	São Paulo	IFSP - Instituto Federal de Educação, Ciência e Tecnolog
 sao-paulo	São Paulo	IFSP - Instituto Federal de Educação, Ciência e Tecnologia de São Paulo	Técnico de Laboratório, Analista de Tecnologia da Informação, Engenheiro de Segurança do Trabalho	Técnico / Superior	6			2027-01-04	ifsp-abre-concurso-publico-para-cargos-tecnico-administrativos	na
 sao-paulo	São Paulo	HFASP - Hospital de Força Aérea de São Paulo	Vários Cargos	Superior	12			2027-01-04	hfasp-sp-abre-selecao-para-residencia-multiprofissional	na
 sao-paulo	São Paulo	Hospital Dr. Arnaldo	Vários Cargos	Superior	1			2026-12-27	hospital-dr-arnaldo-sp-abre-vaga-para-residencia-medica-em-oncologia-clinica	na
+sao-paulo	São Paulo	ETEC - Escola Técnica Estadual Parque Belém	Auxiliar de Docente	Técnico / Superior	1			2026-12-24	ceeteps-sp-etec-parque-belem-abre-vaga-para-auxiliar-de-docente-na-area-da-saude	ea
 sao-paulo	São Paulo	SME - Secretaria Municipal de Educação de São Paulo	Vários Cargos	Médio / Superior	0			2026-12-23	sme-sao-paulo-sp-abre-selecao-para-cadastro-reserva-de-professores-temporarios	ea
 sao-paulo	São Paulo	IPA - Instituto de Pesquisas Ambientais	Pesquisador Científico I A	Superior	98			2026-12-22	ipa-sp-abre-concurso-publico-para-pesquisadores-cientificos	ea
 sao-paulo	São Paulo	SP-Águas - Agência de Águas do Estado de São Paulo	Vários Cargos	Superior	190			2026-12-21	sp-aguas-sp-abre-concurso-publico-com-salarios-de-ate-12070	ea
@@ -29910,8 +29913,6 @@ sao-paulo	São Paulo	Etec Sebrae - Escola Técnica Estadual Sebrae	Auxiliar de D
 sao-paulo	São Paulo	ETEC - Escola Técnica Estadual de Itaquera	Professor de ensino médio e técnico	Superior	0	CR		2026-01-27	etec-publica-processo-seletivo-para-cadastro-reserva-de-professor-em-sao-paulo-sp	ea
 sao-paulo	São Paulo	ETEC - Escola Técnica Estadual Mandaqui	Auxiliar de Docente	Técnico / Superior	2			2026-01-27	etec-de-sao-paulo-abre-dois-processos-seletivos-para-cargo-de-auxiliar-de-docente	ea
 sao-paulo	São Paulo	Etec - Escola Técnica Estadual Professora Doutora Doroti Quiomi Kanashiro Toyohara	Auxiliar de Docente	Médio / Técnico / Superior	1			2026-01-26	etec-professora-doutora-doroti-quiomi-kanashiro-toyohara-sp-abre-novo-processo-seletivo-para-auxiliar-de-docente	ea
-sao-paulo	São Paulo	ETEC - Escola Técnica Estadual Getúlio Vargas	Professor de ensino médio e técnico	Superior	0	CR		2026-01-26	etec-publica-processo-seletivo-para-cadastro-reserva-de-professores-em-sao-paulo-sp	ea
-sao-paulo	São Paulo	Etec - Escola Técnica Estadual Jornalista Roberto Marinho	Professor de Ensino Médio e Técnico	Superior	0	CR		2026-01-22	etec-jornalista-roberto-marinho-sp-divulga-abertura-de-processo-seletivo-para-professor	ea
 sao-pedro	São Pedro	Prefeitura de São Pedro	Vários Cargos	Superior	31			2026-12-27	prefeitura-de-sao-pedro-sp-abre-selecao-com-31-vagas-para-professores-de-nivel-superior	na
 sao-pedro	São Pedro	SAAESP - Serviço Autônomo de Água e Esgoto do Município de São Pedro	Vários Cargos	Fundamental / Médio / Superior	17			2026-07-21	saaesp-de-sao-pedro-sp-publica-edital-retificado-de-concurso-publico	ea
 sao-pedro	São Pedro	Etec - Escola Técnica Estadual Gustavo Teixeira	Professor de Ensino Médio e Técnico	Superior	0	CR		2026-01-29	etec-de-sao-pedro-sp-abre-inscricoes-para-seis-processos-seletivos	ea

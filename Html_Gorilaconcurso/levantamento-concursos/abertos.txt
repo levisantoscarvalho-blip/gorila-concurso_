@@ -936,3 +936,23 @@ MG|CISSUL/SAMU - Consórcio Intermunicipal de Saúde da Macrorregião do Sul de 
 MG|FAEPU - Fundação de Assistência, Estudo e Pesquisa de Uberlândia|-|CR|Vários Cargos (Fundamental / Médio / Técnico / Superior)|10/01/2027|faepu-mg-abre-processo-seletivo-para-o-hospital-regional-antonio-dias-em-patos-de-minas
 PR|UTFPR - Universidade Tecnológica Federal do Paraná|-|2|Professor do Magistério Federal Substituto (Superior)|28/12/2026>04/02/2027|utfpr-pr-abre-processo-seletivo-para-professores-substitutos-de-engenharia-e-matematica
 MT|Prefeitura de Santo Antônio do Leverger|-|120|Vários Cargos (Fundamental / Médio / Superior)|04/01/2027|prefeitura-de-santo-antonio-do-leverger-mt-retifica-processo-seletivo-com-120-vagas-e-cadastro-reserva
+AM|Com9ºDN - Comando do 9º Distrito Naval|-|35|Cabo, Marinheiro Especializado (Fundamental / Médio / Técnico)|03/02/2027|comando-do-9-distrito-naval-am-ro-abre-35-vagas-para-servico-militar-voluntario
+TO|UFT - Universidade Federal do Tocantins|-|13|Professor Substituto (Superior)|21/01/2027|uft-to-abre-processo-seletivo-para-contratacao-de-13-professores-substitutos
+BA|Com2ºDN - Comando do 2º Distrito Naval|-|65|Vários Cargos (Fundamental / Médio / Técnico)|03/02/2027|marinha-do-brasil-com2-dn-abre-selecao-com-65-vagas-para-pracas-temporarios-na-ba-e-se
+BA|Comando do 2º Distrito Naval da Marinha do Brasil|-|24|Oficiais Temporários (Superior)|11/01/2027|marinha-do-brasil-2-distrito-naval-prorroga-inscricoes-para-24-vagas-de-oficiais-temporarios-na-bahia
+CE|ISGH - Hospital Regional do Vale do Jaguaribe|-|2|Médico Cirurgião Torácico, Médico Radiologista (Superior)|31/12/2026|isgh-ce-abre-vagas-para-medicos-com-salarios-de-10117-no-hospital-regional-do-vale-do-jaguaribe
+CE|ISGH - Instituto de Saúde e Gestão Hospitalar|-|2|Analista Contábil I, Médico Cardiologista para Ecocardiograma (Superior)|31/12/2026|isgh-ce-prorroga-inscricoes-de-dois-dos-cinco-processos-seletivos
+CE|ISGH - Instituto de Saúde e Gestão Hospitalar|-|1|Analista de Desenvolvimento Humano II (Superior)|30/12/2026|isgh-ce-abre-vaga-e-cadastro-reserva-para-analista-de-desenvolvimento-humano-ii
+MA|UFMA - Universidade Federal do Maranhão|-|1|Professor visitante (Superior)|03/01/2027|ufma-ma-abre-processo-seletivo-para-professor-visitante-em-programa-de-pos-graduacao
+MA|UFMA - Universidade Federal do Maranhão|-|1|Professor visitante (Superior)|20/01/2027|ufma-ma-abre-vaga-para-professor-visitante-em-saude-coletiva
+PI|SimPIAUÍ - Seleções Integradas de Municípios do Piauí|-|1883|Vários Cargos (Fundamental / Médio / Técnico / Superior)|30/01/2027|simpiaui-pi-divulga-concursos-publicos-com-1883-vagas-em-29-municipios
+RN|Com3ºDN - Comando do 3º Distrito Naval da Marinha do Brasil|-|106|Vários Cargos (Fundamental / Médio / Técnico)|03/02/2027|marinha-do-brasil-rn-ce-pe-e-al-abre-selecao-com-106-vagas-de-nivel-fundamental-e-medio-tecnico
+SP|Comando do 8º Distrito Naval - Marinha do Brasil|-|39|Oficiais temporários RM2 (Superior)|11/01/2027|marinha-do-brasil-8-distrito-naval-prorroga-selecoes-com-39-vagas-de-oficiais-rm2-em-sp-e-pr
+SP|Unifesp - Universidade Federal de São Paulo|-|1|Professor substituto (Superior)|05/01/2027>03/02/2027|unifesp-sp-abre-vaga-para-professor-substituto-na-area-de-direito-e-metodologia-cientifica
+RJ|Marinha do Brasil|-|358|Vários Cargos (Fundamental / Médio / Técnico)|03/02/2027|comando-do-1-distrito-naval-rj-mg-es-abre-selecao-com-358-vagas-temporarias
+RJ|UENF - Universidade Estadual do Norte Fluminense Darcy Ribeiro|-|48|Apoio ao ensino (Superior)|08/01/2027|uenf-rj-retifica-selecao-com-48-vagas-para-bolsistas-de-apoio-ao-ensino
+RS|Com5ºDN - Comando do 5º Distrito Naval|-|27|Vários Cargos (Fundamental / Médio / Técnico)|03/02/2027|marinha-do-brasil-rs-e-sc-abre-27-vagas-para-servico-militar-voluntario-temporario
+RS|Comando do 5º Distrito Naval da Marinha do Brasil|-|6|Oficiais Temporários (Superior)|10/01/2027|marinha-do-brasil-5-distrito-naval-prorroga-selecao-com-6-vagas-para-oficiais-medicos-temporarios-no-rs
+DF|Com7ºDN - Comando do 7º Distrito Naval|-|37|Vários Cargos (Fundamental / Médio / Técnico)|03/02/2027|marinha-do-brasil-df-e-to-processo-seletivo-abre-37-vagas-para-pracas-temporarios
+MS|Comando do 6º Distrito Naval da Marinha do Brasil|-|14|Vários Cargos (Fundamental / Médio / Técnico)|03/02/2027|marinha-do-brasil-ms-abre-selecao-para-14-vagas-e-cadastro-de-reserva-no-6-distrito-naval
+MT|UFMT - Universidade Federal de Mato Grosso|-|112|Professor do Magistério Superior (Superior)|17/01/2027|ufmt-mt-reabre-inscricoes-de-concurso-publico-com-112-vagas-para-professores-em-5-campi
