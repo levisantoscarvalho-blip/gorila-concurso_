@@ -3019,6 +3019,7 @@ campo-belo	Campo Belo	SEDS - Secretaria de Estado de Defesa Social	Médico	Super
 campo-belo	Campo Belo	CEFET - Centro Federal de Educação Tecnológica	Professor Substituto	Superior	1			2011-02-13	cefet-mg-de-campo-belo-abre-vagas-para-professor-substituto-do-proeja	ea
 campo-belo	Campo Belo	Prefeitura de Campo Belo	Enfermeiro	Superior	13			2010-12-10	prefeitura-de-campo-belo-mg-oferece-13-vagas-para-enfermeiro-de-1852	ea
 campo-belo	Campo Belo	Prefeitura de Campo Belo	Vários Cargos	Fundamental / Médio / Superior	73			2008-05-11	73-vagas-para-a-prefeitura-de-campo-belo-mg	ea
+campo-do-meio	Campo do Meio	Prefeitura de Campo do Meio	Agente Comunitário de Saúde	Ensino Médio	7		2027-03-01	2027-04-01	prefeitura-de-campo-do-meio-mg-abre-selecao-para-agentes-comunitarios-de-saude-com-7-vagas	na
 campo-do-meio	Campo do Meio	Prefeitura de Campo do Meio	Vários Cargos	Fundamental / Médio / Técnico / Superior	226		2027-02-23	2027-03-23	prefeitura-de-campo-do-meio-mg-abre-concurso-publico-com-226-vagas	na
 campo-do-meio	Campo do Meio	Secretaria Municipal de Educação e Cultura de Campo do Meio	Diretor Escolar	Superior	0			2026-12-17	secretaria-de-educacao-de-campo-do-meio-mg-abre-selecao-para-diretores-escolares	ea
 campo-do-meio	Campo do Meio	Prefeitura de Campo do Meio	Vários Cargos	Fundamental / Médio / Superior	18			2018-10-30	prefeitura-de-campo-do-meio-mg-informa-novo-processo-seletivo	ea
@@ -3998,8 +3999,8 @@ claro-dos-pocoes	Claro dos Poções	Prefeitura de Claro dos Poções	Vários Car
 claro-dos-pocoes	Claro dos Poções	Prefeitura de Claro dos Poções	Agente Comunitário de Saúde	Ensino Médio	20			2013-08-26	prefeitura-de-claro-dos-pocoes-mg-seleciona-agente-comunitario-de-saude	ea
 claudio	Cláudio	Prefeitura de Cláudio	Vários Cargos	Fundamental / Médio / Técnico / Superior	99		2027-02-01	2027-03-02	prefeitura-de-claudio-mg-abre-concursos-com-99-vagas-e-salarios-de-ate-20-mil	na
 claudio	Cláudio	Prefeitura de Cláudio	Pedagogo, Professor da Educação Básica	Superior	35			2027-01-15	prefeitura-de-claudio-mg-abre-concurso-publico-para-cargos-de-nivel-superior-na-educacao	na
-claudio	Cláudio	Prefeitura de Cláudio	Fisioterapeuta	Superior	0			2026-12-30	prefeitura-de-claudio-mg-divulga-processo-seletivo-para-fisioterapeuta	na
-claudio	Cláudio	Prefeitura de Cláudio	Auxiliar Administrativo	Ensino Médio	1			2026-12-22	prefeitura-de-claudio-mg-abre-selecao-para-vaga-de-nivel-medio-e-cadastro-reserva	na
+claudio	Cláudio	UEMG - Universidade do Estado de Minas Gerais	Professor de Educação Superior	Superior	15		2026-12-28	2027-01-05	uemg-mg-abre-selecao-para-15-vagas-de-professor-de-educacao-superior-em-claudio	na
+claudio	Cláudio	Prefeitura de Cláudio	Auxiliar Administrativo	Ensino Médio	1			2026-12-22	prefeitura-de-claudio-mg-abre-selecao-para-vaga-de-nivel-medio-e-cadastro-reserva	ea
 claudio	Cláudio	Prefeitura de Cláudio	Médico	Superior	1			2026-11-26	prefeitura-de-claudio-mg-abre-processo-seletivo-com-vaga-para-medico-de-esf	ea
 claudio	Cláudio	Prefeitura de Cláudio - Secretaria Municipal de Educação	Vários Cargos	Fundamental / Médio / Superior	0	CR		2026-11-16	prefeitura-de-claudio-mg-abre-processo-seletivo-para-cadastro-de-reserva-na-educacao	ea
 claudio	Cláudio	Prefeitura de Cláudio	Auxiliar de Odontologia	Fundamental	1			2026-10-09	prefeitura-de-claudio-mg-abre-processo-seletivo-para-o-cargo-de-auxiliar-de-odontologia	ea
@@ -7065,7 +7066,8 @@ ibiraci	Ibiraci	MP - Ministério Público - Ibiraci	Estagiário - Direito	Superi
 ibiraci	Ibiraci	MP - Ministério Público - Ibiraci	Estagiário - Direito	Superior Incompleto	1			2015-06-08	mpe-mg-abre-vaga-para-estagiario-de-direito-em-ibiraci	ea
 ibiraci	Ibiraci	Câmara de Ibiraci	Vários Cargos	Médio / Superior	3			2014-02-21	camara-de-ibiraci-mg-retifica-concurso-01-2013-recepcionista-contador-e-advogado	ea
 ibiraci	Ibiraci	Prefeitura de Ibiraci	Vários Cargos	Fundamental / Médio / Superior	7			2012-01-31	ibiraci-mg-publica-retificacoes-i-ii-e-ii-do-concurso-001-2011	ea
-ibirite	Ibirité	IFMG - Instituto Federal de Educação, Ciência e Tecnologia de Minas Gerais	Professor Visitante	Superior	2		2026-12-23	2027-01-15	ifmg-mg-abre-processo-seletivo-para-professores-visitantes-em-ibirite	na
+ibirite	Ibirité	IFMG - Instituto Federal de Educação, Ciência e Tecnologia de Minas Gerais	Professor Visitante	Superior	2			2027-01-15	ifmg-mg-abre-processo-seletivo-para-professores-visitantes-em-ibirite	na
+ibirite	Ibirité	UEMG - Universidade do Estado de Minas Gerais	Professor de Educação Superior	Superior	60		2026-12-28	2027-01-05	uemg-mg-abre-60-vagas-para-professores-de-educacao-superior-em-ibirite	na
 ibirite	Ibirité	IFMG - Instituto Federal de Educação, Ciência e Tecnologia de Minas Gerais	Professor Substituto	Superior	1			2026-11-18	ifmg-abre-selecao-para-professor-substituto-de-engenharia-eletrica-e-eletronica-em-ibirite	ea
 ibirite	Ibirité	FHA - Fundação Helena Antipoff	Auxiliar de Serviços de Educação Básica, Analista Educacional	Fundamental / Superior	2			2026-06-08	fundacao-helena-antipoff-mg-abre-dois-novos-processos-seletivos	ea
 ibirite	Ibirité	FHA - Fundação Helena Antipoff	Analista Educacional ANE	Superior	1			2025-09-23	fha-mg-abre-novo-processo-seletivo-para-analista-educacional	ea
@@ -10735,6 +10737,7 @@ mendes-pimentel	Mendes Pimentel	Prefeitura de Mendes Pimentel	Vários Cargos	Fun
 mendes-pimentel	Mendes Pimentel	Prefeitura de Mendes Pimentel	Vários Cargos	Médio / Superior	30			2012-11-09	mendes-pimentel-mg-retifica-requisito-de-cargo-do-certame-001-2012	ea
 mendes-pimentel	Mendes Pimentel	Prefeitura de Mendes Pimentel	Vários Cargos	Fundamental / Médio / Superior	55			2010-02-12	prefeitura-de-mendes-pimentel-mg-oferece-55-vagas-de-ate-10500	ea
 mendes-pimentel	Mendes Pimentel	Prefeitura de Mendes Pimentel	Vários Cargos	Fundamental / Médio / Superior	160			2008-01-25	prefeitura-de-mendes-pimentel-mg-abrira-160-vagas	ea
+merces	Mercês	Prefeitura de Mercês	Agente de Combate às Endemias, Agente Comunitário de Saúde	Ensino Médio	25		2027-02-22	2027-03-23	prefeitura-de-merces-mg-abre-selecao-com-25-vagas-e-cadastro-reserva	na
 merces	Mercês	Prefeitura de Mercês	Agente Comunitário de Saúde, Agente de Combate às Endemias	Ensino Médio	30			2026-02-01	prefeitura-de-merces-mg-publica-processo-seletivo-com-30-vagas-para-profissionais-de-nivel-medio	ea
 merces	Mercês	MP - Ministério Público - Mercês	Estagiário - Direito	Superior Incompleto	1			2024-03-01	mp-mg-processo-seletivo-para-estagiarios-de-direito-e-divulgado-em-merces	ea
 merces	Mercês	TJ - Tribunal de Justiça - Mercês	Estagiário - Direito	Superior Incompleto	0			2023-09-15	tj-mg-promove-novo-processo-seletivo-de-estagio-na-comarca-de-merces	ea
@@ -16155,7 +16158,7 @@ santa-rita-de-minas	Santa Rita de Minas	Prefeitura de Santa Rita de Minas	Vário
 santa-rita-do-itueto	Santa Rita do Itueto	Prefeitura de Santa Rita do Itueto	Agente Comunitário da Saúde e de Endemias	Ensino Médio	11			2019-08-27	processo-seletivo-de-santa-rita-do-itueto-mg-e-publicado	ea
 santa-rita-do-itueto	Santa Rita do Itueto	Prefeitura de Santa Rita do Itueto	Vários Cargos	Fundamental / Médio / Superior	93			2012-10-07	93-vagas-com-salarios-de-ate-6-9-mil-na-prefeitura-de-santa-rita-do-itueto-mg	ea
 santa-rita-do-itueto	Santa Rita do Itueto	Câmara de Santa Rita do Ituêto	Ag. Administrativo e Aux. Serv. Gerais	Fundamental / Médio	2			2010-01-29	2-vagas-de-ate-691-para-camara-de-santa-rita-do-itueto-mg	ea
-santa-rita-do-sapucai	Santa Rita do Sapucaí	Câmara de Santa Rita do Sapucaí	Vários Cargos	Fundamental / Médio / Superior	12		2026-12-28	2027-01-26	camara-de-santa-rita-do-sapucai-mg-abre-concurso-publico-para-diversos-niveis	na
+santa-rita-do-sapucai	Santa Rita do Sapucaí	Câmara de Santa Rita do Sapucaí	Vários Cargos	Fundamental / Médio / Superior	13		2027-02-22	2027-03-23	camara-de-santa-rita-do-sapucai-mg-retifica-concurso-publico-com-13-vagas	na
 santa-rita-do-sapucai	Santa Rita do Sapucaí	Prefeitura de Santa Rita do Sapucaí	Vários Cargos	Alfabetizado / Fundamental / Médio / Técnico / Superior	153			2024-06-06	concursos-publico-com-153-vagas-tem-inscricoes-anunciadas-pela-prefeitura-de-santa-rita-do-sapucai-mg	ea
 santa-rita-do-sapucai	Santa Rita do Sapucaí	TJ - Tribunal de Justiça - Santa Rita do Sapucaí	Estagiário - Direito	Superior Incompleto	0			2024-03-15	tj-mg-divulga-novo-processo-seletivo-de-estagio-na-comarca-de-santa-rita-do-sapucai	ea
 santa-rita-do-sapucai	Santa Rita do Sapucaí	MP - Ministério Público - Santa Rita do Sapucaí	Estagiário - Direito	Superior Incompleto	1			2023-06-20	mp-mg-novo-processo-seletivo-para-estagiarios-de-direito-e-anunciado-em-santa-rita-do-sapucai	ea
