@@ -50,7 +50,7 @@ anori	Anori	Prefeitura de Anori	Agente Comunitário de Saúde e Agente de Combat
 anori	Anori	Prefeitura de Anori	Vários Cargos	Superior	147			2023-01-13	prefeitura-de-anori-am-anuncia-um-novo-processo-seletivo	ea
 anori	Anori	Prefeitura de Anori	Vários Cargos	Médio / Superior	345			2022-01-28	prefeitura-de-anori-am-divulga-processo-seletivo-com-345-vagas	ea
 anori	Anori	Prefeitura de Anori	Vários Cargos	Fundamental / Médio / Superior	188			2018-02-23	prefeitura-de-anori-am-divulga-processo-seletivo	ea
-apui	Apuí	Prefeitura de Apuí	Agente Comunitário de Saúde, Agente de Combate às Endemias, Microscopista	Médio / Técnico	2			2026-12-23	prefeitura-de-apui-am-abre-selecao-para-agente-de-saude-endemias-e-microscopista	na
+apui	Apuí	Prefeitura de Apuí	Agente Comunitário de Saúde, Agente de Combate às Endemias, Microscopista	Médio / Técnico	2			2026-12-23	prefeitura-de-apui-am-abre-selecao-para-agente-de-saude-endemias-e-microscopista	ea
 apui	Apuí	Prefeitura de Apuí	Agente Comunitário de Saúde, Agente de Combate à Endemias	Ensino Médio	7			2025-07-18	prefeitura-de-apui-am-lanca-processo-seletivo-com-salario-de-3-mil	ea
 apui	Apuí	Prefeitura de Apuí	Microscopista	Ensino Médio	5			2024-04-29	prefeitura-de-apui-am-anuncia-processo-seletivo-para-microscopista	ea
 apui	Apuí	Câmara de Apuí	Vários Cargos	Fundamental Incompleto / Fundamental / Médio / Técnico / Superior	0			2024-02-02	camara-municipal-de-apui-am-retifica-concurso-publico-com-12-vagas	ea
@@ -456,7 +456,9 @@ manaquiri	Manaquiri	Prefeitura de Manaquiri	Vários Cargos	Fundamental / Médio 
 manaquiri	Manaquiri	Prefeitura de Manaquiri	Vários Cargos	Fundamental / Médio / Superior	473			2014-11-30	prefeitura-de-manaquiri-am-retifica-novamente-edital-de-certame-com-mais-de-470-vagas	ea
 manaquiri	Manaquiri	Prefeitura de Manaquiri	Vários Cargos	Médio / Superior	248			2014-04-28	prefeitura-de-manaquiri-am-abre-processo-seletivo-com-mais-de-240-vagas	ea
 manaquiri	Manaquiri	Prefeitura de Manaquiri	Vários Cargos	Fundamental / Médio / Superior	455			2010-03-19	455-vagas-de-ate-6500-para-prefeitura-de-manaquiri-am	ea
-manaus	Manaus	UFAM - Universidade Federal do Amazonas	Professor substituto	Superior	78			2027-01-22	ufam-am-abre-processo-seletivo-para-78-vagas-de-professor-substituto-em-diversas-areas	na
+manaus	Manaus	Com9ºDN - Comando do 9º Distrito Naval	Cabo, Marinheiro Especializado	Fundamental / Médio / Técnico	35			2027-02-03	comando-do-9-distrito-naval-am-ro-abre-35-vagas-para-servico-militar-voluntario	na
+manaus	Manaus	UFAM - Universidade Federal do Amazonas	Professor substituto	Superior	77			2027-01-22	ufam-retifica-selecao-para-77-vagas-de-professor-substituto	na
+manaus	Manaus	UFAM - Universidade Federal do Amazonas	Profissional Técnico Especializado em Linguagem de Sinais Nível Superior	Superior	10			2027-01-11	ufam-am-abre-selecao-para-tecnicos-em-linguagem-de-sinais-com-10-vagas-profissionais	na
 manaus	Manaus	CRBM-4 - Conselho Regional de Biomedicina da 4ª Região	Agente Administrativo	Ensino Médio	1			2026-11-27	crbm-4-regiao-am-abre-processo-seletivo-para-agente-administrativo-em-manaus	ea
 manaus	Manaus	CRA - Conselho Regional de Administração do Amazonas	Vários Cargos	Médio / Superior	10			2026-10-23	cra-am-prorroga-inscricoes-de-concurso-publico-com-salarios-de-ate-3683-em-manaus	ea
 manaus	Manaus	MANAUSPREV - Manaus Previdência	Analista Previdenciário, Técnico Previdenciário	Médio / Técnico / Superior	17			2026-10-01	manaus-previdencia-am-prorroga-inscricoes-de-concurso-publico	ea
@@ -654,8 +656,6 @@ manaus	Manaus	TCE - Tribunal de Contas do Estado	Estagiários	Superior Incomplet
 manaus	Manaus	UFAM - Universidade Federal do Amazonas	Professor Substituto	Superior	5			2013-07-10	ufam-aumenta-numero-de-vagas-do-edital-005-013	ea
 manaus	Manaus	CRC - Conselho Regional de Contabilidade	Vários Cargos	Fundamental / Médio / Superior	6			2013-06-27	crc-am-abre-vagas-e-formacao-de-cadastro-de-reserva-do-quadro-de-pessoal	ea
 manaus	Manaus	AADES - Ag. Amazonense de Desenvolvimento Econômico e Social	Estagiários	Superior Incompleto	400			2013-06-17	aades-e-policia-civil-am-oferecem-400-vagas-de-estagio	ea
-manaus	Manaus	UEA - Universidade do Estado do Amazonas	Professor Temporário	Superior	6			2013-06-14	universidade-do-estado-do-amazonas-abre-6-vagas-para-professor-temporario	ea
-manaus	Manaus	Prefeitura de Manaus	Pedreiro e Servente	Fundamental	700			2013-05-27	prefeitura-de-manaus-am-abre-selecao-com-700-vagas-de-nivel-fundamental	ea
 manicore	Manicoré	Prefeitura de Manicoré	Professor, Pedagogo	Médio / Superior	613			2027-01-04	prefeitura-de-manicore-am-publica-novo-edital-de-selecao-com-613-vagas-para-a-educacao	na
 manicore	Manicoré	ICMBio - Instituto Chico Mendes de Conservação da Biodiversidade	Agente Temporário Ambiental	Fundamental	0	CR		2026-06-19	icmbio-am-abre-selecao-para-agentes-temporarios-ambientais-em-manicore	ea
 manicore	Manicoré	SEMADES - Secretaria Municipal de Meio Ambiente e Desenvolvimento Sustentável de Manicoré	Brigadista Ambiental	Fundamental	6			2026-05-11	prefeitura-de-manicore-am-abre-selecao-com-seis-vagas-para-brigadistas-ambientais	ea
@@ -744,7 +744,7 @@ novo-aripuana	Novo Aripuanã	Prefeitura de Novo Aripuanã	Vários Cargos	Superio
 novo-aripuana	Novo Aripuanã	Prefeitura de Novo Aripuanã	Vários Cargos	Fundamental / Médio / Superior	180			2013-06-17	novo-aripuana-am-retifica-numero-de-vagas-do-edital-002-2013	ea
 novo-aripuana	Novo Aripuanã	Prefeitura de Novo Aripuanã	Vários Cargos	Fundamental / Médio	92			2012-02-28	novo-aripuana-am-publica-errata-da-selecao-001-2012	ea
 novo-aripuana	Novo Aripuanã	Prefeitura de Novo Aripuanã	Vários Cargos	Fundamental / Médio / Superior	0				suspenso-edital-de-novo-aripuana-am	suspenso
-parintins	Parintins	Prefeitura de Parintins	Vários Cargos	Fundamental / Médio / Técnico / Superior	301		2026-12-21	2027-01-21	prefeitura-de-parintins-am-abre-concurso-com-301-vagas-imediatas-e-cadastro-reserva	na
+parintins	Parintins	Prefeitura de Parintins	Vários Cargos	Fundamental / Médio / Técnico / Superior	301			2027-01-21	prefeitura-de-parintins-am-abre-concurso-com-301-vagas-imediatas-e-cadastro-reserva	na
 parintins	Parintins	Prefeitura de Parintins	Vários Cargos	Fundamental / Médio / Superior	1330			2026-12-07	prefeitura-de-parintins-am-abre-selecao-com-vagas-para-diversos-niveis-e-salarios-de-ate-5130	ea
 parintins	Parintins	Prefeitura de Parintins	Agentes Comunitários de Saúde, Agentes de Combate as Endemias	Ensino Médio	289			2025-09-30	prefeitura-de-parintins-am-abre-edital-de-processo-seletivo-para-cargos-de-nivel-medio	ea
 parintins	Parintins	IFAM - Instituto Federal de Educação, Ciência e Tecnologia - Parintins	Vários Cargos	Superior	4			2025-08-21	ifam-lanca-edital-de-processo-seletivo-no-campus-de-parintins	ea
@@ -861,7 +861,7 @@ sao-gabriel-da-cachoeira	São Gabriel da Cachoeira	Prefeitura de São Gabriel da
 sao-gabriel-da-cachoeira	São Gabriel da Cachoeira	Prefeitura de São Gabriel da Cachoeira	Vários Cargos	Fundamental / Médio / Superior	933			2016-03-02	prefeitura-de-sao-gabriel-da-cachoeira-am-retifica-novamente-concurso-publico	ea
 sao-gabriel-da-cachoeira	São Gabriel da Cachoeira	Prefeitura de São Gabriel da Cachoeira	Vários Cargos	Fundamental / Médio / Superior	996			2014-02-01	sao-gabriel-da-cachoeira-am-retifica-selecao-para-professor-e-auxiliar	ea
 sao-gabriel-da-cachoeira	São Gabriel da Cachoeira	Prefeitura de São Gabriel da Cachoeira	Vários Cargos	Fundamental / Médio / Superior	414			2013-08-28	prefeitura-de-sao-gabriel-da-cachoeira-am-abre-selecao-com-mais-de-400-vagas	ea
-sao-paulo-de-olivenca	São Paulo de Olivença	Prefeitura de São Paulo de Olivença	Vários Cargos	Fundamental / Médio / Superior	538		2026-12-22	2027-01-08	prefeitura-de-sao-paulo-de-olivenca-am-abre-selecoes-com-538-vagas-na-educacao	na
+sao-paulo-de-olivenca	São Paulo de Olivença	Prefeitura de São Paulo de Olivença	Vários Cargos	Fundamental / Médio / Superior	538			2027-01-08	prefeitura-de-sao-paulo-de-olivenca-am-abre-selecoes-com-538-vagas-na-educacao	na
 sao-paulo-de-olivenca	São Paulo de Olivença	Prefeitura de São Paulo de Olivença	Vários Cargos	Fundamental / Médio / Superior	240			2025-01-31	prefeitura-de-sao-paulo-de-olivenca-am-abre-240-vagas-em-novos-processos-seletivos	ea
 sao-paulo-de-olivenca	São Paulo de Olivença	Câmara de São Paulo de Olivença	Vários Cargos	Fundamental / Médio	20			2024-06-12	concurso-publico-e-prorrogado-pela-camara-de-sao-paulo-de-olivenca-am	ea
 sao-paulo-de-olivenca	São Paulo de Olivença	Prefeitura de São Paulo de Olivença	Vários Cargos	Fundamental Incompleto / Fundamental / Médio	230			2024-02-02	prefeitura-de-sao-paulo-de-olivenca-am-abre-novo-processo-seletivo-com-230-vagas	ea

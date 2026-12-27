@@ -16,7 +16,7 @@ aparecida-do-rio-negro	Aparecida do Rio Negro	Prefeitura de Aparecida do Rio Neg
 aragominas	Aragominas	Prefeitura de Aragominas	Vários Cargos	Fundamental / Médio / Superior	85			2012-05-02	aragominas-to-baixa-numero-de-vagas-do-edital-001-2012	ea
 araguacema	Araguacema	Prefeitura de Araguacema	Vários Cargos	Fundamental / Médio / Superior	115			2016-12-16	prefeitura-de-araguacema-to-retifica-concurso-publico-com-mais-de-110-vagas	ea
 araguacu	Araguaçu				0					vazio
-araguaina	Araguaína	Prefeitura de Araguaína	Vários Cargos	Médio / Técnico / Superior	1456			2026-07-20	prefeitura-de-araguaina-to-retifica-editais-de-concursos-publicos	ea
+araguaina	Araguaína	Prefeitura de Araguaína	Vários Cargos	Médio / Técnico / Superior	1456			2026-07-20	prefeitura-de-araguaina-to-concurso-tem-suspensao-parcial-para-um-cargo	ea
 araguaina	Araguaína	UFNT - Universidade Federal do Norte do Tocantins	Professor Titular-Livre do Magistério Superior	Superior	1			2026-04-30	ufnt-to-abre-concurso-para-professor-titular-livre-com-remuneracao-acima-de-26-mil	ea
 araguaina	Araguaína	UFNT - Universidade Federal do Norte do Tocantins	Professor do Magistério Superior	Superior	24			2026-04-01	ufnt-to-abre-concurso-publico-com-24-vagas-para-professor-do-magisterio-superior	ea
 araguaina	Araguaína	IFTO - Instituto Federal de Educação, Ciência e Tecnologia do Tocantins	Professor Substituto	Superior	0	CR		2026-02-06	ifto-to-abre-processo-seletivo-para-professores-substitutos-no-campus-araguaina	ea
@@ -70,7 +70,7 @@ araguaina	Araguaína	Prefeitura de Araguaína	Vários Cargos	Fundamental / Médi
 araguana	Araguanã	Prefeitura de Araguanã	Visitador e Supervisor/Coordenador	Médio / Superior	2			2018-01-22	prefeitura-municipal-de-araguana-to-divulga-processo-seletivo-simplificado	ea
 araguana	Araguanã	Prefeitura de Araguanã	Coordenador de Cras e Psicólogo	Não informada	0			2017-12-22	prefeitura-municipal-de-araguana-to-anuncia-processo-seletivo-simplificado	ea
 araguana	Araguanã	Prefeitura de Araguanã	Vários Cargos	Fundamental / Médio / Superior	133			2010-01-05	133-vagas-de-ate-8000-para-prefeitura-de-araguana-to	ea
-araguatins	Araguatins	IFTO - Instituto Federal de Educação, Ciência e Tecnologia do Tocantins	Professor Substituto	Superior	0			2026-12-22	ifto-to-abre-processo-seletivo-para-professor-substituto-com-salario-de-ate-8992	na
+araguatins	Araguatins	IFTO - Instituto Federal de Educação, Ciência e Tecnologia do Tocantins	Professor Substituto	Superior	0			2026-12-22	ifto-to-abre-processo-seletivo-para-professor-substituto-com-salario-de-ate-8992	ea
 araguatins	Araguatins	Unitins - Universidade Estadual do Tocantins	Professor Temporário	Superior	0	CR		2026-11-05	unitins-to-abre-processo-seletivo-para-professores-do-curso-de-educacao-fisica	ea
 araguatins	Araguatins	Câmara de Araguatins	Vários Cargos	Fundamental / Médio / Técnico	14			2026-09-10	camara-de-araguatins-to-reabre-inscricoes-para-concurso-publico-com-14-vagas-imediatas	ea
 araguatins	Araguatins	IFTO - Instituto Federal de Educação, Ciência e Tecnologia do Tocantins	Professor Substituto	Superior	0	CR		2026-05-04	ifto-processo-seletivo-abre-cadastro-reserva-para-professores-no-campus-araguatins	ea
@@ -373,6 +373,7 @@ oliveira-de-fatima	Oliveira de Fátima	Câmara de Oliveira de Fátima	Auxiliar d
 oliveira-de-fatima	Oliveira de Fátima	Prefeitura de Oliveira de Fátima	Vários Cargos	Fundamental / Médio / Superior	81			2011-01-10	81-vagas-para-diversos-cargos-abertas-na-prefeitura-de-oliveira-fatima-to	ea
 oliveira-de-fatima	Oliveira de Fátima	Prefeitura de Oliveira de Fátima	Vários Cargos	Fundamental / Técnico / Superior	34				concurso-publico-da-prefeitura-de-oliveira-de-fatima-to-e-suspenso	suspenso
 palmas	Palmas	PCTO - Polícia Civil do Estado do Tocantins	Oficial Investigador de Polícia Civil, Delegado de Polícia Civil, Perito Oficial de Polícia Civil	Superior	452		2027-01-11	2027-02-01	policia-civil-do-estado-do-tocantins-pcto-abre-452-vagas-para-nivel-superior	na
+palmas	Palmas	UFT - Universidade Federal do Tocantins	Professor Substituto	Superior	13			2027-01-21	uft-to-abre-processo-seletivo-para-contratacao-de-13-professores-substitutos	na
 palmas	Palmas	CAU - Conselho de Arquitetura e Urbanismo do Tocantins	Vários Cargos	Médio / Superior	3			2026-11-09	cau-to-abre-concurso-publico-com-salarios-de-ate-9726	ea
 palmas	Palmas	SEDUC - Secretaria da Educação do Estado do Tocantins	Tutor de Polo, Professor Formador	Superior	46			2026-09-25	seduc-to-abre-processo-seletivo-para-professores-e-tutores-de-polo	ea
 palmas	Palmas	SES/TO - Secretaria de Estado da Saúde e SECAD/TO - Secretaria da Administração	Vários Cargos	Médio / Técnico / Superior	952			2026-09-17	governo-do-tocantins-to-retifica-edital-de-concurso-publico-e-prorroga-periodo-de-inscricao	ea

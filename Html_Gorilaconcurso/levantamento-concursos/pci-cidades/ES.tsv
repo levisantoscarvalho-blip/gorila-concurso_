@@ -239,8 +239,8 @@ alto-rio-novo	Alto Rio Novo	Prefeitura de Alto Rio Novo	Vários Cargos	Técnico 
 alto-rio-novo	Alto Rio Novo	Prefeitura de Alto Rio Novo	Estagiários	Superior Incompleto	10			2013-04-05	prefeitura-de-alto-rio-novo-es-abre-10-vagas-de-estagio	ea
 alto-rio-novo	Alto Rio Novo	Prefeitura de Alto Rio Novo	Professores	Magistério / Superior	0			2013-01-23	prefeitura-de-alto-rio-novo-es-anuncia-abertura-de-vagas-para-professores	ea
 alto-rio-novo	Alto Rio Novo	Prefeitura de Alto Rio Novo	Vários Cargos	Fundamental / Médio / Superior	53			2008-05-12	prefeitura-e-camara-de-alto-rio-novo-es-oferecem-55-vagas	ea
-anchieta	Anchieta	Prefeitura de Anchieta	Vários Cargos	Médio / Técnico / Superior	33			2026-12-21	prefeitura-de-anchieta-es-abre-concurso-com-ganhos-de-ate-7362	na
-anchieta	Anchieta	Prefeitura de Anchieta	Vários Cargos	Médio / Técnico / Superior	25			2026-12-21	prefeitura-de-anchieta-es-abre-concurso-com-salarios-de-ate-14000	na
+anchieta	Anchieta	Prefeitura de Anchieta	Vários Cargos	Médio / Técnico / Superior	33			2026-12-21	prefeitura-de-anchieta-es-abre-concurso-com-ganhos-de-ate-7362	ea
+anchieta	Anchieta	Prefeitura de Anchieta	Vários Cargos	Médio / Técnico / Superior	25			2026-12-21	prefeitura-de-anchieta-es-abre-concurso-com-salarios-de-ate-14000	ea
 anchieta	Anchieta	CIM Expandida Sul - Consórcio Público da Região Expandida Sul	Vários Cargos	Fundamental / Médio / Técnico	10			2026-12-02	cim-expandida-sul-es-abre-processo-seletivo-com-vagas-imediatas-e-cadastro-de-reserva	ea
 anchieta	Anchieta	Prefeitura de Anchieta	Guarda-vidas	Ensino Médio	34			2026-11-30	prefeitura-de-anchieta-es-abre-processo-seletivo-com-34-vagas-para-guarda-vidas	ea
 anchieta	Anchieta	Prefeitura de Anchieta	Professor de Educação Básica, Pedagogo	Superior	64			2026-10-07	prefeitura-de-anchieta-es-abre-concurso-publico-para-professores	ea
@@ -391,7 +391,7 @@ apiaca	Apiacá	Prefeitura de Apiacá	Professores	Superior	0			2013-07-19	prefeit
 apiaca	Apiacá	Prefeitura de Apiacá	Professores	Magistério / Superior	0			2013-07-19	prefeitura-de-apiaca-es-abre-selecao-com-vagas-temporarias-para-professores	ea
 apiaca	Apiacá	Prefeitura de Apiacá	Professores	Magistério / Superior	0			2013-03-07	prefeitura-de-apiaca-es-abre-processo-seletivo-para-profissionais-do-magisterio	ea
 apiaca	Apiacá	Prefeitura de Apiacá	Vários Cargos	Fundamental / Médio / Superior	0			2011-09-29	concurso-publico-para-diversos-cargos-na-prefeitura-de-apiaca-es	ea
-aracruz	Aracruz	Prefeitura de Aracruz	Guarda-Vidas	Fundamental	35			2026-12-21	prefeitura-de-aracruz-es-reabre-selecao-para-guarda-vidas	na
+aracruz	Aracruz	Prefeitura de Aracruz	Guarda-Vidas	Fundamental	35			2026-12-21	prefeitura-de-aracruz-es-reabre-selecao-para-guarda-vidas	ea
 aracruz	Aracruz	Câmara de Aracruz	Vários Cargos	Médio / Superior	9			2026-11-30	camara-de-aracruz-es-abre-concurso-publico-com-salarios-de-ate-6614	ea
 aracruz	Aracruz	Prefeitura de Aracruz	Professor de Educação Básica, Pedagogo	Superior	0	CR		2026-08-10	prefeitura-de-aracruz-es-seleciona-professores-e-pedagogos	ea
 aracruz	Aracruz	Prefeitura de Aracruz	Professor de Ensino Fundamental	Superior	2			2026-06-07	prefeitura-de-aracruz-es-abre-selecao-para-professor-de-lingua-inglesa	ea
@@ -583,7 +583,7 @@ barra-de-sao-francisco	Barra de São Francisco	Câmara de Barra de São Francisc
 barra-de-sao-francisco	Barra de São Francisco	Prefeitura de Barra de São Francisco	Agente Comunitário de Saúde	Fundamental	6			2013-04-26	prefeitura-de-barra-de-sao-francisco-es-abre-vagas-para-agente-de-saude	ea
 barra-de-sao-francisco	Barra de São Francisco	Prefeitura de Barra de São Francisco	Vários Cargos	Fundamental / Médio / Superior	9			2012-02-15	prefeitura-de-barra-de-sao-francisco-es-publica-edital-de-selecao-com-9-vagas	ea
 barra-de-sao-francisco	Barra de São Francisco	Prefeitura de Barra de São Francisco	Vários Cargos	Fundamental / Médio / Superior	327			2008-01-28	327-ofertas-de-trabalho-em-barra-de-sao-francisco-es	ea
-boa-esperanca	Boa Esperança	Prefeitura de Boa Esperança	Professor, Supervisor Escolar, Coordenador Escolar	Médio / Técnico / Superior	0			2026-12-22	prefeitura-de-boa-esperanca-es-abre-selecao-para-profissionais-do-magisterio	na
+boa-esperanca	Boa Esperança	Prefeitura de Boa Esperança	Professor, Supervisor Escolar, Coordenador Escolar	Médio / Técnico / Superior	0			2026-12-22	prefeitura-de-boa-esperanca-es-abre-selecao-para-profissionais-do-magisterio	ea
 boa-esperanca	Boa Esperança	Prefeitura de Boa Esperança	Vários Cargos	Médio / Superior	0	CR		2026-07-20	prefeitura-de-boa-esperanca-es-abre-processos-seletivos-para-formacao-de-cadastro-de-reserva	ea
 boa-esperanca	Boa Esperança	Prefeitura de Boa Esperança	Vários Cargos	Fundamental / Médio / Técnico / Superior	0	CR		2026-05-26	prefeitura-de-boa-esperanca-es-abre-processo-seletivo-para-formacao-de-cadastro-de-reserva	ea
 boa-esperanca	Boa Esperança	Prefeitura de Boa Esperança	Vários Cargos	Médio / Técnico / Superior	0			2026-03-19	prefeitura-de-boa-esperanca-es-abre-selecao-para-professores-e-coordenadores	ea
@@ -687,8 +687,8 @@ cachoeiro-de-itapemirim	Cachoeiro de Itapemirim	Prefeitura de Cachoeiro de Itape
 cachoeiro-de-itapemirim	Cachoeiro de Itapemirim	Prefeitura de Cachoeiro de Itapemirim	Professores	Superior	0			2010-11-30	prefeitura-de-cachoeiro-de-itapemirim-es-convoca-aprovados-em-concursos	ea
 cachoeiro-de-itapemirim	Cachoeiro de Itapemirim	Câmara de Cachoeiro do Itapemirim	Vários Cargos	Fundamental / Médio / Superior	24			2010-10-08	camara-de-cachoeiro-de-itapemirim-es-abre-24-vagas-para-varios-cargos	ea
 cachoeiro-de-itapemirim	Cachoeiro de Itapemirim	Prefeitura de Cachoeiro de Itapemirim	Vários Cargos	Fundamental / Médio / Superior	1050			2007-12-11	1050-vagas-em-cachoeiro-de-itapemirim-es	ea
-cariacica	Cariacica	SEME - Secretaria Municipal de Educação de Cariacica	Vários Cargos	Superior	0			2026-12-21	secretaria-municipal-de-educacao-de-cariacica-es-abre-processo-seletivo-para-professores-e-pedagogos	na
-cariacica	Cariacica	SEME - Secretaria Municipal de Educação de Cariacica	Vários Cargos	Superior	0	CR		2026-12-21	secretaria-municipal-de-educacao-de-cariacica-es-abre-selecao-para-cadastro-reserva-no-magisterio	na
+cariacica	Cariacica	SEME - Secretaria Municipal de Educação de Cariacica	Vários Cargos	Superior	0			2026-12-21	secretaria-municipal-de-educacao-de-cariacica-es-abre-processo-seletivo-para-professores-e-pedagogos	ea
+cariacica	Cariacica	SEME - Secretaria Municipal de Educação de Cariacica	Vários Cargos	Superior	0	CR		2026-12-21	secretaria-municipal-de-educacao-de-cariacica-es-abre-selecao-para-cadastro-reserva-no-magisterio	ea
 cariacica	Cariacica	IFES - Instituto Federal do Espírito Santo	Professor Substituto	Superior	2			2026-05-30	ifes-abre-processo-seletivo-com-vagas-para-professores-substitutos-no-campus-cariacica	ea
 cariacica	Cariacica	IFES - Instituto Federal do Espírito Santo	Professor Substituto	Superior	1			2026-04-05	ifes-abre-processo-seletivo-para-professor-substituto-de-matematica-no-campus-cariacica	ea
 cariacica	Cariacica	IFES - Instituto Federal do Espírito Santo	Professor Substituto	Superior	1			2026-03-18	ifes-abre-selecao-para-professor-substituto-na-area-de-atendimento-educacional-especializado	ea
@@ -772,7 +772,7 @@ cariacica	Cariacica	Prefeitura de Cariacica	Vários Cargos	Fundamental / Médio 
 cariacica	Cariacica	Prefeitura de Cariacica (IPC)	Vários Cargos	Médio / Superior	20			2007-08-28	inscricoes-reabertas-na-prefeitura-de-cariacica-es	ea
 cariacica	Cariacica	Câmara de Cariacica	Vários Cargos	Fundamental / Médio / Superior	12				camara-municipal-de-cariacica-es-mantem-suspensao-de-concurso-publico	suspenso
 cariacica	Cariacica	Prefeitura de Cariacica	Agente de Saúde Ambiental	Fundamental	100				cariacica-es-suspende-editais-n-003-2013-e-004-2013	suspenso
-castelo	Castelo	Prefeitura de Castelo	Vários Cargos	Fundamental / Médio	0			2026-12-21	prefeitura-de-castelo-es-abre-processo-seletivo-para-formacao-de-cadastro-reserva-em-diversas-areas	na
+castelo	Castelo	Prefeitura de Castelo	Vários Cargos	Fundamental / Médio	0			2026-12-21	prefeitura-de-castelo-es-abre-processo-seletivo-para-formacao-de-cadastro-reserva-em-diversas-areas	ea
 castelo	Castelo	Prefeitura de Castelo	Vários Cargos	Fundamental / Médio	0	CR		2026-10-14	prefeitura-de-castelo-es-abre-processo-seletivo-para-cadastro-de-reserva	ea
 castelo	Castelo	Prefeitura de Castelo	Borracheiro, Operador de Serviços Gerais, Motorista Categoria D	Fundamental	0	CR		2026-06-23	prefeitura-de-castelo-es-abre-processo-seletivo-para-profissionais-de-nivel-fundamental	ea
 castelo	Castelo	Prefeitura de Castelo	Vários Cargos	Fundamental / Médio / Técnico / Superior	0	CR		2026-05-19	prefeitura-de-castelo-es-abre-processo-seletivo-para-cadastro-de-reserva-em-diversos-cargos	ea
@@ -1046,7 +1046,7 @@ ecoporanga	Ecoporanga	Prefeitura de Ecoporanga	Farmacêutico	Não informada	1			
 ecoporanga	Ecoporanga	Prefeitura de Ecoporanga	Vários Cargos	Fundamental / Médio / Superior	179			2013-05-09	mais-de-175-vagas-com-salarios-de-ate-8-2-mil-na-prefeitura-em-ecoporanga-es	ea
 ecoporanga	Ecoporanga	Prefeitura de Ecoporanga	Vários Cargos	Fundamental / Médio / Superior	171			2012-02-27	ecoporanga-es-publica-retificacao-i-da-selecao-001-2012	ea
 fundao	Fundão	Prefeitura de Fundão	Instrutor I, Instrutor II	Médio / Superior	0			2027-01-08	prefeitura-de-fundao-es-abre-selecao-para-instrutores-de-nivel-medio-e-superior	na
-fundao	Fundão	Semed - Secretaria Municipal de Educação de Fundão	Vários Cargos	Fundamental / Médio	0			2026-12-21	prefeitura-de-fundao-es-abre-processo-seletivo-para-cadastro-reserva-na-educacao	na
+fundao	Fundão	Semed - Secretaria Municipal de Educação de Fundão	Vários Cargos	Fundamental / Médio	0			2026-12-21	prefeitura-de-fundao-es-abre-processo-seletivo-para-cadastro-reserva-na-educacao	ea
 fundao	Fundão	Semed - Secretaria Municipal de Educação de Fundão	Técnico-Pedagógico MaTP, Professor MaPA, Professor MaPB	Superior	0			2026-12-10	semed-de-fundao-es-abre-processo-seletivo-para-profissionais-da-educacao	ea
 fundao	Fundão	Prefeitura de Fundão	Guarda-Parque	Ensino Médio	4			2026-10-05	prefeitura-de-fundao-es-abre-processo-seletivo-para-guarda-parque	ea
 fundao	Fundão	Prefeitura de Fundão	Vários Cargos	Fundamental / Médio / Técnico / Superior	0	CR		2026-09-18	prefeitura-de-fundao-es-abre-processo-seletivo-para-cadastro-de-reserva-em-diversos-cargos	ea
@@ -1165,7 +1165,7 @@ governador-lindenberg	Governador Lindenberg	Prefeitura de Governador Lindenberg	
 governador-lindenberg	Governador Lindenberg	Prefeitura de Governador Lindenberg	Vários Cargos	Fundamental / Médio / Superior	31			2017-12-22	processos-seletivos-sao-abertos-pela-prefeitura-de-governador-lindenberg-es	ea
 governador-lindenberg	Governador Lindenberg	Prefeitura de Governador Lindenberg	Auditor Interno	Superior	2			2016-05-22	prefeitura-de-governador-lindenberg-es-anuncia-edital-de-concurso-publico	ea
 governador-lindenberg	Governador Lindenberg	Câmara de Governador Lindenberg	Vários Cargos	Fundamental / Médio / Superior	4			2011-12-23	camara-de-governador-lindenberg-es-abre-4-vagas-de-diferentes-niveis	ea
-guacui	Guaçuí	Prefeitura de Guaçuí	Vários Cargos	Superior	0			2026-12-21	prefeitura-de-guacui-es-abre-selecao-para-cadastro-reserva-na-educacao-com-salarios-de-ate-3206	na
+guacui	Guaçuí	Prefeitura de Guaçuí	Vários Cargos	Superior	0			2026-12-21	prefeitura-de-guacui-es-abre-selecao-para-cadastro-reserva-na-educacao-com-salarios-de-ate-3206	ea
 guacui	Guaçuí	Prefeitura de Guaçuí	Vários Cargos	Fundamental / Médio / Superior	39			2025-10-24	prefeitura-de-guacui-es-divulga-abertura-de-processo-seletivo-com-diversos-cargos	ea
 guacui	Guaçuí	Prefeitura de Guaçuí	Merendeira, Servente	Fundamental	2			2025-02-20	prefeitura-de-guacui-es-divulga-processo-seletivo-com-duas-vagas	ea
 guacui	Guaçuí	Prefeitura de Guaçuí	Vários Cargos	Superior	0			2024-03-18	prefeitura-de-guacui-es-tem-inscricoes-abertas-para-novo-processo-seletivo	ea
@@ -1866,7 +1866,7 @@ jeronimo-monteiro	Jerônimo Monteiro	Prefeitura de Jerônimo Monteiro	Vários Ca
 jeronimo-monteiro	Jerônimo Monteiro	Prefeitura de Jerônimo Monteiro	Vários Cargos	Fundamental / Médio / Superior	49			2011-08-23	prefeitura-de-jeronimo-monteiro-es-oferece-mais-de-40-vagas-em-diversos-niveis	ea
 jeronimo-monteiro	Jerônimo Monteiro	Prefeitura de Jerônimo Monteiro	Área da Educação	Magistério / Superior	0			2010-12-03	prefeitura-de-jeronimo-monteiro-es-abre-vagas-para-professores-temporarios	ea
 jeronimo-monteiro	Jerônimo Monteiro	Prefeitura de Jerônimo Monteiro (SAAE)	Vários Cargos	Fundamental / Superior	14				saae-de-jeronimo-monteiro-es-suspende-concurso-publico	suspenso
-joao-neiva	João Neiva	SAAE - Serviço Autônomo de Água e Esgoto de João Neiva	Vários Cargos	Fundamental / Médio / Técnico	11		2026-12-21	2027-01-08	saae-de-joao-neiva-es-abre-processo-seletivo-com-11-vagas-e-cadastro-reserva	na
+joao-neiva	João Neiva	SAAE - Serviço Autônomo de Água e Esgoto de João Neiva	Vários Cargos	Fundamental / Médio / Técnico	11			2027-01-08	saae-de-joao-neiva-es-abre-processo-seletivo-com-11-vagas-e-cadastro-reserva	na
 joao-neiva	João Neiva	Prefeitura de João Neiva	Vários Cargos	Fundamental / Médio	0			2026-12-17	prefeitura-de-joao-neiva-es-abre-processo-seletivo-para-o-setor-educacional	ea
 joao-neiva	João Neiva	Prefeitura de João Neiva	Professor Municipal Formador	Superior	1			2026-12-09	prefeitura-de-joao-neiva-es-abre-processo-seletivo-para-professor-formador-do-paes	ea
 joao-neiva	João Neiva	Prefeitura de João Neiva	Vários Cargos	Médio / Superior	1			2026-11-27	prefeitura-de-joao-neiva-es-abre-processo-seletivo-com-salarios-de-ate-4233	ea
@@ -2167,8 +2167,8 @@ mantenopolis	Mantenópolis	Prefeitura de Mantenópolis	Professores	Superior	0			
 mantenopolis	Mantenópolis	Prefeitura de Mantenópolis	Vários Cargos	Médio / Superior	0			2013-03-22	prefeitura-de-mantenopolis-es-abre-vagas-na-secretaria-da-educacao-e-cultura	ea
 mantenopolis	Mantenópolis	Prefeitura de Mantenópolis	Ag. Com. Saúde e Ag. Comb. Endemias	Fundamental	37			2011-07-08	37-vagas-de-agentes-de-saude-na-prefeitura-de-mantenopolis-es	ea
 mantenopolis	Mantenópolis	Prefeitura de Mantenópolis	Vários Cargos	Fundamental / Médio / Superior	189				prefeitura-de-mantenopolis-es-suspende-concurso-publico	suspenso
-marataizes	Marataízes	Prefeitura de Marataízes	Vários Cargos	Superior	134			2026-12-23	prefeitura-de-marataizes-es-abre-selecao-com-134-vagas-para-professores-e-pedagogos	na
-marataizes	Marataízes	Prefeitura de Marataízes	Vários Cargos	Superior	290			2026-12-23	prefeitura-de-marataizes-es-abre-selecao-com-290-vagas-para-profissionais-da-educacao-com-salarios-de-ate-5307	na
+marataizes	Marataízes	Prefeitura de Marataízes	Vários Cargos	Superior	134			2026-12-23	prefeitura-de-marataizes-es-abre-selecao-com-134-vagas-para-professores-e-pedagogos	ea
+marataizes	Marataízes	Prefeitura de Marataízes	Vários Cargos	Superior	290			2026-12-23	prefeitura-de-marataizes-es-abre-selecao-com-290-vagas-para-profissionais-da-educacao-com-salarios-de-ate-5307	ea
 marataizes	Marataízes	Prefeitura de Marataízes	Guarda-Vidas	Fundamental	40			2026-12-13	prefeitura-de-marataizes-es-abre-selecao-para-40-vagas-de-guarda-vidas	ea
 marataizes	Marataízes	Prefeitura de Marataízes	Vários Cargos	Fundamental / Médio / Superior	57			2026-12-10	prefeitura-de-marataizes-es-abre-selecao-com-57-vagas-e-salarios-de-ate-4-2-mil	ea
 marataizes	Marataízes	Prefeitura de Marataízes	Agente Comunitário de Saúde	Ensino Médio	33			2026-08-27	prefeitura-de-marataizes-es-retifica-selecao-para-agentes-comunitarios-de-saude	ea
@@ -2338,7 +2338,7 @@ muniz-freire	Muniz Freire	Prefeitura de Muniz Freire	Professor Regente	Superior	
 muniz-freire	Muniz Freire	Prefeitura de Muniz Freire	Auxiliar de Serviços Gerais	Fundamental Incompleto	15			2021-06-22	prefeitura-de-muniz-freire-es-abre-15-vagas-para-auxiliar-de-servicos-gerais	ea
 muniz-freire	Muniz Freire	Prefeitura de Muniz Freire	Professores Habilitados	Superior	4			2021-03-12	prefeitura-de-muniz-freire-es-realiza-processo-seletivo-para-professor	ea
 muniz-freire	Muniz Freire	Prefeitura de Muniz Freire	Professores	Superior	0			2014-11-28	prefeitura-de-muniz-freire-es-seleciona-professores	ea
-muqui	Muqui	Prefeitura de Muqui	Vários Cargos	Fundamental / Médio / Técnico / Superior	157			2026-12-21	prefeitura-de-muqui-es-retoma-concurso-publico-para-cargos-de-todos-os-niveis	na
+muqui	Muqui	Prefeitura de Muqui	Vários Cargos	Fundamental / Médio / Técnico / Superior	157			2026-12-21	prefeitura-de-muqui-es-retoma-concurso-publico-para-cargos-de-todos-os-niveis	ea
 muqui	Muqui	Câmara de Muqui	Vários Cargos	Fundamental / Médio / Superior	8			2010-10-18	8-vagas-para-varios-cargos-e-niveis-ofertadas-na-camara-de-muqui-es	ea
 muqui	Muqui	Prefeitura de Muqui	Agente Comunitário de Saúde	Fundamental / Médio / Superior	71			2009-11-13	prefeitura-de-muqui-es-oferece-71-vagas-de-ate-4600	ea
 muqui	Muqui	Prefeitura de Muqui	Vários Cargos	Fundamental / Médio / Superior	22			2008-03-28	prefeitura-de-muqui-es-abre-22-vagas-de-ate-1066	ea
@@ -2940,7 +2940,7 @@ santa-teresa	Santa Teresa	Prefeitura de Santa Teresa	Estagiários	Médio Incompl
 santa-teresa	Santa Teresa	Prefeitura de Santa Teresa	Vários Cargos	Superior	0			2013-01-31	santa-teresa-es-retifica-edital-006-2013	ea
 santa-teresa	Santa Teresa	IFES - Instituto Federal de Educação, Ciência e Tecnologia	Professor Substituto	Superior	1			2012-07-19	campus-santa-teresa-do-ifes-abre-vaga-para-professor-substituto	ea
 santa-teresa	Santa Teresa	IFES - Instituto Federal de Educação, Ciência e Tecnologia	Professor Substituto	Superior	2			2012-05-14	ifes-anuncia-vaga-para-professor-substituto-no-campus-santa-teresa	ea
-sao-domingos-do-norte	São Domingos do Norte	Prefeitura de São Domingos do Norte	Professor, Pedagogo	Superior	0	CR		2026-12-22	prefeitura-de-sao-domingos-do-norte-es-abre-selecao-para-professores-e-pedagogos-de-nivel-superior	na
+sao-domingos-do-norte	São Domingos do Norte	Prefeitura de São Domingos do Norte	Professor, Pedagogo	Superior	0	CR		2026-12-22	prefeitura-de-sao-domingos-do-norte-es-abre-selecao-para-professores-e-pedagogos-de-nivel-superior	ea
 sao-domingos-do-norte	São Domingos do Norte	Prefeitura de São Domingos do Norte	Agente Comunitário de Saúde, Agente de Combate às Endemias	Ensino Médio	9			2026-07-16	prefeitura-de-sao-domingos-do-norte-es-abre-selecao-para-agentes-de-saude-e-agentes-de-combate-as-endemias	ea
 sao-domingos-do-norte	São Domingos do Norte	Prefeitura de São Domingos do Norte	Professor Não Habilitado	Superior	0			2025-11-25	prefeitura-de-sao-domingos-do-norte-es-publica-processo-seletivo-para-professores-nao-habilitados	ea
 sao-domingos-do-norte	São Domingos do Norte	Prefeitura de São Domingos do Norte	Vários Cargos	Superior	0			2025-11-24	prefeitura-de-sao-domingos-do-norte-es-abre-processo-seletivo-na-area-da-educacao	ea
@@ -3837,6 +3837,7 @@ vila-velha	Vila Velha	Câmara de Vila Velha	Vários Cargos	Médio / Técnico / S
 vitoria	Vitória	TJES - Tribunal de Justiça do Estado do Espírito Santo	Juiz leigo	Superior	0	CR		2027-01-27	tjes-es-abre-processo-seletivo-para-o-cargo-de-juiz-leigo	na
 vitoria	Vitória	UFES - Universidade Federal do Espírito Santo	Professor visitante brasileiro	Superior	1		2026-12-28	2027-01-25	ufes-es-abre-vaga-para-professor-visitante-com-salario-de-26326	na
 vitoria	Vitória	Prefeitura de Vitória - Secretaria Municipal de Saúde	Técnico em Prótese Dentária, Técnico em Higiene Dental	Médio / Técnico	2		2026-12-30	2027-01-12	seges-de-vitoria-es-abre-vagas-para-tecnicos-em-protese-e-higiene-dental	na
+vitoria	Vitória	Ufes - Universidade Federal do Espírito Santo	Professor do Magistério Superior	Superior	1			2027-01-04	ufes-es-reabre-concurso-publico-com-uma-vaga-de-professor-de-nefrologia	na
 vitoria	Vitória	ICEPi - Instituto Capixaba de Ensino, Pesquisa e Inovação em Saúde	Mediador de orientação de TCC	Superior	1			2026-12-29	icepi-es-abre-selecao-para-mediador-de-orientacao-de-tcc-com-bolsa-de-2500	na
 vitoria	Vitória	Ufes - Universidade Federal do Espírito Santo	Professor regente	Superior	9			2026-12-27	ufes-es-abre-selecao-para-professores-bolsistas-em-especializacao-de-atletismo	na
 vitoria	Vitória	Prefeitura de Vitória	Assistente social, Psicólogo, Técnico educacional	Superior	3			2026-12-18	prefeitura-de-vitoria-es-abre-selecao-para-cargos-de-nivel-superior-com-ganhos-de-3236	ea
@@ -4033,4 +4034,3 @@ vitoria	Vitória	UFES - Universidade Federal do Espírito Santo	Professor do Mag
 vitoria	Vitória	PRODEST - Inst de Tec. da Informação e Comunicação do Estado	Business Intelligence - BI e Desenvolvedor C#	Superior	10			2022-06-12	prodest-es-anuncia-processo-seletivo-com-10-vagas	ea
 vitoria	Vitória	Prefeitura de Vitória	Professor de Educação Básica III- Informática Educativa	Superior	0			2022-06-10	prefeitura-de-vitoria-es-promove-processo-seletivo-para-professor	ea
 vitoria	Vitória	UFES - Universidade Federal do Espírito Santo	Professor Substituto	Superior	12			2022-05-27	ufes-es-anuncia-processo-seletivo-para-contratacao-de-professores	ea
-vitoria	Vitória	SEAMA - Secretaria do Meio Ambiente e Recursos Hídricos	Vários Cargos	Médio / Superior	7			2022-05-27	seama-es-anuncia-novo-processo-seletivo-com-sete-vagas	ea

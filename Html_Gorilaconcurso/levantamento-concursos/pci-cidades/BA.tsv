@@ -227,8 +227,8 @@ boa-nova	Boa Nova	Prefeitura de Boa Nova	Vários Cargos	Fundamental / Médio / S
 boa-nova	Boa Nova	Prefeitura de Boa Nova	Vários Cargos	Fundamental / Médio	47			2017-07-07	prefeitura-de-boa-nova-bahia-vai-realizar-processo-seletivo	ea
 boa-nova	Boa Nova	Prefeitura de Boa Nova	Vários Cargos	Fundamental / Médio / Superior	241			2011-03-25	241-vagas-para-prefeitura-de-boa-nova-ba	ea
 boa-vista-do-tupim	Boa Vista do Tupim				0					vazio
-bom-jesus-da-lapa	Bom Jesus da Lapa	IF Baiano - Instituto Federal de Educação, Ciência e Tecnologia Baiano	Professor substituto	Superior	2		2026-12-23	2027-01-10	if-baiano-ba-abre-selecao-para-professores-substitutos-em-bom-jesus-da-lapa	na
-bom-jesus-da-lapa	Bom Jesus da Lapa	CDS Velho Chico - Consórcio de Desenvolvimento Sustentável do Velho Chico	Vários Cargos	Fundamental	1			2026-12-21	cds-velho-chico-ba-abre-selecao-para-diversos-cargos-em-bom-jesus-da-lapa	na
+bom-jesus-da-lapa	Bom Jesus da Lapa	IF Baiano - Instituto Federal de Educação, Ciência e Tecnologia Baiano	Professor substituto	Superior	2			2027-01-10	if-baiano-ba-abre-selecao-para-professores-substitutos-em-bom-jesus-da-lapa	na
+bom-jesus-da-lapa	Bom Jesus da Lapa	CDS Velho Chico - Consórcio de Desenvolvimento Sustentável do Velho Chico	Vários Cargos	Fundamental	1			2026-12-21	cds-velho-chico-ba-abre-selecao-para-diversos-cargos-em-bom-jesus-da-lapa	ea
 bom-jesus-da-lapa	Bom Jesus da Lapa	SAAE - Serviço Autônomo de Água e Esgoto de Bom Jesus da Lapa	Vários Cargos	Fundamental / Médio	45			2026-02-12	saae-de-bom-jesus-da-lapa-ba-abre-processo-seletivo-para-diversos-cargos	ea
 bom-jesus-da-lapa	Bom Jesus da Lapa	IF Baiano - Instituto Federal de Educação, Ciência e Tecnologia Baiano	Professor Substituto (Letras Português/Inglês)	Superior	1			2025-12-07	if-baiano-publica-edital-de-processo-seletivo-para-o-campus-de-bom-jesus-da-lapa	ea
 bom-jesus-da-lapa	Bom Jesus da Lapa	IF Baiano - Instituto Federal de Educação, Ciência e Tecnologia Baiano	Professor Substituto - Artes	Superior	1			2025-05-07	if-baiano-processo-seletivo-para-professor-substituto-de-artes-e-divulgado-em-bom-jesus-da-lapa	ea
@@ -334,7 +334,7 @@ caem	Caém	Prefeitura de Caém	Vários Cargos	Médio / Superior	37			2011-03-08	
 caem	Caém	Prefeitura de Caém	Vários Cargos	Médio / Superior	33			2007-12-28	caem-ba-oferece-33-vagas-de-ate-5000	ea
 caetanos	Caetanos	Prefeitura de Caetanos	Vários Cargos	Fundamental / Médio / Superior	111			2022-09-05	prefeitura-de-caetanos-ba-promove-concurso-publico-e-processo-seletivo	ea
 caetanos	Caetanos	Prefeitura de Caetanos	Vários Cargos	Fundamental / Médio / Superior	307			2010-07-09	prefeitura-de-caetanos-ba-abre-307-vagas-de-varios-cargos-de-ate-5800	ea
-caetite	Caetité	Prefeitura de Caetité	Professor	Superior	0			2026-12-24	prefeitura-de-caetite-ba-abre-selecao-para-cadastro-reserva-de-professores	na
+caetite	Caetité	Prefeitura de Caetité	Professor	Superior	0			2026-12-24	prefeitura-de-caetite-ba-abre-selecao-para-cadastro-reserva-de-professores	ea
 caetite	Caetité	CDS Alto Sertão - Consórcio de Desenvolvimento Sustentável do Alto Sertão	Vários Cargos	Fundamental / Médio / Técnico / Superior	29			2026-06-19	cds-alto-sertao-ba-abre-selecao-com-salarios-de-ate-9726	ea
 caetite	Caetité	Câmara de Caetité	Vários Cargos	Fundamental / Médio	16			2025-09-05	camara-de-caetite-ba-retifica-edital-de-concurso-publico	ea
 caetite	Caetité	Prefeitura de Caetite	Vários Cargos	Superior	63			2024-06-05	prefeitura-de-caetite-ba-divulga-concurso-publico-com-63-vagas	ea
@@ -408,7 +408,7 @@ campo-alegre-de-lourdes	Campo Alegre de Lourdes	Prefeitura de Campo Alegre de Lo
 campo-alegre-de-lourdes	Campo Alegre de Lourdes	Prefeitura de Campo Alegre de Lourdes	Vários Cargos	Fundamental / Médio / Superior	147			2011-12-30	salarios-de-ate-4-4-mil-na-prefeitura-de-campo-alegre-de-lourdes-ba	ea
 campo-alegre-de-lourdes	Campo Alegre de Lourdes	Prefeitura de Campo Alegre de Lourdes	Vários Cargos	Fundamental / Médio / Superior	46			2008-05-23	prefeitura-de-campo-alegre-de-lourdes-ba-oferece-46-vagas	ea
 campo-alegre-de-lourdes	Campo Alegre de Lourdes	Prefeitura de Campo Alegre de Lourdes	Vários Cargos	Fundamental / Médio / Superior	236			2008-01-31	prefeitura-de-campo-alegre-de-lourdes-ba-abre-236-vagas	ea
-campo-formoso	Campo Formoso	Prefeitura de Campo Formoso	Vários Cargos	Fundamental / Médio / Técnico / Superior	1257			2026-12-22	prefeitura-de-campo-formoso-ba-abre-processo-seletivo-com-1257-vagas-em-diversas-areas	na
+campo-formoso	Campo Formoso	Prefeitura de Campo Formoso	Vários Cargos	Fundamental / Médio / Técnico / Superior	1257			2026-12-22	prefeitura-de-campo-formoso-ba-abre-processo-seletivo-com-1257-vagas-em-diversas-areas	ea
 campo-formoso	Campo Formoso	IFBA - Instituto Federal de Educação, Ciência e Tecnologia da Bahia	Professor Substituto	Superior	1			2026-05-21	ifba-abre-selecao-para-professor-substituto-de-engenharia-eletrica-em-campo-formoso	ea
 campo-formoso	Campo Formoso	Prefeitura de Campo Formoso	Vários Cargos	Fundamental / Médio / Superior	1489			2026-01-09	prefeitura-de-campo-formoso-ba-abre-tres-processos-seletivos-com-mais-de-mil-vagas	ea
 campo-formoso	Campo Formoso	Prefeitura de Campo Formoso	Vários Cargos	Fundamental / Médio	252			2026-01-09	prefeitura-de-campo-formoso-ba-anuncia-a-abertura-do-processo-seletivo	ea
@@ -1802,7 +1802,7 @@ remanso	Remanso	Câmara de Remanso	Vários Cargos	Fundamental / Médio / Superio
 retirolandia	Retirolândia	Prefeitura de Retirolândia	Agente Comunitário de Saúde	Ensino Médio	1			2024-05-07	prefeitura-de-retirolandia-ba-disponibiliza-novo-edital-de-processo-seletivo	ea
 retirolandia	Retirolândia	Câmara de Retirolândia	Vários Cargos	Fundamental / Médio	6			2013-10-14	camara-de-retirolandia-ba-divulga-local-de-provas-do-concurso-n-1-2013	ea
 retirolandia	Retirolândia	Prefeitura de Retirolândia	Vários Cargos	Fundamental / Médio / Técnico / Superior	127				prefeitura-de-retirolandia-ba-suspende-concurso-publico-com-mais-de-100-vagas	suspenso
-riachao-das-neves	Riachão das Neves	Prefeitura de Riachão das Neves	Agente Comunitário de Saúde, Agente de Combate às Endemias	Ensino Médio	9		2026-12-24	2027-01-10	prefeitura-de-riachao-das-neves-ba-abre-selecao-para-9-vagas-e-cadastro-de-reserva	na
+riachao-das-neves	Riachão das Neves	Prefeitura de Riachão das Neves	Agente Comunitário de Saúde, Agente de Combate às Endemias	Ensino Médio	9			2027-01-10	prefeitura-de-riachao-das-neves-ba-abre-selecao-para-9-vagas-e-cadastro-de-reserva	na
 riachao-das-neves	Riachão das Neves	Prefeitura de Riachão das Neves	Vários Cargos	Fundamental / Médio / Técnico / Superior	117			2026-12-02	prefeitura-de-riachao-das-neves-ba-abre-117-vagas-na-area-da-saude	ea
 riachao-das-neves	Riachão das Neves	Câmara de Riachão das Neves	Vários Cargos	Fundamental / Médio / Técnico / Superior	24			2024-03-20	camara-de-riachao-das-neves-ba-retifica-concurso-publico-com-24-vagas	ea
 riachao-das-neves	Riachão das Neves	Prefeitura de Riachão das Neves	Vários Cargos	Fundamental / Médio / Superior	376			2015-10-26	prefeitura-de-riachao-das-neves-ba-prorroga-inscricoes-do-concurso-com-376-vagas	ea
@@ -1862,6 +1862,7 @@ salinas-da-margarida	Salinas da Margarida	Prefeitura de Salinas da Margarida	Vá
 salvador	Salvador	PGE - Procuradoria Geral do Estado da Bahia	Analista de Procuradoria, Assistente de Procuradoria	Médio / Superior	115		2027-01-11	2027-02-19	pge-ba-abre-concurso-publico-com-115-vagas-de-niveis-medio-e-superior	na
 salvador	Salvador	PGE - Procuradoria Geral do Estado da Bahia	Procurador do Estado	Superior	20		2027-01-11	2027-02-19	pge-ba-abre-concurso-publico-com-20-vagas-para-procurador-do-estado	na
 salvador	Salvador	CREF13/BA - Conselho Regional de Educação Física da 13ª Região do Estado da Bahia	Advogado, Agente de Orientação e Fiscalização, Assistente Financeiro	Superior	4		2027-01-04	2027-02-11	cref13-ba-ba-abre-concurso-publico-com-vagas-de-nivel-superior-em-salvador	na
+salvador	Salvador	Com2ºDN - Comando do 2º Distrito Naval	Vários Cargos	Fundamental / Médio / Técnico	65			2027-02-03	marinha-do-brasil-com2-dn-abre-selecao-com-65-vagas-para-pracas-temporarios-na-ba-e-se	na
 salvador	Salvador	OGMOSA - Órgão Gestor de Mão de Obra do Trabalho Portuário dos Portos de Salvador e Aratu	Vários Cargos	Ensino Médio	50			2026-12-28	ogmosa-ba-abre-processo-seletivo-para-50-vagas-de-trabalhador-portuario-avulso-em-salvador-e-aratu	na
 salvador	Salvador	FESF-SUS - Fundação Estatal Saúde da Família	Médico(a), Preceptor(a)	Superior	3			2026-12-15	fesf-sus-ba-abre-selecao-para-medicos-com-remuneracao-de-ate-16614	ea
 salvador	Salvador	Prefeitura de Salvador	Guarda Civil Municipal	Ensino Médio	50			2026-10-30	prefeitura-de-salvador-ba-abre-concurso-publico-para-guardas-civis-municipais	ea
@@ -2058,7 +2059,6 @@ salvador	Salvador	AGERSA - Agência Reguladora de Saneamento Básico do Estado d
 salvador	Salvador	Prefeitura de Salvador	Estagiários	Superior Incompleto	8			2018-05-30	processo-seletivo-para-estagiarios-e-realizado-pela-prefeitura-de-salvador-ba	ea
 salvador	Salvador	DETRAN - Departamento de Trânsito	Técnico de Nível Médio	Ensino Médio	47			2018-05-07	detran-ba-divulga-novo-processo-seletivo-com-47-oportunidades	ea
 salvador	Salvador	UNEB - Universidade do Estado da Bahia	Professores Articuladores e de Oficina	Superior	8			2018-04-20	uneb-ba-anuncia-processo-seletivo-com-oito-oportunidades	ea
-salvador	Salvador	PGE - Procuradoria Geral do Estado	Motorista	Ensino Médio	11			2018-04-10	pge-ba-republica-edital-de-processo-seletivo-com-11-oportunidades	ea
 santa-barbara	Santa Bárbara	Câmara de Santa Bárbara	Vários Cargos	Fundamental / Médio	8			2013-03-05	camara-de-santa-barbara-ba-prorroga-inscricao-do-edital-n-001-2013	ea
 santa-brigida	Santa Brígida	Prefeitura de Santa Brígida	Professor de Informática - Fundamental 20h, Intérprete de Libras	Superior	2			2025-09-18	prefeitura-de-santa-brigida-ba-abre-processo-seletivo-para-professor-de-informatica-e-interprete-de-libras	ea
 santa-cruz-cabralia	Santa Cruz Cabrália	Prefeitura de Santa Cruz de Cabrália	Vários Cargos	Fundamental / Médio / Técnico / Superior	135			2024-01-26	processo-seletivo-com-135-oportunidades-e-divulgado-pela-prefeitura-de-santa-cruz-cabralia-ba	ea
@@ -2087,7 +2087,7 @@ santa-ines	Santa Inês	IFBAIANO - Inst. Federal de Educação, Ciência e Tecnol
 santa-ines	Santa Inês	IFBAIANO - Inst. Federal de Educação, Ciência e Tecnologia	Professor Temporário e Substituto	Superior	7			2012-06-13	if-baiano-abre-sete-vagas-para-professor-no-campus-santa-ines	ea
 santa-ines	Santa Inês	IFBAIANO - Inst. Federal de Educação, Ciência e Tecnologia	Professores	Superior	4			2011-10-28	if-baiano-abre-4-vagas-para-professor-substituto-no-campus-de-santa-ines	ea
 santa-luzia	Santa Luzia	CIMA - Consórcio Intermunicipal da Mata Atlântica	Vários Cargos	Fundamental / Superior	44			2019-07-24	cima-anuncia-novo-processo-seletivo	ea
-santa-maria-da-vitoria	Santa Maria da Vitória	Prefeitura de Santa Maria da Vitória	Professor, Professor de Campo	Superior	100			2026-12-22	prefeitura-de-santa-maria-da-vitoria-ba-abre-concurso-com-100-vagas-para-professores	na
+santa-maria-da-vitoria	Santa Maria da Vitória	Prefeitura de Santa Maria da Vitória	Professor, Professor de Campo	Superior	100			2026-12-22	prefeitura-de-santa-maria-da-vitoria-ba-abre-concurso-com-100-vagas-para-professores	ea
 santa-maria-da-vitoria	Santa Maria da Vitória	CIBARC - Consórcio Intermunicipal Bacia do Rio Corrente	Médico Veterinário, Assistente Administrativo	Médio / Superior	2			2026-09-08	cibarc-ba-abre-processo-seletivo-para-medico-veterinario-e-assistente-administrativo	ea
 santa-maria-da-vitoria	Santa Maria da Vitória	MP - Ministério Público do Estado da Bahia	Estagiário - Direito	Superior Incompleto	4			2024-05-17	processo-seletivo-tem-inscricoes-abertas-pelo-mp-ba	ea
 santa-maria-da-vitoria	Santa Maria da Vitória	Cisbarc - Consórcio Público Interfederativo de Saúde da Bacia do Rio Corrente	Vários Cargos	Médio / Técnico / Superior	20			2023-02-08	cisbarc-ba-anuncia-novo-processo-seletivo-com-20-vagas	ea
@@ -2418,7 +2418,7 @@ urucuca	Uruçuca	IFBAIANO - Inst. Federal de Educação, Ciência e Tecnologia	P
 utinga	Utinga	Prefeitura de Utinga	Vários Cargos	Fundamental / Médio / Superior	420			2012-05-16	prefeitura-de-utinga-ba-encerra-inscricoes-de-edital-em-16-de-maio	ea
 utinga	Utinga	Prefeitura de Utinga	Vários Cargos	Fundamental / Médio / Superior	563			2012-01-13	estendido-prazo-de-inscricao-para-concurso-de-utinga-ba	ea
 utinga	Utinga	Prefeitura de Utinga	Vários Cargos	Fundamental / Médio / Superior	477			2011-02-03	prefeitura-de-utinga-ba-abre-477-vagas-para-o-quadro-de-servidores-efetivos	ea
-valenca	Valença	IF Baiano - Instituto Federal de Educação, Ciência e Tecnologia Baiano	Professor substituto	Superior	2			2026-12-20	if-baiano-ba-abre-selecao-para-professores-substitutos-no-campus-valenca	na
+valenca	Valença	IF Baiano - Instituto Federal de Educação, Ciência e Tecnologia Baiano	Professor substituto	Superior	2			2026-12-20	if-baiano-ba-abre-selecao-para-professores-substitutos-no-campus-valenca	ea
 valenca	Valença	Prefeitura de Valença	Guarda Municipal de 3ª Classe	Ensino Médio	30			2026-09-02	prefeitura-de-valenca-ba-abre-concurso-publico-com-30-vagas-para-guarda-municipal-de-3-classe	ea
 valenca	Valença	IF Baiano - Instituto Federal de Educação, Ciência e Tecnologia Baiano	Professor Substituto	Superior	3			2026-06-04	if-baiano-abre-processo-seletivo-para-professores-substitutos-no-campus-valenca	ea
 valenca	Valença	IFBA - Instituto Federal de Educação, Ciência e Tecnologia da Bahia	Professor Substituto	Superior	4			2026-04-23	ifba-ba-abre-vagas-para-professores-substitutos-com-salarios-de-ate-5-1-mil	ea

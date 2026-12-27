@@ -15,7 +15,7 @@ albertina	7	7
 alem-paraiba	48	48
 alfenas	200	200
 alfredo-vasconcelos	7	7
-almenara	82	82
+almenara	84	84
 alpercata	3	3
 alpinopolis	26	26
 alterosa	26	26
@@ -55,7 +55,7 @@ baependi	25	25
 baldim	5	5
 bambui	98	98
 bandeira	1	1
-bandeira-do-sul	7	7
+bandeira-do-sul	9	9
 barao-de-cocais	37	37
 barao-de-monte-alto	1	1
 barbacena	140	140
@@ -112,7 +112,7 @@ caiana	6	6
 cajuri	9	9
 caldas	28	28
 camacho	4	4
-camanducaia	25	25
+camanducaia	26	26
 cambui	22	22
 cambuquira	9	9
 campanario	5	5
@@ -121,7 +121,7 @@ campestre	16	16
 campina-verde	26	26
 campo-azul	7	7
 campo-belo	91	91
-campo-do-meio	10	10
+campo-do-meio	12	12
 campo-florido	6	6
 campos-altos	15	15
 campos-gerais	17	17
@@ -130,11 +130,11 @@ canaa	6	6
 canapolis	11	11
 candeias	26	26
 cantagalo	3	3
-caparao	34	34
-capela-nova	4	4
+caparao	36	36
+capela-nova	5	5
 capelinha	17	17
 capetinga	23	23
-capim-branco	2	2
+capim-branco	3	3
 capinopolis	17	17
 capitao-andrade	6	6
 capitao-eneas	4	4
@@ -180,7 +180,7 @@ chiador	3	3
 cipotanea	3	3
 claraval	19	19
 claro-dos-pocoes	4	4
-claudio	135	135
+claudio	136	136
 coimbra	5	5
 coluna	8	8
 comendador-gomes	1	1
@@ -285,7 +285,7 @@ felicio-dos-santos	1	1
 felisburgo	5	5
 felixlandia	17	17
 fernandes-tourinho	1	1
-ferros	15	15
+ferros	17	17
 fervedouro	8	8
 florestal	61	61
 formiga	188	188
@@ -331,11 +331,11 @@ gurinhata	4	4
 heliodora	6	6
 iapu	8	8
 ibertioga	6	6
-ibia	23	23
+ibia	24	24
 ibiai	5	5
 ibiracatu	3	3
 ibiraci	13	13
-ibirite	97	97
+ibirite	98	98
 ibitiura-de-minas	3	3
 ibituruna	8	8
 icarai-de-minas	1	1
@@ -362,7 +362,7 @@ itabira	121	121
 itabirinha	9	9
 itabirito	73	73
 itacambira	4	4
-itacarambi	9	9
+itacarambi	10	10
 itaguara	25	25
 itaipe	4	4
 itajuba	200	200
@@ -395,14 +395,14 @@ jacutinga	11	11
 jaguaracu	11	11
 jaiba	11	11
 jampruca	1	1
-janauba	41	41
+janauba	43	43
 januaria	120	120
 japaraiba	59	59
 japonvar	9	9
 jeceaba	3	3
 jenipapo-de-minas	10	10
 jequeri	21	21
-jequitai	2	2
+jequitai	3	3
 jequitiba	17	17
 jequitinhonha	38	38
 jesuania	0	0
@@ -431,7 +431,7 @@ lagoa-santa	75	75
 lajinha	24	24
 lambari	27	27
 lamim	7	7
-laranjal	24	24
+laranjal	25	25
 lassance	2	2
 lavras	154	154
 leandro-ferreira	15	15
@@ -469,7 +469,7 @@ mata-verde	2	2
 materlandia	1	1
 mateus-leme	26	26
 mathias-lobato	7	7
-matias-barbosa	28	28
+matias-barbosa	29	29
 matias-cardoso	7	7
 matipo	1	1
 mato-verde	4	4
@@ -478,7 +478,7 @@ matutina	16	16
 medeiros	28	28
 medina	17	17
 mendes-pimentel	5	5
-merces	14	14
+merces	15	15
 mesquita	17	17
 minas-novas	13	13
 minduri	6	6
@@ -498,7 +498,7 @@ monte-carmelo	44	44
 monte-formoso	4	4
 monte-santo-de-minas	16	16
 monte-siao	15	15
-montes-claros	121	121
+montes-claros	137	137
 montezuma	2	2
 morada-nova-de-minas	10	10
 morro-da-garca	43	43
@@ -506,7 +506,7 @@ morro-do-pilar	3	3
 munhoz	8	8
 muriae	200	200
 mutum	19	19
-muzambinho	45	45
+muzambinho	46	46
 nacip-raydan	2	2
 nanuque	32	32
 naque	4	4
@@ -535,7 +535,7 @@ oliveira-fortes	5	5
 onca-de-pitangui	11	11
 oratorios	29	29
 orizania	4	4
-ouro-branco	74	74
+ouro-branco	75	75
 ouro-fino	20	20
 ouro-preto	200	200
 ouro-verde-de-minas	5	5
@@ -559,7 +559,7 @@ passa-vinte	4	4
 passabem	4	4
 passos	82	82
 patis	5	5
-patos-de-minas	173	173
+patos-de-minas	174	174
 patrocinio	72	72
 patrocinio-do-muriae	3	3
 paula-candido	7	7
@@ -581,7 +581,7 @@ pequi	5	5
 perdigao	143	143
 perdizes	24	24
 perdoes	90	90
-periquito	2	2
+periquito	3	3
 pescador	4	4
 piau	5	5
 piedade-de-caratinga	3	3
@@ -592,7 +592,7 @@ pimenta	7	7
 pingo-d-agua	3	3
 pintopolis	4	4
 piracema	3	3
-pirajuba	10	10
+pirajuba	11	11
 piranga	70	70
 pirangucu	7	7
 piranguinho	9	9
@@ -651,7 +651,7 @@ rio-preto	12	12
 rio-vermelho	15	15
 ritapolis	14	14
 rochedo-de-minas	38	38
-rodeiro	148	148
+rodeiro	149	149
 romaria	4	4
 rosario-da-limeira	7	7
 rubelita	20	20
@@ -664,7 +664,7 @@ salto-da-divisa	4	4
 santa-barbara	200	200
 santa-barbara-do-leste	4	4
 santa-barbara-do-monte-verde	3	3
-santa-barbara-do-tugurio	3	3
+santa-barbara-do-tugurio	4	4
 santa-cruz-de-minas	13	13
 santa-cruz-de-salinas	2	2
 santa-cruz-do-escalvado	15	15
@@ -757,7 +757,7 @@ sao-sebastiao-da-bela-vista	8	8
 sao-sebastiao-da-vargem-alegre	3	3
 sao-sebastiao-do-anta	5	5
 sao-sebastiao-do-maranhao	6	6
-sao-sebastiao-do-oeste	14	14
+sao-sebastiao-do-oeste	15	15
 sao-sebastiao-do-paraiso	55	55
 sao-sebastiao-do-rio-preto	2	2
 sao-sebastiao-do-rio-verde	9	9
