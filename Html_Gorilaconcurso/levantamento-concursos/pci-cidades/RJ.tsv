@@ -477,6 +477,7 @@ mangaratiba	Mangaratiba	Câmara de Mangaratiba	Vários Cargos	Fundamental / Méd
 mangaratiba	Mangaratiba	Prefeitura de Mangaratiba	Vários Cargos	Fundamental / Médio / Superior	284			2015-12-27	prefeitura-de-mangaratiba-rj-abre-concursos-publicos-com-mais-de-280-vagas	ea
 mangaratiba	Mangaratiba	Prefeitura de Mangaratiba	Vários Cargos	Fundamental / Médio / Superior	427			2015-11-15	prefeitura-de-mangaratiba-rj-retifica-concurso-com-mais-de-400-vagas	ea
 mangaratiba	Mangaratiba	Prefeitura de Mangaratiba	Vários Cargos	Fundamental / Médio / Superior	127			2012-02-05	prefeitura-de-mangaratiba-rj-lanca-novo-cronograma-do-concurso-001-2011	ea
+marica	Maricá	Secretaria Municipal de Saúde de Maricá	Residente	Superior	16			2026-12-31	secretaria-municipal-de-saude-de-marica-rj-abre-16-vagas-para-residencia-medica	na
 marica	Maricá	Prefeitura de Maricá	Vários Cargos	Fundamental / Médio / Técnico / Superior	168			2025-08-01	prefeitura-de-marica-rj-publica-processo-seletivo-com-168-vagas	ea
 marica	Maricá	Prefeitura de Maricá	Vários Cargos	Médio / Superior	326			2024-04-15	prefeitura-de-marica-rj-anuncia-concurso-publico-com-326-vagas-disponiveis	ea
 marica	Maricá	FEMAR - Fundação Estatal de Saúde de Maricá	Agente Comunitário de Saúde e Agente de Combate as Endemias	Ensino Médio	568			2024-01-08	femar-rj-retifica-edital-de-processo-seletivo-com-568-vagas	ea
@@ -1032,7 +1033,14 @@ rio-das-ostras	Rio das Ostras	Prefeitura de Rio das Ostras	Estagiários	Técnico
 rio-das-ostras	Rio das Ostras	Prefeitura de Rio das Ostras	Vários Cargos	Fundamental / Médio / Superior	2259			2008-04-30	2259-vagas-para-a-prefeitura-de-rio-das-ostras-rj	ea
 rio-das-ostras	Rio das Ostras	Prefeitura de Rio das Ostras	Vários cargos	Fundamental / Médio / Superior	278				concurso-publico-com-278-vagas-da-prefeitura-de-rio-das-ostras-rj-e-suspenso	suspenso
 rio-das-ostras	Rio das Ostras	Prefeitura de Rio das Ostras	Vários Cargos	Fundamental / Médio / Superior	3481				prefeitura-de-rio-da-ostras-rj-tem-concurso-suspenso	suspenso
+rio-de-janeiro	Rio de Janeiro	UERJ - Universidade do Estado do Rio de Janeiro	Professor Adjunto	Superior	1		2027-01-19	2027-02-22	uerj-rj-oferece-vaga-para-professor-adjunto-com-salario-de-7341-na-area-de-engenharia	na
+rio-de-janeiro	Rio de Janeiro	UERJ - Universidade do Estado do Rio de Janeiro	Professor adjunto	Superior	1		2027-01-19	2027-02-22	uerj-rj-abre-concurso-para-professor-adjunto-na-faculdade-de-engenharia	na
+rio-de-janeiro	Rio de Janeiro	UERJ - Universidade do Estado do Rio de Janeiro	Professor Adjunto	Superior	1		2027-01-19	2027-02-22	uerj-rj-abre-concurso-publico-para-professor-adjunto-de-teleinformatica-com-salario-de-7341	na
+rio-de-janeiro	Rio de Janeiro	UERJ - Universidade do Estado do Rio de Janeiro	Professor assistente	Superior	1		2027-01-11	2027-02-15	uerj-rj-abre-concurso-para-professor-assistente-na-faculdade-de-ciencias-medicas	na
 rio-de-janeiro	Rio de Janeiro	Marinha do Brasil	Vários Cargos	Fundamental / Médio / Técnico	358			2027-02-03	comando-do-1-distrito-naval-rj-mg-es-abre-selecao-com-358-vagas-temporarias	na
+rio-de-janeiro	Rio de Janeiro	UERJ - Universidade do Estado do Rio de Janeiro	Professor Adjunto	Superior	1		2027-01-04	2027-02-02	uerj-rj-abre-concurso-publico-para-professor-adjunto-de-cirurgia-toracica	na
+rio-de-janeiro	Rio de Janeiro	UERJ - Universidade do Estado do Rio de Janeiro	Professor Adjunto	Superior	1			2027-01-30	uerj-rj-abre-concurso-para-professor-adjunto-com-salario-de-7341	na
+rio-de-janeiro	Rio de Janeiro	UERJ - Universidade do Estado do Rio de Janeiro	Professor Adjunto	Superior	2			2027-01-22	uerj-rj-abre-concurso-publico-para-medicos-com-remuneracao-que-pode-ultrapassar-12-mil	na
 rio-de-janeiro	Rio de Janeiro	UERJ - Universidade do Estado do Rio de Janeiro	Professor Adjunto	Superior	1			2027-01-20	uerj-abre-concurso-publico-para-professor-adjunto-no-instituto-de-medicina-social	na
 rio-de-janeiro	Rio de Janeiro	IFRJ - Instituto Federal de Educação, Ciência e Tecnologia do Rio de Janeiro	Professor substituto	Superior	96			2027-01-15	ifrj-retifica-processo-seletivo-com-96-vagas-para-professor-substituto	na
 rio-de-janeiro	Rio de Janeiro	UERJ - Universidade do Estado do Rio de Janeiro	Professor substituto	Superior	0	CR		2027-01-14	uerj-rj-abre-processos-seletivos-para-professores-substitutos-no-instituto-de-aplicacao	na
@@ -1225,13 +1233,6 @@ rio-de-janeiro	Rio de Janeiro	CMTC - Companhia Municipal de Transportes Coletivo
 rio-de-janeiro	Rio de Janeiro	CMTC - Companhia Municipal de Transportes Coletivos (MOBI-Rio)	Vários Cargos	Fundamental / Médio	140			2025-10-09	mobi-rio-lanca-processo-seletivo-para-cargos-de-niveis-fundamental-e-medio	ea
 rio-de-janeiro	Rio de Janeiro	Colégio Pedro II	Professor Substituto - Português e Literatura e Língua Portuguesa	Superior	10			2025-10-09	colegio-pedro-ii-abre-10-vagas-para-professor-em-processo-seletivo	ea
 rio-de-janeiro	Rio de Janeiro	UERJ - Universidade do Estado do Rio de Janeiro	Professor Adjunto	Superior	1			2025-10-03	uerj-divulga-concurso-publico-para-professor-adjunto-na-area-de-educacao-fisica	ea
-rio-de-janeiro	Rio de Janeiro	UERJ - Universidade do Estado do Rio de Janeiro	Professor Adjunto	Superior	1			2025-10-01	uerj-abre-concurso-publico-para-professor-de-frances	ea
-rio-de-janeiro	Rio de Janeiro	UERJ - Universidade do Estado do Rio de Janeiro	Professor Adjunto (Clínica Médica)	Superior	1			2025-09-30	uerj-publica-edital-de-concurso-publico-para-cargo-de-professor-adjunto	ea
-rio-de-janeiro	Rio de Janeiro	Colégio Pedro II	Professor Substituto	Superior	4			2025-09-29	colegio-pedro-ii-abre-quatro-vagas-para-professor	ea
-rio-de-janeiro	Rio de Janeiro	UERJ - Universidade do Estado do Rio de Janeiro	Professor Adjunto (Matemática)	Superior	1			2025-09-26	uerj-publica-concurso-publico-para-professor-adjunto-na-area-de-matematica	ea
-rio-de-janeiro	Rio de Janeiro	CMTC - Companhia Municipal de Transportes Coletivos (MOBI-Rio)	Médico do Trabalho	Superior	2			2025-09-23	mobi-rio-abre-processo-seletivo-para-cargo-de-medico-do-trabalho	ea
-rio-de-janeiro	Rio de Janeiro	Colégio Pedro II	Professor Substituto	Superior	5			2025-09-22	colegio-pedro-ii-abre-cinco-vagas-para-professor	ea
-rio-de-janeiro	Rio de Janeiro	UERJ - Universidade do Estado do Rio de Janeiro	Professor Adjunto	Superior	1			2025-09-19	uerj-abre-concurso-publico-para-professor-adjunto-em-historia-da-filosofia	ea
 santa-maria-madalena	Santa Maria Madalena	Prefeitura de Santa Maria Madalena	Vários Cargos	Fundamental / Médio / Superior	147			2025-03-17	prefeitura-de-santa-maria-madalena-rj-retifica-edital-de-concurso-publico-com-147-vagas	ea
 santa-maria-madalena	Santa Maria Madalena	Câmara de Santa Maria Madalena	Vários Cargos	Médio / Superior	4			2016-11-13	camara-de-santa-maria-madalena-rj-anuncia-concurso-publico	ea
 santa-maria-madalena	Santa Maria Madalena	Prefeitura de Santa Maria Madalena	Ag. Com. Saúde e Ag. Comb. Endemias	Fundamental	28			2010-07-14	convocacao-para-aplicacao-de-provas-da-prefeitura-de-santa-maria-madalena-rj	ea

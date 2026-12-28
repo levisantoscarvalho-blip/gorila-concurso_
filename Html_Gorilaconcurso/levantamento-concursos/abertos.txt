@@ -963,3 +963,18 @@ CE|UFCA - Universidade Federal do Cariri|-|2|Professor do Magistério Superior (
 RJ|UFF - Universidade Federal Fluminense|-|1|Professor substituto (Superior)|04/01/2027|uff-rj-abre-processo-seletivo-para-professor-substituto-com-doutorado
 RJ|UFF - Universidade Federal Fluminense|-|1|Professor substituto (Superior)|12/01/2027|uff-rj-abre-processo-seletivo-para-professor-substituto-de-libras
 ES|Ufes - Universidade Federal do Espírito Santo|-|1|Professor do Magistério Superior (Superior)|04/01/2027|ufes-es-reabre-concurso-publico-com-uma-vaga-de-professor-de-nefrologia
+PI|UFPI - Universidade Federal do Piauí|-|1|Professor substituto (Superior)|14/01/2027|ufpi-pi-selecao-aberta-para-professor-de-engenharia-eletrica-com-salarios-de-ate-8340
+RN|IFRN - Instituto Federal de Educação, Ciência e Tecnologia do Rio Grande do Norte|-|2|Professor substituto (Superior)|01/01/2027|ifrn-rn-abre-processo-seletivo-para-professores-de-matematica-com-salarios-de-ate-8340
+RN|IFRN - Instituto Federal de Educação, Ciência e Tecnologia do Rio Grande do Norte|-|1|Professor de Ensino Básico, Técnico e Tecnológico Substituto (Superior)|01/01/2027|ifrn-rn-abre-processo-seletivo-para-professor-substituto-com-salario-de-ate-8340
+RJ|UERJ - Universidade do Estado do Rio de Janeiro|-|1|Professor Adjunto (Superior)|31/01/2027|uerj-rj-abre-concurso-para-professor-adjunto-de-medicina-em-cabo-frio
+MG|Fundação de Saúde Dilson de Quadros Godinho|-|8|Residência Médica: Clínica Médica, Medicina Intensiva, Cardiologia, Cirurgia do Aparelho Digestivo (Superior Incompleto / Superior)|11/01/2027|fundacao-de-saude-dilson-de-quadros-godinho-mg-abre-selecao-para-residencia-medica-em-diversas-especialidades
+MG|IFMG - Instituto Federal de Educação, Ciência e Tecnologia de Minas Gerais|-|1|Professor Substituto (Superior)|22/01/2027|ifmg-mg-retifica-selecao-para-professor-substituto-de-metalurgia
+MG|UFJF - Universidade Federal de Juiz de Fora|-|1|Professor Visitante (Superior)|08/01/2027>19/02/2027|ufjf-mg-abre-vaga-para-professor-visitante-com-salario-de-ate-24-8-mil
+MG|UFMG - Universidade Federal de Minas Gerais|-|1|Professor substituto do magistério superior (Superior)|04/01/2027|ufmg-mg-abre-vaga-para-professor-substituto-com-remuneracao-de-5037-na-area-de-farmacologia
+MG|UFVJM - Universidade Federal dos Vales do Jequitinhonha e Mucuri|-|24|Professor substituto (Superior)|10/01/2027|ufvjm-mg-abre-processo-seletivo-para-professores-substitutos-em-diversos-campi
+ES|Ufes - Universidade Federal do Espírito Santo|-|24|Professor do Magistério Superior, Professor do Ensino Básico, Técnico e Tecnológico (Superior)|11/01/2027>10/02/2027|ufes-es-abre-concurso-com-24-vagas-para-professores-de-diferentes-niveis-de-ensino
+ES|Ufes - Universidade Federal do Espírito Santo|-|1|Professor do Magistério Superior (Superior)|08/02/2027>09/03/2027|ufes-es-abre-concurso-para-professor-de-educacao-fisica-no-departamento-de-ginastica
+RS|FURG - Universidade Federal do Rio Grande|-|1|Professor visitante (Superior)|20/01/2027|furg-rs-abre-processo-seletivo-para-professor-visitante-na-area-de-estudos-literarios
+RS|IFRS - Instituto Federal de Educação, Ciência e Tecnologia do Rio Grande do Sul|-|1|Professor substituto (Superior)|15/01/2027|ifrs-rs-abre-selecao-para-professor-substituto-em-ibiruba
+DF|BCB - Banco Central do Brasil|-|100|Auditor (Superior)|04/01/2027>04/02/2027|banco-central-do-brasil-abre-concurso-com-100-vagas-de-auditor-no-df-rj-e-sp
+DF|BCB - Banco Central do Brasil|-|50|Técnico do Banco Central do Brasil (Ensino Médio)|04/01/2027>04/02/2027|banco-central-do-brasil-abre-concurso-com-50-vagas-para-tecnico
