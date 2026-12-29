@@ -5681,6 +5681,11 @@ campinas	Campinas	Unicamp - Universidade Estadual de Campinas	Professor Titular	
 campinas	Campinas	Unicamp - Universidade Estadual de Campinas	Professor Doutor	Superior	1		2027-01-18	2027-02-17	unicamp-sp-abre-concurso-publico-para-professor-doutor-no-instituto-de-economia	na
 campinas	Campinas	Unicamp - Universidade Estadual de Campinas	Professor Doutor	Superior	1			2027-01-29	unicamp-sp-abre-concurso-para-professor-doutor-em-quimica-geral-teorica	na
 campinas	Campinas	Unicamp - Universidade Estadual de Campinas	Professor Doutor	Superior	2			2027-01-26	unicamp-sp-abre-concursos-para-professor-doutor-com-salarios-de-ate-16-9-mil	na
+campinas	Campinas	Funcamp - Fundação de Desenvolvimento da Unicamp	Auxiliar de Almoxarifado	Ensino Médio	1			2027-01-18	funcamp-sp-abre-processo-seletivo-para-auxiliar-de-almoxarifado-no-caism	na
+campinas	Campinas	Funcamp - Hospital de Clínicas (HC)	Técnico em Necrópsia	Ensino Médio	1			2027-01-18	funcamp-sp-abre-selecao-para-tecnico-em-necropsia-com-vaga-imediata-e-cadastro-reserva	na
+campinas	Campinas	Funcamp - Hospital da Mulher (CAISM)	Enfermeiro	Superior	1			2027-01-18	funcamp-sp-abre-processo-seletivo-para-o-cargo-de-enfermeiro-com-salario-de-6968	na
+campinas	Campinas	Funcamp - Fundação de Desenvolvimento da Unicamp	Cozinheiro	Fundamental	1			2027-01-18	funcamp-sp-abre-vaga-para-cozinheiro-com-cadastro-reserva-na-casa-do-professor-visitante	na
+campinas	Campinas	Funcamp - Fundação de Desenvolvimento da Unicamp	Auxiliar de serviços gerais	Fundamental	1			2027-01-18	funcamp-sp-abre-processo-seletivo-para-o-cargo-de-auxiliar-de-servicos-gerais-em-campinas	na
 campinas	Campinas	Unicamp - Universidade Estadual de Campinas	Professor Doutor	Superior	1			2027-01-13	unicamp-sp-abre-concurso-publico-para-professor-doutor-com-salario-de-ate-16994	na
 campinas	Campinas	Unicamp - Universidade Estadual de Campinas	Professor Doutor	Superior	1			2027-01-12	unicamp-sp-abre-processo-seletivo-para-professor-doutor-em-enfermagem	na
 campinas	Campinas	Prefeitura de Campinas	Guarda Municipal	Ensino Médio	100			2027-01-08	prefeitura-de-campinas-sp-abre-100-vagas-para-guarda-municipal-de-3-classe	da
@@ -5871,11 +5876,6 @@ campinas	Campinas	Unicamp - Universidade Estadual de Campinas	Profissional para 
 campinas	Campinas	Unicamp - Universidade Estadual de Campinas	Médico Pediatra	Superior	0			2025-10-10	unicamp-informa-abertura-de-processo-seletivo-para-cargo-de-medico	ea
 campinas	Campinas	Unicamp - Universidade Estadual de Campinas	Vários Cargos	Médio / Técnico / Superior	7			2025-10-10	unicamp-republica-quatro-editais-de-processos-seletivos	ea
 campinas	Campinas	Unicamp - Universidade Estadual de Campinas	Médico Anatomopatologia	Superior	2			2025-10-10	unicamp-republica-edital-de-processo-seletivo-para-medico-em-anatomopatologia	ea
-campinas	Campinas	Hospital das Clínicas	Médico Pediatra Plantonista	Superior	1			2025-10-01	funcamp-anuncia-edital-de-processo-seletivo-para-medico-pediatra-plantonista	ea
-campinas	Campinas	Unicamp - Universidade Estadual de Campinas	Professor Titular	Superior	2			2025-09-26	unicamp-concursos-publicos-divulgam-oportunidades-com-salarios-de-ate-24-3-mil	ea
-campinas	Campinas	Fatec - Faculdade de Tecnologia de Campinas	Auxiliar de Docente	Técnico / Superior	1			2025-09-25	fatec-de-campinas-retifica-processo-seletivo-para-auxiliar-de-docente	ea
-campinas	Campinas	Funcamp - Fundação de Desenvolvimento da Unicamp	Assistente Administrativo	Superior	1			2025-09-24	funcamp-anuncia-edital-de-processo-seletivo-para-assistente-administrativo	ea
-campinas	Campinas	Etec - Escola Técnica - Campinas	Professor de Ensino Médio e Técnico	Superior	0			2025-09-24	etec-de-campinas-sp-divulga-retificacoes-de-processos-seletivos-para-docentes	ea
 campo-limpo-paulista	Campo Limpo Paulista	Câmara de Campo Limpo Paulista	Vários Cargos	Médio / Técnico / Superior	3			2026-03-10	camara-de-campo-limpo-paulista-sp-retifica-concurso-publico-com-salarios-de-ate-10-6-mil	ea
 campo-limpo-paulista	Campo Limpo Paulista	Etec - Escola Técnica Estadual de Campo Limpo Paulista	Professor de Ensino Médio e Técnico	Superior	0	CR		2026-01-29	etec-de-campo-limpo-paulista-sp-abre-dois-processos-seletivos-para-docentes	ea
 campo-limpo-paulista	Campo Limpo Paulista	Etec - Escola Técnica - Campo Limpo Paulista	Professor de Ensino Médio e Técnico	Superior	0			2026-01-09	etec-de-campo-limpo-paulista-sp-abre-inscricoes-para-dois-processos-seletivos	ea
@@ -15550,6 +15550,7 @@ jandira	Jandira	Prefeitura de Jandira	Agente Comunitário de Saúde	Fundamental	
 jandira	Jandira	Câmara de Jandira	Comprador	Ensino Médio	1			2008-06-13	camara-de-jandira-sp-oferece-salario-de-1188	ea
 jandira	Jandira	Prefeitura de Jandira	Vários Cargos	Fundamental / Médio / Superior	1000			2008-01-04	jandira-sp-abre-1000-vagas-de-ate-4600	ea
 jandira	Jandira	Prefeitura de Jandira	Guarda Civil Municipal	Ensino Médio	15				prefeitura-de-jandira-sp-suspende-concurso-publico-com-15-vagas	suspenso
+jardinopolis	Jardinópolis	Prefeitura de Jardinópolis	Professor de Educação Básica I, Professor de Educação Básica II	Superior	10			2027-01-04	prefeitura-de-jardinopolis-sp-abre-10-vagas-e-cadastro-reserva-para-professores-de-nivel-superior	na
 jardinopolis	Jardinópolis	Prefeitura de Jardinópolis	Vários Cargos	Fundamental / Médio / Técnico / Superior	87			2026-06-08	prefeitura-de-jardinopolis-sp-retifica-concurso-publico-para-diversos-cargos	ea
 jardinopolis	Jardinópolis	Prefeitura de Jardinópolis	Professores	Superior	0			2024-04-22	novo-processo-seletivo-e-retificado-pela-prefeitura-de-jardinopolis-sp	ea
 jardinopolis	Jardinópolis	Prefeitura de Jardinópolis	Vários Cargos	Superior	4			2023-10-13	prefeitura-de-jardinopolis-sp-anuncia-quatro-vagas-em-novo-processo-seletivo	ea
@@ -24240,8 +24241,9 @@ presidente-epitacio	Presidente Epitácio	Prefeitura de Presidente Epitácio	Agen
 presidente-epitacio	Presidente Epitácio	Prefeitura de Presidente Epitácio	Professores	Médio / Superior	0			2010-09-23	prefeitura-de-presidente-epitacio-sp-oferece-diversas-vagas-para-professores	ea
 presidente-epitacio	Presidente Epitácio	Prefeitura de Presidente Epitácio	Educador Social	Superior	7			2010-02-05	23-vagas-destinadas-a-prefeitura-de-presidente-epitacio-sp	ea
 presidente-epitacio	Presidente Epitácio	Prefeitura de Presidente Epitácio	Ag. Com. Saúde e Ag. Comb. Endemias	Fundamental	15			2009-11-11	prefeitura-de-presidente-epitacio-sp-oferece-15-vagas-de-ate-620	ea
-presidente-prudente	Presidente Prudente	Unesp - Universidade Estadual Paulista	Professor Substituto, Professor Titular	Superior	2			2027-01-27	unesp-sp-abre-concursos-publicos-para-cargos-de-professor-em-presidente-prudente	na
-presidente-prudente	Presidente Prudente	Unesp - Universidade Estadual Paulista	Professor substituto	Superior	1		2026-12-28	2027-01-11	unesp-sp-abre-concurso-para-professor-substituto-em-presidente-prudente	na
+presidente-prudente	Presidente Prudente	Unesp - Universidade Estadual Paulista "Júlio de Mesquita Filho"	Professor Titular	Superior	1			2027-01-27	unesp-de-presidente-prudente-sp-abre-concurso-para-professor-titular-em-economia-regional-e-urbana	na
+presidente-prudente	Presidente Prudente	Unesp - Universidade Estadual Paulista	Professor substituto	Superior	1			2027-01-11	unesp-sp-abre-concurso-para-professor-substituto-em-presidente-prudente	na
+presidente-prudente	Presidente Prudente	Unesp - Universidade Estadual Paulista	Professor Substituto	Superior	1			2027-01-05	unesp-sp-abre-concurso-para-professor-substituto-de-educacao-fisica-em-presidente-prudente	na
 presidente-prudente	Presidente Prudente	CIOP - Consórcio Intermunicipal do Oeste Paulista	Agente de Apoio Educacional	Ensino Médio	40			2027-01-03	ciop-sp-abre-concurso-publico-com-40-vagas-de-nivel-medio-em-presidente-prudente	na
 presidente-prudente	Presidente Prudente	UNESP - Universidade Estadual Paulista "Júlio de Mesquita Filho"	Professor Substituto	Superior	1			2026-12-01	unesp-sp-abre-concurso-para-professor-substituto-de-matematica-em-presidente-prudente	ea
 presidente-prudente	Presidente Prudente	UNESP - Universidade Estadual Paulista "Júlio de Mesquita Filho"	Professor Substituto	Superior	1			2026-11-30	unesp-abre-concurso-publico-para-professor-substituto-na-area-de-educacao-em-presidente-prudente-sp	ea
@@ -24439,7 +24441,6 @@ presidente-prudente	Presidente Prudente	FATEC - Faculdade de Tecnologia - Presid
 presidente-prudente	Presidente Prudente	UNESP - Universidade Estadual Paulista - Presidente Prudente	Professor Assistente	Superior	1			2023-12-20	unesp-concurso-publico-para-professor-assistente-e-divulgado-em-presidente-prudente-sp	ea
 presidente-prudente	Presidente Prudente	UNESP - Universidade Estadual Paulista - Presidente Prudente	Professor Assistente	Superior	1			2023-12-20	unesp-de-presidente-prudente-sp-promove-concurso-publico-para-professor-assistente	ea
 presidente-prudente	Presidente Prudente	Universidade Estadual Paulista Júlio de Mesquita Filho	Vários Cargos	Fundamental / Médio / Técnico / Superior	7			2023-12-20	unesp-inscricoes-divulgadas-para-novo-concurso-publico-destinado-ao-campus-de-presidente-prudente	ea
-presidente-prudente	Presidente Prudente	UNESP - Universidade Estadual Paulista - Presidente Prudente	Professor Substituto	Superior	6			2023-12-18	unesp-divulga-seis-concursos-publicos-em-presidente-prudente	ea
 presidente-venceslau	Presidente Venceslau	CIRSOP - Consórcio Intermunicipal de Resíduos Sólidos do Oeste Paulista	Assistente Administrativo, Assistente Técnico	Médio / Superior	0			2027-01-14	cirsop-sp-abre-concurso-publico-com-salarios-de-ate-9000-000	na
 presidente-venceslau	Presidente Venceslau	Prefeitura de Presidente Venceslau	Vários Cargos	Médio / Superior	0			2026-12-07	prefeitura-de-presidente-venceslau-sp-abre-selecao-para-profissionais-da-educacao	ea
 presidente-venceslau	Presidente Venceslau	ETEC - Escola Técnica - Presidente Venceslau	Vários Cargos	Superior	0			2025-11-27	etec-de-presidente-venceslau-sp-publica-abertura-das-inscricoes-para-quatro-processos-seletivos	ea
@@ -28892,7 +28893,7 @@ sao-joao-da-boa-vista	São João da Boa Vista	AME - Ambulatório Médico de Espe
 sao-joao-da-boa-vista	São João da Boa Vista	IFSP - Instituto Federal de Educação, Ciência e Tecnologia	Professor Substituto ou Temporário	Superior	1			2013-04-30	ifsp-abre-vaga-para-professor-de-quimica-no-campus-de-sao-joao-da-boa-vista	ea
 sao-joao-da-boa-vista	São João da Boa Vista	Prefeitura de São João da Boa Vista (IPSJBV)	Servente	Fundamental	1			2013-04-08	instituto-de-previdencia-dos-servidores-publicos-de-sao-joao-da-boa-vista-sp-abre-uma-vaga-de-servente	ea
 sao-joao-da-boa-vista	São João da Boa Vista	AME - Ambulatório Médico de Especialidades - S. J. Boa Vista	Médico Ultrassonografista	Superior	1			2013-03-27	ame-de-sao-joao-da-boa-vista-prorroga-inscricao-para-medico-ultrassonografista	ea
-sao-joao-das-duas-pontes	São João das Duas Pontes	Prefeitura de São João das Duas Pontes	Vários Cargos	Médio / Superior	2			2026-12-28	prefeitura-de-sao-joao-das-duas-pontes-sp-anuncia-selecao-para-professores-enfermeiro-e-auxiliar-de-saude-bucal	na
+sao-joao-das-duas-pontes	São João das Duas Pontes	Prefeitura de São João das Duas Pontes	Vários Cargos	Médio / Superior	2			2026-12-29	prefeitura-de-sao-joao-das-duas-pontes-sp-anuncia-selecao-para-professores-enfermeiro-e-auxiliar-de-saude-bucal	na
 sao-joao-das-duas-pontes	São João das Duas Pontes	Prefeitura de São João das Duas Pontes	Vários Cargos	Médio / Superior	3			2026-09-28	prefeitura-de-sao-joao-das-duas-pontes-sp-abre-processo-seletivo-para-diversos-cargos	ea
 sao-joao-das-duas-pontes	São João das Duas Pontes	Prefeitura de São João das Duas Pontes	Vários Cargos	Fundamental / Médio / Superior	8			2023-12-04	em-sao-joao-das-duas-pontes-sp-prefeitura-retifica-um-dos-editais-de-concurso-publico-e-processo-seletivo	ea
 sao-joao-das-duas-pontes	São João das Duas Pontes	Prefeitura de São João das Duas Pontes	Vários Cargos	Fundamental Incompleto / Fundamental / Médio / Técnico / Superior	12			2022-03-25	prefeitura-de-sao-joao-das-duas-pontes-sp-divulga-processo-seletivo	ea
