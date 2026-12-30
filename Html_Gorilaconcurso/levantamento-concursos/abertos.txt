@@ -984,3 +984,15 @@ SP|CIRSOP - Consórcio Intermunicipal de Resíduos Sólidos do Oeste Paulista|-|
 ES|Ifes - Instituto Federal do Espírito Santo|-|CR|Professor Regente (Superior)|03/01/2027|ifes-es-abre-selecao-para-cadastro-reserva-de-professores-regentes-em-diversas-areas-de-computacao
 PR|CRO/PR - Conselho Regional de Odontologia do Paraná|-|12|Vários Cargos (Médio / Superior)|14/01/2027|cro-pr-prorroga-inscricoes-de-concurso-publico-com-12-vagas-e-salarios-de-ate-14318
 GO|IFG - Instituto Federal de Educação, Ciência e Tecnologia de Goiás|-|2|Professor Substituto (Superior)|27/01/2027|ifg-go-abre-selecao-para-professores-substitutos-em-inhumas
+RO|UNIR - Fundação Universidade Federal de Rondônia|-|1|Professor visitante (Superior)|20/01/2027|unir-ro-selecao-para-professor-visitante-oferece-remuneracao-de-ate-26326
+RR|SEMED - Secretaria Municipal de Educação de São Luiz do Anauá|-|126|Vários Cargos (Fundamental / Médio / Superior)|07/01/2027|prefeitura-de-sao-luiz-do-anaua-rr-abre-126-vagas-na-area-da-educacao
+TO|IFTO - Instituto Federal de Educação, Ciência e Tecnologia do Tocantins|-|0|Professor substituto (Superior)|24/01/2027|ifto-to-anuncia-processo-seletivo-para-professores-substitutos-com-remuneracao-de-ate-8992
+PI|IFPI - Instituto Federal de Educação, Ciência e Tecnologia do Piauí|-|0|Professor substituto (Superior)|09/01/2027|ifpi-pi-abre-processo-seletivo-para-professores-substitutos-com-salarios-de-ate-8340
+MG|HOB - Hospital Metropolitano Odilon Behrens|-|0|Farmacêutico, Técnico em Nutrição e Dietética (Técnico / Superior)|07/01/2027|hospital-metropolitano-odilon-behrens-mg-abre-selecoes-para-farmaceutico-e-tecnico-em-nutricao
+MG|IFTM - Instituto Federal de Educação, Ciência e Tecnologia do Triângulo Mineiro|-|4|Professor substituto (Superior)|10/01/2027|iftm-mg-abre-processo-seletivo-para-professores-com-salarios-de-ate-8340
+MG|UFMG - Universidade Federal de Minas Gerais|-|108|Analista em Educação, Técnico em Educação (Médio / Técnico / Superior)|01/02/2027>01/03/2027|ufmg-mg-abre-concurso-publico-com-108-vagas-para-tecnicos-e-analistas
+ES|HIFA - Hospital Materno Infantil Francisco de Assis|-|11|Vários Cargos (Superior)|05/01/2027|hospital-materno-infantil-francisco-de-assis-es-prorroga-selecao-com-11-vagas-para-residencia-multiprofissional
+ES|IPAJM - Instituto de Previdência dos Servidores do Estado do Espírito Santo|-|5|Assistente Social Previdenciário, Médico Perito Previdenciário, Psicólogo Previdenciário (Superior)|27/01/2027|ipajm-es-abre-concurso-publico-com-vagas-de-nivel-superior-e-ganhos-acima-de-8-mil
+ES|PROCON/ES - Instituto Estadual de Proteção e Defesa do Consumidor|-|20|Agente em Defesa do Consumidor (Superior)|18/01/2027>18/02/2027|procon-es-abre-concurso-com-20-vagas-imediatas-e-200-para-cadastro-reserva
+RS|Unipampa - Universidade Federal do Pampa|-|0|Professor Regente (Superior)|14/01/2027|unipampa-rs-abre-selecao-simplificada-para-professor-de-libras-com-bolsa-de-1850
+MT|UFMT - Universidade Federal de Mato Grosso|-|0|Professor Substituto (Superior)|12/01/2027|ufmt-mt-abre-processo-seletivo-para-professor-substituto-de-engenharia-civil

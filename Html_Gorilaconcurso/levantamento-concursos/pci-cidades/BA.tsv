@@ -875,6 +875,7 @@ guajeru	Guajeru	Prefeitura de Guajeru	Vários Cargos	Não informada	0			2019-02-
 guajeru	Guajeru	Prefeitura de Guajeru	Vários Cargos	Não informada	0			2018-08-17	novo-processo-seletivo-e-anunciado-pela-prefeitura-de-guajeru-ba	ea
 guajeru	Guajeru	Prefeitura de Guajeru	Vários Cargos	Não informada	0			2018-03-07	novo-processo-seletivo-e-realizado-pela-prefeitura-de-guajeru-ba	ea
 guajeru	Guajeru	Câmara de Guajeru	Vários Cargos	Fundamental / Médio	10			2011-10-14	camara-de-guajeru-ba-abre-concurso-publico-com-10-vagas-de-ate-1000	ea
+guanambi	Guanambi	Prefeitura de Guanambi	Professor	Superior	196			2027-01-18	prefeitura-de-guanambi-ba-abre-selecao-com-196-vagas-para-professores-de-nivel-superior	na
 guanambi	Guanambi	CIS Alto Sertão - Consórcio Interfederativo de Saúde do Alto Sertão	Enfermeiro	Superior	1			2026-12-18	cis-alto-sertao-ba-abre-vaga-e-cadastro-reserva-para-enfermeiro	ea
 guanambi	Guanambi	IF Baiano - Instituto Federal de Educação, Ciência e Tecnologia Baiano	Professor Substituto	Superior	1			2026-05-25	if-baiano-abre-processo-seletivo-para-professor-substituto-de-geografia-no-campus-guanambi	ea
 guanambi	Guanambi	IF Baiano - Instituto Federal de Educação, Ciência e Tecnologia Baiano	Professor Substituto (Informática)	Superior	1			2025-12-28	if-baiano-publica-edital-de-processo-seletivo-para-o-campus-de-guanambi	ea
@@ -1861,9 +1862,10 @@ salinas-da-margarida	Salinas da Margarida	Prefeitura de Salinas da Margarida	Vá
 salinas-da-margarida	Salinas da Margarida	Prefeitura de Salinas da Margarida	Vários Cargos	Fundamental / Médio / Superior	128			2011-11-30	prefeitura-de-salinas-da-margarida-ba-abre-128-vagas-e-salarios-de-ate-9-2-mil	ea
 salvador	Salvador	PGE - Procuradoria Geral do Estado da Bahia	Analista de Procuradoria, Assistente de Procuradoria	Médio / Superior	115		2027-01-11	2027-02-19	pge-ba-abre-concurso-publico-com-115-vagas-de-niveis-medio-e-superior	na
 salvador	Salvador	PGE - Procuradoria Geral do Estado da Bahia	Procurador do Estado	Superior	20		2027-01-11	2027-02-19	pge-ba-abre-concurso-publico-com-20-vagas-para-procurador-do-estado	na
-salvador	Salvador	CREF13/BA - Conselho Regional de Educação Física da 13ª Região do Estado da Bahia	Advogado, Agente de Orientação e Fiscalização, Assistente Financeiro	Superior	4		2027-01-04	2027-02-11	cref13-ba-ba-abre-concurso-publico-com-vagas-de-nivel-superior-em-salvador	na
+salvador	Salvador	CREF13/BA - Conselho Regional de Educação Física da 13ª Região do Estado da Bahia	Agente de Orientação e Fiscalização, Assistente Financeiro	Superior	3		2027-01-04	2027-02-11	cref13-ba-retifica-concurso-publico-com-tres-vagas-de-nivel-superior-em-salvador	na
 salvador	Salvador	Com2ºDN - Comando do 2º Distrito Naval	Vários Cargos	Fundamental / Médio / Técnico	65			2027-02-03	marinha-do-brasil-com2-dn-abre-selecao-com-65-vagas-para-pracas-temporarios-na-ba-e-se	na
-salvador	Salvador	OGMOSA - Órgão Gestor de Mão de Obra do Trabalho Portuário dos Portos de Salvador e Aratu	Vários Cargos	Ensino Médio	50			2026-12-28	ogmosa-ba-abre-processo-seletivo-para-50-vagas-de-trabalhador-portuario-avulso-em-salvador-e-aratu	na
+salvador	Salvador	Prefeitura de Salvador	Educador Social	Ensino Médio	78			2027-01-11	prefeitura-de-salvador-ba-abre-selecao-com-78-vagas-para-educador-social-no-carnaval	na
+salvador	Salvador	OGMOSA - Órgão Gestor de Mão de Obra do Trabalho Portuário dos Portos de Salvador e Aratu	Vários Cargos	Ensino Médio	50			2026-12-28	ogmosa-ba-abre-processo-seletivo-para-50-vagas-de-trabalhador-portuario-avulso-em-salvador-e-aratu	ea
 salvador	Salvador	FESF-SUS - Fundação Estatal Saúde da Família	Médico(a), Preceptor(a)	Superior	3			2026-12-15	fesf-sus-ba-abre-selecao-para-medicos-com-remuneracao-de-ate-16614	ea
 salvador	Salvador	Prefeitura de Salvador	Guarda Civil Municipal	Ensino Médio	50			2026-10-30	prefeitura-de-salvador-ba-abre-concurso-publico-para-guardas-civis-municipais	ea
 salvador	Salvador	PCBA - Polícia Civil da Bahia	Delegado de Polícia Civil, Escrivão de Polícia Civil, Investigador de Polícia Civil	Superior	750			2026-09-13	policia-civil-ba-prorroga-inscricoes-do-concurso-publico-para-delegado-investigador-e-escrivao	ea
@@ -2058,7 +2060,6 @@ salvador	Salvador	SSP - Secretaria de Estado de Segurança Pública	Vários Carg
 salvador	Salvador	AGERSA - Agência Reguladora de Saneamento Básico do Estado da Bahia	Técnicos de Nível Superior	Superior	18			2018-06-04	agersa-ba-anuncia-novo-processo-seletivo	ea
 salvador	Salvador	Prefeitura de Salvador	Estagiários	Superior Incompleto	8			2018-05-30	processo-seletivo-para-estagiarios-e-realizado-pela-prefeitura-de-salvador-ba	ea
 salvador	Salvador	DETRAN - Departamento de Trânsito	Técnico de Nível Médio	Ensino Médio	47			2018-05-07	detran-ba-divulga-novo-processo-seletivo-com-47-oportunidades	ea
-salvador	Salvador	UNEB - Universidade do Estado da Bahia	Professores Articuladores e de Oficina	Superior	8			2018-04-20	uneb-ba-anuncia-processo-seletivo-com-oito-oportunidades	ea
 santa-barbara	Santa Bárbara	Câmara de Santa Bárbara	Vários Cargos	Fundamental / Médio	8			2013-03-05	camara-de-santa-barbara-ba-prorroga-inscricao-do-edital-n-001-2013	ea
 santa-brigida	Santa Brígida	Prefeitura de Santa Brígida	Professor de Informática - Fundamental 20h, Intérprete de Libras	Superior	2			2025-09-18	prefeitura-de-santa-brigida-ba-abre-processo-seletivo-para-professor-de-informatica-e-interprete-de-libras	ea
 santa-cruz-cabralia	Santa Cruz Cabrália	Prefeitura de Santa Cruz de Cabrália	Vários Cargos	Fundamental / Médio / Técnico / Superior	135			2024-01-26	processo-seletivo-com-135-oportunidades-e-divulgado-pela-prefeitura-de-santa-cruz-cabralia-ba	ea
