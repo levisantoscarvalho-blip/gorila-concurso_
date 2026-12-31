@@ -450,7 +450,8 @@ carire	Cariré	Prefeitura de Cariré	Vários Cargos	Fundamental / Médio / Super
 carire	Cariré	Prefeitura de Cariré	Vários Cargos	Fundamental / Médio / Superior	386			2013-11-17	prefeitura-de-carire-ce-prorroga-as-inscricoes-e-retifica-o-edital-n-001-2013-386-vagas	ea
 caririacu	Caririaçu	Câmara de Caririaçu	Vários Cargos	Fundamental / Médio / Superior	7			2025-08-24	camara-de-caririacu-ce-anuncia-abertura-das-inscricoes-para-edital-de-concurso-publico	ea
 caririacu	Caririaçu	UFCA - Universidade Federal do Cariri	Professor Substituto	Superior	3			2025-04-22	ufca-informa-abertura-de-processo-seletivo-para-cargo-de-professor	ea
-carius	Cariús	Prefeitura de Cariús	Diretor Escolar	Superior	0		2026-12-29	2027-01-05	prefeitura-de-carius-ce-abre-selecao-para-banco-de-gestores-escolares	na
+carius	Cariús	Prefeitura de Cariús	Vários Cargos	Médio / Superior	0	CR		2027-01-07	prefeitura-de-carius-ce-abre-selecao-para-professores-e-profissionais-de-nivel-medio-e-superior	na
+carius	Cariús	Prefeitura de Cariús	Diretor Escolar	Superior	0			2027-01-05	prefeitura-de-carius-ce-abre-selecao-para-banco-de-gestores-escolares	na
 carius	Cariús	Prefeitura de Cariús	Vários Cargos	Médio / Técnico / Superior	0			2025-08-01	prefeitura-de-carius-ce-promove-inscricoes-para-novo-processo-seletivo	ea
 carius	Cariús	Prefeitura de Cariús	Vários Cargos	Médio / Superior	0			2025-04-15	prefeitura-de-carius-ce-abre-processo-seletivo-para-cadastro-reserva	ea
 carius	Cariús	Prefeitura de Cariús	Voluntário Colaborador	Fundamental / Médio	0			2025-01-23	prefeitura-de-carius-ce-divulga-processo-seletivo-para-voluntario-colaborador	ea
@@ -520,6 +521,7 @@ caucaia	Caucaia	Prefeitura de Caucaia	Vários Cargos	Técnico / Superior	0			201
 caucaia	Caucaia	Câmara de Caucaia	Vários Cargos	Fundamental / Médio / Superior	13			2010-01-08	13-vagas-de-ate-3460-para-camara-de-caucaia-ce	ea
 caucaia	Caucaia	Prefeitura de Caucaia	Vários Cargos	Fundamental / Médio / Superior	2882			2009-10-08	2882-vagas-de-ate-4400-para-prefeitura-de-caucaia-ce	ea
 caucaia	Caucaia	Prefeitura de Caucaia - Edital 1	Vários Cargos	Médio / Superior	137				4426-vagas-para-a-prefeitura-de-caucaia-ce	suspenso
+cedro	Cedro	Prefeitura de Cedro	Enfermeiro	Superior	1			2027-01-06	prefeitura-de-cedro-ce-abre-selecao-para-cargo-de-enfermeiro	na
 cedro	Cedro	IFCE - Instituto Federal de Educação, Ciência e Tecnologia - Cedro	Professor Substituto	Superior	6			2025-05-26	ifce-abre-edital-de-processo-seletivo-para-o-campus-de-cedro	ea
 cedro	Cedro	IFCE - Instituto Federal de Educação, Ciência e Tecnologia	Professor Substituto	Superior	1			2024-04-20	ifce-retifica-novo-processo-seletivo-para-contratacao-de-professor-substituto	ea
 cedro	Cedro	Prefeitura de Cedro	Vários Cargos	Fundamental / Médio / Técnico / Superior	218			2024-04-03	prefeitura-de-cedro-ce-retifica-um-dos-dois-concursos-publicos	ea
@@ -1556,6 +1558,7 @@ meruoca	Meruoca	Prefeitura de Meruoca	Vários Cargos	Médio / Técnico / Superio
 meruoca	Meruoca	Prefeitura de Meruoca	Vários Cargos	Médio / Superior	47			2025-01-08	prefeitura-de-meruoca-ce-informa-abertura-de-edital-de-processo-seletivo-com-47-vagas	ea
 meruoca	Meruoca	Prefeitura de Meruoca	Vários Cargos	Fundamental / Médio / Superior	0			2022-02-25	prefeitura-de-meruoca-ce-anuncia-novo-processo-seletivo-com-34-cargos	ea
 meruoca	Meruoca	Prefeitura de Meruoca	Vários Cargos	Fundamental / Médio / Superior	187			2014-03-10	meruoca-ce-divulga-terceiro-aditivo-ao-concurso-para-contratacao-e-formacao-de-cadastro	ea
+milagres	Milagres	Prefeitura de Milagres	Profissional de Apoio Escolar Cuidador	Ensino Médio	0	CR		2027-01-07	prefeitura-de-milagres-ce-anuncia-selecao-para-cuidadores-com-remuneracao-de-1621	na
 milagres	Milagres	Prefeitura de Milagres	Vários Cargos	Fundamental / Médio / Técnico / Superior	48			2026-05-11	prefeitura-de-milagres-ce-divulga-retificacoes-de-concursos-publicos	ea
 milagres	Milagres	Prefeitura de Milagres	Vários Cargos	Fundamental / Médio / Técnico / Superior	0	CR		2026-01-26	prefeitura-de-milagres-ce-retifica-editais-de-processos-seletivos-para-cadastro-reserva	ea
 milagres	Milagres	Prefeitura de Milagres	Vários Cargos	Fundamental / Médio / Superior	158			2018-09-14	concurso-publico-e-retificado-novamente-pela-prefeitura-de-milagres-ce	ea
@@ -1682,8 +1685,8 @@ morrinhos	Morrinhos	Câmara de Morrinhos	Vários Cargos	Fundamental / Médio / T
 morrinhos	Morrinhos	Prefeitura de Morrinhos	Vários Cargos	Fundamental / Médio / Técnico / Superior	419			2025-10-10	prefeitura-de-morrinhos-ce-reabre-inscricoes-de-tres-concursos-publicos	ea
 morrinhos	Morrinhos	Prefeitura de Morrinhos	Vários Cargos	Não informada	0			2016-06-08	prefeitura-de-morrinhos-ce-anuncia-processo-seletivo	ea
 morrinhos	Morrinhos	Prefeitura de Morrinhos	Vários Cargos	Médio / Superior	22			2015-12-11	prefeitura-de-morrinhos-ce-retifica-edital-do-concurso-com-22-vagas	ea
-mucambo	Mucambo	Prefeitura de Mucambo	Guarda Municipal	Ensino Médio	15			2026-12-28	prefeitura-de-mucambo-ce-abre-concurso-publico-com-15-vagas-para-guarda-municipal	na
-mucambo	Mucambo	Prefeitura de Mucambo	Vários Cargos	Fundamental / Médio / Superior	48			2026-12-28	prefeitura-de-mucambo-ce-abre-concurso-publico-com-48-vagas-para-a-educacao	na
+mucambo	Mucambo	Prefeitura de Mucambo	Guarda Municipal	Ensino Médio	15			2027-01-18	prefeitura-de-mucambo-ce-reabre-inscricoes-de-concurso-com-15-vagas-para-guarda-municipal	na
+mucambo	Mucambo	Prefeitura de Mucambo	Vários Cargos	Fundamental / Médio / Superior	48			2027-01-18	prefeitura-de-mucambo-ce-reabre-inscricoes-de-concurso-com-48-vagas-para-a-educacao	na
 mucambo	Mucambo	Secretaria Municipal de Educação de Mucambo	Diretor Escolar	Superior	0			2026-12-23	secretaria-municipal-de-educacao-de-mucambo-ce-abre-selecao-para-diretores-escolares	ea
 mulungu	Mulungu	Prefeitura de Mulungu	Vários Cargos	Fundamental Incompleto / Fundamental / Médio / Superior	124			2023-01-15	prefeitura-de-mulungu-ce-reabre-inscricoes-para-concurso-publico-com-105-vagas	ea
 mulungu	Mulungu	Prefeitura de Mulungu	Vários Cargos	Fundamental / Médio / Superior	63			2018-01-12	processo-seletivo-da-prefeitura-de-mulungu-ce-passa-por-nova-retificacao	ea
@@ -1868,6 +1871,7 @@ penaforte	Penaforte	Prefeitura de Penaforte	Assistente de Alfabetização	Médio
 penaforte	Penaforte	Prefeitura de Penaforte	Vários Cargos	Médio / Superior	12			2015-03-16	prefeitura-de-penaforte-ce-realiza-selecao-para-a-secretaria-de-educacao	ea
 penaforte	Penaforte	Prefeitura de Penaforte	Vários Cargos	Fundamental / Médio / Superior	130			2013-11-18	prefeitura-de-penaforte-ce-retifica-concurso-n-001-2013-com-130-vagas	ea
 penaforte	Penaforte	Prefeitura de Penaforte	Vários Cargos	Médio / Superior	22			2009-09-13	prefeitura-de-penaforte-ce-oferece-22-vagas-de-ate-5300	ea
+pentecoste	Pentecoste	Prefeitura de Pentecoste	Vários Cargos	Fundamental Incompleto / Fundamental / Médio / Técnico / Superior	273			2027-01-06	prefeitura-de-pentecoste-ce-abre-processo-seletivo-com-273-vagas-temporarias	na
 pentecoste	Pentecoste	Câmara de Pentecoste	Vários Cargos	Fundamental / Médio	11			2024-11-12	camara-de-pentecoste-ce-retifica-novo-edital-de-concurso-publico	ea
 pentecoste	Pentecoste	Prefeitura de Pentecoste	Guarda Municipal	Ensino Médio	10			2022-11-07	prefeitura-de-pentecoste-ce-divulga-edital-de-concurso-publico	ea
 pentecoste	Pentecoste	Prefeitura de Pentecoste	Vários Cargos	Fundamental Incompleto / Fundamental / Médio / Técnico / Superior	295			2021-05-03	prefeitura-de-pentecoste-ce-prorroga-inscricoes-de-processo-seletivo-com-295-vagas	ea

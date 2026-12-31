@@ -996,3 +996,14 @@ ES|IPAJM - Instituto de Previdência dos Servidores do Estado do Espírito Santo
 ES|PROCON/ES - Instituto Estadual de Proteção e Defesa do Consumidor|-|20|Agente em Defesa do Consumidor (Superior)|18/01/2027>18/02/2027|procon-es-abre-concurso-com-20-vagas-imediatas-e-200-para-cadastro-reserva
 RS|Unipampa - Universidade Federal do Pampa|-|0|Professor Regente (Superior)|14/01/2027|unipampa-rs-abre-selecao-simplificada-para-professor-de-libras-com-bolsa-de-1850
 MT|UFMT - Universidade Federal de Mato Grosso|-|0|Professor Substituto (Superior)|12/01/2027|ufmt-mt-abre-processo-seletivo-para-professor-substituto-de-engenharia-civil
+RR|UERR - Universidade Estadual de Roraima|-|0|Professor (Superior)|21/01/2027|uerr-rr-reabre-selecao-para-professores-temporarios-em-diversas-areas-e-cidades
+TO|UFT - Universidade Federal do Tocantins|-|10|Professor visitante (Superior)|18/01/2027>05/02/2027|uft-to-abre-processo-seletivo-com-10-vagas-para-professor-visitante-e-salarios-acima-de-26-mil
+SP|COMAER - Comando da Aeronáutica|-|55|Oficial Aviador, Oficial Intendente, Oficial de Infantaria da Aeronáutica (Ensino Médio)|21/01/2027>15/02/2027|comando-da-aeronautica-sp-abre-55-vagas-para-oficiais-aviadores-intendentes-e-de-infantaria
+RJ|UFF - Universidade Federal Fluminense|-|1|Professor substituto (Superior)|18/01/2027|uff-rj-abre-processo-seletivo-para-professor-substituto-em-gestao-de-biblioteca
+MG|CISDESTE - Consórcio Intermunicipal de Saúde para o Gerenciamento da Rede de Urgência e Emergência da Macro Sudeste|-|4|Condutor Socorrista, Técnico de Enfermagem (Médio / Técnico)|03/01/2027|cisdeste-mg-abre-vagas-para-condutor-socorrista-e-tecnico-de-enfermagem-em-5-cidades
+MG|FUNDECC - Fundação de Desenvolvimento Científico e Cultural|-|1|GCTI Gestor do Parque (Superior)|03/01/2027|fundecc-mg-abre-processo-seletivo-para-o-cargo-de-gestor-do-parque-com-remuneracao-de-9630
+MG|SEMAD, ARSAE, ARTEMIG, FEAM, IEF e IGAM - Órgãos estaduais de meio ambiente e regulação|-|307|Vários Cargos (Médio / Superior)|30/03/2027|semad-arsae-artemig-feam-ief-e-igam-mg-abrem-concurso-unificado-com-307-vagas
+DF|AGU - Advocacia-Geral da União|-|170|Vários Cargos (Superior)|11/05/2027>03/06/2027|agu-df-abre-concursos-com-170-vagas-para-advogados-e-procuradores
+DF|DPU - Defensoria Pública da União|-|14|Defensor Público Federal de Segunda Categoria (Superior)|25/01/2027|defensoria-publica-da-uniao-df-abre-concurso-com-subsidio-de-28955
+MT|SEDUC - Secretaria de Estado de Educação de Mato Grosso|-|196|Analista de Desenvolvimento Econômico e Social (Superior)|18/01/2027|seduc-mt-abre-processo-seletivo-com-196-vagas-e-salarios-de-8269
+MT|UFMT - Universidade Federal de Mato Grosso|-|CR|Professor substituto (Superior)|15/01/2027|ufmt-mt-abre-selecao-para-professor-substituto-de-libras-com-salarios-de-ate-8058

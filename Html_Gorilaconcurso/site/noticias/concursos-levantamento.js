@@ -1,12 +1,12 @@
 /* ════════════════════════════════════════════
-   LEVANTAMENTO DE CONCURSOS DE TODOS OS ESTADOS (atualizado em 30/12/2026; pedido do Levi: só dado real, com fonte)
+   LEVANTAMENTO DE CONCURSOS DE TODOS OS ESTADOS (atualizado em 31/12/2026; pedido do Levi: só dado real, com fonte)
    • Inscrições abertas: PCI Concursos (páginas por região; o robô diário atualiza). Quando a data "ate" passa, o site mostra
      "inscrições encerradas" sozinho (cmConcursoHoje em concursos-mapa.js).
    • Previstos: Estratégia Concursos (páginas por estado, ago–out/2026), O Liberal (PA) e JC Concursos (PC-TO).
    Arquivo GERADO a partir de duas tabelas; SP também tem o levantamento manual em concursos-dados.js.
    ════════════════════════════════════════════ */
 const CONCURSOS_LEVANTAMENTO = {
-  AC: { atualizado:"30/12/2026", todos:"https://www.pciconcursos.com.br/concursos/norte/",
+  AC: { atualizado:"31/12/2026", todos:"https://www.pciconcursos.com.br/concursos/norte/",
     estaduais: [
       {orgao:"TCE-AC",cargo:"Auditor (conselheiro substituto)",status:"aberto",vagas:1,ate:"2026-10-26",quando:"até 26/10/2026",fonte:{nome:"PCI Concursos",url:"https://www.pciconcursos.com.br/noticias/tce-ac-reabre-concurso-para-auditor-conselheiro-substituto"}},
       {orgao:"IFAC - Instituto Federal de Educação, Ciência e Tecnologia do Acre",cargo:"Professor substituto (Superior)",status:"aberto",vagas:1,ate:"2026-10-23",quando:"até 23/10/2026",fonte:{nome:"PCI Concursos",url:"https://www.pciconcursos.com.br/noticias/ifac-abre-processo-seletivo-para-professor-substituto-de-fisica"}},
@@ -22,7 +22,7 @@ const CONCURSOS_LEVANTAMENTO = {
       '1200401': [ {orgao:"Câmara de Rio Branco",cargo:"Agente e analista legislativo",status:"aberto",vagas:13,ate:"2026-10-13",quando:"até 13/10/2026",fonte:{nome:"PCI Concursos",url:"https://www.pciconcursos.com.br/noticias/camara-de-rio-branco-ac-abre-concurso-publico-com-13-vagas-imediatas"}}, {orgao:"Câmara de Rio Branco",cargo:"Procurador e polícia legislativa",status:"aberto",vagas:3,ate:"2026-10-15",quando:"até 15/10/2026",fonte:{nome:"PCI Concursos",url:"https://www.pciconcursos.com.br/noticias/camara-de-rio-branco-ac-abre-concursos-publicos-para-procuradores-e-agentes-legislativos"}} ],
     },
   },
-  AL: { atualizado:"30/12/2026", todos:"https://www.pciconcursos.com.br/concursos/nordeste/",
+  AL: { atualizado:"31/12/2026", todos:"https://www.pciconcursos.com.br/concursos/nordeste/",
     estaduais: [
       {orgao:"SEFAZ-AL",cargo:"Auditor fiscal",status:"aberto",vagas:40,ate:"2026-10-21",quando:"até 21/10/2026",fonte:{nome:"PCI Concursos",url:"https://www.pciconcursos.com.br/noticias/sefaz-al-abre-concurso-publico-com-vagas-para-o-cargo-de-auditor-fiscal"}},
       {orgao:"ADEAL",cargo:"Fiscal estadual agropecuário",status:"aberto",vagas:20,ate:"2026-10-20",quando:"até 20/10/2026",fonte:{nome:"PCI Concursos",url:"https://www.pciconcursos.com.br/noticias/adeal-abre-concurso-publico-para-cargos-de-fiscal-estadual-agropecuario"}},
@@ -41,7 +41,7 @@ const CONCURSOS_LEVANTAMENTO = {
       '2704500': [ {orgao:"Prefeitura de Maragogi",cargo:"A definir",status:"previsto",vagas:0,quando:"Comissão formada (notícia de 25/08/2026)",fonte:{nome:"Estratégia Concursos",url:"https://concursos.estrategia.com/portal/concursos-al/"}} ],
     },
   },
-  AM: { atualizado:"30/12/2026", todos:"https://www.pciconcursos.com.br/concursos/norte/",
+  AM: { atualizado:"31/12/2026", todos:"https://www.pciconcursos.com.br/concursos/norte/",
     estaduais: [
       {orgao:"CRA-AM",cargo:"Vários cargos",status:"aberto",vagas:10,ate:"2026-10-15",quando:"até 15/10/2026",fonte:{nome:"PCI Concursos",url:"https://www.pciconcursos.com.br/noticias/cra-am-abre-concurso-publico-com-salarios-de-ate-3683-em-manaus"}},
       {orgao:"DPE - Defensoria Pública do Estado do Amazonas",cargo:"Vários Cargos (Médio / Técnico / Superior)",status:"aberto",vagas:5,ate:"2027-01-04",de:"2026-11-30",quando:"de 30/11/2026 a 04/01/2027",fonte:{nome:"PCI Concursos",url:"https://www.pciconcursos.com.br/noticias/dpe-am-abre-concurso-publico-com-salarios-de-ate-8006"}},
@@ -61,7 +61,7 @@ const CONCURSOS_LEVANTAMENTO = {
       '1303403': [ {orgao:"Prefeitura de Parintins",cargo:"Diversos (59 cargos)",status:"previsto",vagas:328,banca:"FGV",quando:"Banca definida (notícia de 09/09/2026)",fonte:{nome:"Estratégia Concursos",url:"https://concursos.estrategia.com/portal/concursos-am/"}}, {orgao:"ISS Parintins",cargo:"Fiscal de tributos",status:"previsto",vagas:0,banca:"FGV",quando:"Banca definida (notícia de 09/09/2026)",fonte:{nome:"Estratégia Concursos",url:"https://concursos.estrategia.com/portal/concursos-am/"}} ],
     },
   },
-  AP: { atualizado:"30/12/2026", todos:"https://www.pciconcursos.com.br/concursos/norte/",
+  AP: { atualizado:"31/12/2026", todos:"https://www.pciconcursos.com.br/concursos/norte/",
     estaduais: [
       {orgao:"Polícia Civil do AP",cargo:"Delegado e oficial investigador",status:"aberto",vagas:396,ate:"2026-10-19",quando:"até 19/10/2026",fonte:{nome:"PCI Concursos",url:"https://www.pciconcursos.com.br/noticias/sead-ap-publica-edital-retificado-de-concurso-para-delegado-e-oficial-investigador-de-policia-civil"}},
       {orgao:"CAU-AP",cargo:"Assistente e agente de fiscalização",status:"aberto",vagas:2,ate:"2026-11-09",quando:"até 09/11/2026",fonte:{nome:"PCI Concursos",url:"https://www.pciconcursos.com.br/noticias/conselho-de-arquitetura-e-urbanismo-do-amapa-abre-concurso-publico-em-macapa"}},
@@ -83,7 +83,7 @@ const CONCURSOS_LEVANTAMENTO = {
       '1600600': [ {orgao:"Prefeitura de Santana",cargo:"Guarda civil municipal",status:"aberto",vagas:50,ate:"2026-11-09",quando:"até 09/11/2026",fonte:{nome:"PCI Concursos",url:"https://www.pciconcursos.com.br/noticias/prefeitura-de-santana-ap-publica-edital-de-concurso-publico-para-guardas-civis-municipais"}} ],
     },
   },
-  BA: { atualizado:"30/12/2026", todos:"https://www.pciconcursos.com.br/concursos/nordeste/",
+  BA: { atualizado:"31/12/2026", todos:"https://www.pciconcursos.com.br/concursos/nordeste/",
     estaduais: [
       {orgao:"UFBA",cargo:"Técnico-administrativo",status:"aberto",vagas:139,ate:"2026-10-29",quando:"até 29/10/2026",fonte:{nome:"PCI Concursos",url:"https://www.pciconcursos.com.br/noticias/ufba-ba-publica-edital-de-concurso-publico-para-tecnicos-administrativos-em-educacao"}},
       {orgao:"Marinha do Brasil (2º Distrito Naval)",cargo:"Oficiais temporários",status:"aberto",vagas:18,ate:"2026-11-10",quando:"até 10/11/2026",fonte:{nome:"PCI Concursos",url:"https://www.pciconcursos.com.br/noticias/marinha-do-brasil-2-distrito-naval-abre-selecao-para-oficiais-temporarios-rm2-na-bahia"}},
@@ -127,7 +127,7 @@ const CONCURSOS_LEVANTAMENTO = {
       '2933307': [ {orgao:"ISS Vitória da Conquista",cargo:"Atendente, técnico e auditor fazendário",status:"previsto",vagas:24,quando:"Comissão formada (notícia de 13/10/2026)",fonte:{nome:"Estratégia Concursos",url:"https://concursos.estrategia.com/portal/concursos-ba/"}} ],
     },
   },
-  CE: { atualizado:"30/12/2026", todos:"https://www.pciconcursos.com.br/concursos/nordeste/",
+  CE: { atualizado:"31/12/2026", todos:"https://www.pciconcursos.com.br/concursos/nordeste/",
     estaduais: [
       {orgao:"SEDUC-CE",cargo:"Professor",status:"aberto",vagas:2000,ate:"2026-10-15",quando:"até 15/10/2026",fonte:{nome:"PCI Concursos",url:"https://www.pciconcursos.com.br/noticias/seduc-e-seplag-ce-abrem-concurso-publico-com-vagas-para-professores"}},
       {orgao:"IFCE",cargo:"Professor substituto",status:"aberto",vagas:2,ate:"2026-10-31",de:"2026-10-21",quando:"de 21/10/2026 a 31/10/2026",fonte:{nome:"PCI Concursos",url:"https://www.pciconcursos.com.br/noticias/ifce-abre-selecao-para-professores-substitutos-no-campus-limoeiro-do-norte"}},
@@ -170,7 +170,7 @@ const CONCURSOS_LEVANTAMENTO = {
       '2311306': [ {orgao:"Prefeitura de Quixadá",cargo:"A definir",status:"previsto",vagas:0,quando:"Anunciado em maio/2025; ainda sem cargos e vagas (notícia de 07/09/2026)",fonte:{nome:"Estratégia Concursos",url:"https://concursos.estrategia.com/portal/concursos-ce/"}} ],
     },
   },
-  DF: { atualizado:"30/12/2026", todos:"https://www.pciconcursos.com.br/concursos/centrooeste/",
+  DF: { atualizado:"31/12/2026", todos:"https://www.pciconcursos.com.br/concursos/centrooeste/",
     estaduais: [
       {orgao:"CGU",cargo:"Auditor federal de finanças e controle",status:"aberto",vagas:60,ate:"2026-11-04",quando:"até 04/11/2026",fonte:{nome:"PCI Concursos",url:"https://www.pciconcursos.com.br/noticias/cgu-abre-concurso-publico-com-vagas-para-auditores-federais-de-financas-e-controle"}},
       {orgao:"HSL - Hospital Santa Lúcia",cargo:"Vários Cargos (Superior)",status:"aberto",vagas:22,ate:"2026-11-09",quando:"até 09/11/2026",fonte:{nome:"PCI Concursos",url:"https://www.pciconcursos.com.br/noticias/hospital-santa-lucia-abre-vagas-para-residencia-medica-em-diversas-especialidades"}},
@@ -198,6 +198,8 @@ const CONCURSOS_LEVANTAMENTO = {
       {orgao:"Com7ºDN - Comando do 7º Distrito Naval",cargo:"Vários Cargos (Fundamental / Médio / Técnico)",status:"aberto",vagas:37,ate:"2027-02-03",quando:"até 03/02/2027",fonte:{nome:"PCI Concursos",url:"https://www.pciconcursos.com.br/noticias/marinha-do-brasil-df-e-to-processo-seletivo-abre-37-vagas-para-pracas-temporarios"}},
       {orgao:"BCB - Banco Central do Brasil",cargo:"Auditor (Superior)",status:"aberto",vagas:100,ate:"2027-02-04",de:"2027-01-04",quando:"de 04/01/2027 a 04/02/2027",fonte:{nome:"PCI Concursos",url:"https://www.pciconcursos.com.br/noticias/banco-central-do-brasil-abre-concurso-com-100-vagas-de-auditor-no-df-rj-e-sp"}},
       {orgao:"BCB - Banco Central do Brasil",cargo:"Técnico do Banco Central do Brasil (Ensino Médio)",status:"aberto",vagas:50,ate:"2027-02-04",de:"2027-01-04",quando:"de 04/01/2027 a 04/02/2027",fonte:{nome:"PCI Concursos",url:"https://www.pciconcursos.com.br/noticias/banco-central-do-brasil-abre-concurso-com-50-vagas-para-tecnico"}},
+      {orgao:"AGU - Advocacia-Geral da União",cargo:"Vários Cargos (Superior)",status:"aberto",vagas:170,ate:"2027-06-03",de:"2027-05-11",quando:"de 11/05/2027 a 03/06/2027",fonte:{nome:"PCI Concursos",url:"https://www.pciconcursos.com.br/noticias/agu-df-abre-concursos-com-170-vagas-para-advogados-e-procuradores"}},
+      {orgao:"DPU - Defensoria Pública da União",cargo:"Defensor Público Federal de Segunda Categoria (Superior)",status:"aberto",vagas:14,ate:"2027-01-25",quando:"até 25/01/2027",fonte:{nome:"PCI Concursos",url:"https://www.pciconcursos.com.br/noticias/defensoria-publica-da-uniao-df-abre-concurso-com-subsidio-de-28955"}},
       {orgao:"Polícia Militar do DF",cargo:"Soldado",status:"previsto",vagas:2000,banca:"Cebraspe",quando:"Banca Cebraspe contratada; cerca de 2 mil vagas estimadas, ainda sem autorização definitiva (notícia de 15/10/2026)",fonte:{nome:"Estratégia Concursos",url:"https://concursos.estrategia.com/portal/concursos-df/"}},
       {orgao:"Polícia Civil do DF",cargo:"Perito e papiloscopista",status:"previsto",vagas:105,quando:"Concurso autorizado (notícia de 15/10/2026)",fonte:{nome:"Estratégia Concursos",url:"https://concursos.estrategia.com/portal/concursos-df/"}},
       {orgao:"SEEDF (Educação)",cargo:"Professor e outros cargos",status:"previsto",vagas:10604,quando:"Autorizado (Portaria 825/2025: 2.650 imediatas + 7.954 cadastro); banca em definição; edital previsto para nov–dez/2026 (notícia de 23/09/2026)",fonte:{nome:"Focus Concursos",url:"https://noticias.focusconcursos.com.br/noticias/concurso-sedf-2026-banca-entra-em-definicao-para-10604-vagas"}},
@@ -209,7 +211,7 @@ const CONCURSOS_LEVANTAMENTO = {
     municipais: {
     },
   },
-  ES: { atualizado:"30/12/2026", todos:"https://www.pciconcursos.com.br/concursos/sudeste/",
+  ES: { atualizado:"31/12/2026", todos:"https://www.pciconcursos.com.br/concursos/sudeste/",
     estaduais: [
       {orgao:"CRECI-ES",cargo:"Vários cargos",status:"aberto",vagas:24,ate:"2026-11-10",quando:"até 10/11/2026",fonte:{nome:"PCI Concursos",url:"https://www.pciconcursos.com.br/noticias/creci-es-abre-concurso-publico-com-salarios-de-ate-8250"}},
       {orgao:"CREF22-ES",cargo:"Nível superior",status:"aberto",vagas:2,ate:"2026-10-20",quando:"até 20/10/2026",fonte:{nome:"PCI Concursos",url:"https://www.pciconcursos.com.br/noticias/cref22-es-abre-concurso-publico-para-cargos-de-nivel-superior"}},
@@ -257,7 +259,7 @@ const CONCURSOS_LEVANTAMENTO = {
       '3202405': [ {orgao:"CODEG Guarapari",cargo:"A definir",status:"previsto",vagas:0,quando:"Comissão formada (notícia de 15/10/2026)",fonte:{nome:"Estratégia Concursos",url:"https://concursos.estrategia.com/portal/concursos-es/"}} ],
     },
   },
-  GO: { atualizado:"30/12/2026", todos:"https://www.pciconcursos.com.br/concursos/centrooeste/",
+  GO: { atualizado:"31/12/2026", todos:"https://www.pciconcursos.com.br/concursos/centrooeste/",
     estaduais: [
       {orgao:"TCE-GO",cargo:"Técnico de controle externo",status:"aberto",vagas:16,ate:"2026-11-06",quando:"até 06/11/2026",fonte:{nome:"PCI Concursos",url:"https://www.pciconcursos.com.br/noticias/tce-go-retifica-concurso-publico-para-tecnicos-de-controle-externo"}},
       {orgao:"IDTECH - Instituto de Desenvolvimento Tecnológico e Humano",cargo:"Vários Cargos (Médio / Técnico / Superior)",status:"aberto",vagas:3,ate:"2026-10-19",quando:"até 19/10/2026",fonte:{nome:"PCI Concursos",url:"https://www.pciconcursos.com.br/noticias/idtech-go-abre-processo-seletivo-para-o-hgg-e-hemogo"}},
@@ -302,7 +304,7 @@ const CONCURSOS_LEVANTAMENTO = {
       '5212501': [ {orgao:"Guarda Municipal de Luziânia",cargo:"Guarda municipal",status:"previsto",vagas:0,quando:"Concurso previsto (notícia de 24/08/2026)",fonte:{nome:"Estratégia Concursos",url:"https://concursos.estrategia.com/portal/concursos-go/"}} ],
     },
   },
-  MA: { atualizado:"30/12/2026", todos:"https://www.pciconcursos.com.br/concursos/nordeste/",
+  MA: { atualizado:"31/12/2026", todos:"https://www.pciconcursos.com.br/concursos/nordeste/",
     estaduais: [
       {orgao:"SEAP-MA",cargo:"Agente penitenciário (seleção)",status:"aberto",vagas:0,ate:"2026-10-23",quando:"até 23/10/2026 · cadastro de reserva",fonte:{nome:"PCI Concursos",url:"https://www.pciconcursos.com.br/noticias/seap-ma-abre-selecao-para-agente-penitenciario-em-godofredo-viana"}},
       {orgao:"SEAP-MA",cargo:"Auxiliar penitenciário (seleção)",status:"aberto",vagas:0,ate:"2026-10-23",quando:"até 23/10/2026 · cadastro de reserva",fonte:{nome:"PCI Concursos",url:"https://www.pciconcursos.com.br/noticias/seap-ma-abre-selecoes-para-auxiliares-penitenciarios-em-diferentes-unidades"}},
@@ -346,7 +348,7 @@ const CONCURSOS_LEVANTAMENTO = {
       '2111300': [ {orgao:"ISS São Luís",cargo:"Auditor fiscal de tributos",status:"previsto",vagas:0,quando:"Concurso autorizado (notícia de 06/10/2026)",fonte:{nome:"Estratégia Concursos",url:"https://concursos.estrategia.com/portal/concursos-ma/"}} ],
     },
   },
-  MG: { atualizado:"30/12/2026", todos:"https://www.pciconcursos.com.br/concursos/sudeste/",
+  MG: { atualizado:"31/12/2026", todos:"https://www.pciconcursos.com.br/concursos/sudeste/",
     estaduais: [
       {orgao:"EMATER-MG",cargo:"Vários cargos",status:"aberto",vagas:120,ate:"2026-10-30",quando:"até 30/10/2026",fonte:{nome:"PCI Concursos",url:"https://www.pciconcursos.com.br/noticias/emater-mg-anuncia-retificacao-de-concurso-publico-com-salarios-de-ate-7321"}},
       {orgao:"Polícia Militar de MG",cargo:"Cadete (formação de oficiais)",status:"aberto",vagas:90,ate:"2026-12-10",de:"2026-11-10",quando:"de 10/11/2026 a 10/12/2026",fonte:{nome:"PCI Concursos",url:"https://www.pciconcursos.com.br/noticias/pmmg-abre-concurso-com-90-vagas-para-o-curso-de-formacao-de-oficiais"}},
@@ -432,6 +434,9 @@ const CONCURSOS_LEVANTAMENTO = {
       {orgao:"HOB - Hospital Metropolitano Odilon Behrens",cargo:"Farmacêutico, Técnico em Nutrição e Dietética (Técnico / Superior)",status:"aberto",vagas:0,ate:"2027-01-07",quando:"até 07/01/2027",fonte:{nome:"PCI Concursos",url:"https://www.pciconcursos.com.br/noticias/hospital-metropolitano-odilon-behrens-mg-abre-selecoes-para-farmaceutico-e-tecnico-em-nutricao"}},
       {orgao:"IFTM - Instituto Federal de Educação, Ciência e Tecnologia do Triângulo Mineiro",cargo:"Professor substituto (Superior)",status:"aberto",vagas:4,ate:"2027-01-10",quando:"até 10/01/2027",fonte:{nome:"PCI Concursos",url:"https://www.pciconcursos.com.br/noticias/iftm-mg-abre-processo-seletivo-para-professores-com-salarios-de-ate-8340"}},
       {orgao:"UFMG - Universidade Federal de Minas Gerais",cargo:"Analista em Educação, Técnico em Educação (Médio / Técnico / Superior)",status:"aberto",vagas:108,ate:"2027-03-01",de:"2027-02-01",quando:"de 01/02/2027 a 01/03/2027",fonte:{nome:"PCI Concursos",url:"https://www.pciconcursos.com.br/noticias/ufmg-mg-abre-concurso-publico-com-108-vagas-para-tecnicos-e-analistas"}},
+      {orgao:"CISDESTE - Consórcio Intermunicipal de Saúde para o Gerenciamento da Rede de Urgência e Emergência da Macro Sudeste",cargo:"Condutor Socorrista, Técnico de Enfermagem (Médio / Técnico)",status:"aberto",vagas:4,ate:"2027-01-03",quando:"até 03/01/2027",fonte:{nome:"PCI Concursos",url:"https://www.pciconcursos.com.br/noticias/cisdeste-mg-abre-vagas-para-condutor-socorrista-e-tecnico-de-enfermagem-em-5-cidades"}},
+      {orgao:"FUNDECC - Fundação de Desenvolvimento Científico e Cultural",cargo:"GCTI Gestor do Parque (Superior)",status:"aberto",vagas:1,ate:"2027-01-03",quando:"até 03/01/2027",fonte:{nome:"PCI Concursos",url:"https://www.pciconcursos.com.br/noticias/fundecc-mg-abre-processo-seletivo-para-o-cargo-de-gestor-do-parque-com-remuneracao-de-9630"}},
+      {orgao:"SEMAD, ARSAE, ARTEMIG, FEAM, IEF e IGAM - Órgãos estaduais de meio ambiente e regulação",cargo:"Vários Cargos (Médio / Superior)",status:"aberto",vagas:307,ate:"2027-03-30",quando:"até 30/03/2027",fonte:{nome:"PCI Concursos",url:"https://www.pciconcursos.com.br/noticias/semad-arsae-artemig-feam-ief-e-igam-mg-abrem-concurso-unificado-com-307-vagas"}},
       {orgao:"Polícia Militar de MG",cargo:"A definir",status:"previsto",vagas:2500,quando:"Concurso previsto (notícia de 15/10/2026)",fonte:{nome:"Estratégia Concursos",url:"https://concursos.estrategia.com/portal/concursos-mg/"}},
       {orgao:"Polícia Civil de MG",cargo:"A definir",status:"previsto",vagas:3000,quando:"Concurso autorizado (notícia de 15/10/2026)",fonte:{nome:"Estratégia Concursos",url:"https://concursos.estrategia.com/portal/concursos-mg/"}},
       {orgao:"Secretaria da Fazenda de MG",cargo:"Gestor fazendário",status:"previsto",vagas:50,quando:"Concurso previsto (50 a 250 vagas) (notícia de 15/10/2026)",fonte:{nome:"Estratégia Concursos",url:"https://concursos.estrategia.com/portal/concursos-mg/"}},
@@ -512,7 +517,7 @@ const CONCURSOS_LEVANTAMENTO = {
       '3103504': [ {orgao:"Prefeitura de Araguari",cargo:"A definir",status:"previsto",vagas:0,quando:"Comissão formada (notícia de 15/10/2026)",fonte:{nome:"Estratégia Concursos",url:"https://concursos.estrategia.com/portal/concursos-mg/"}} ],
     },
   },
-  MS: { atualizado:"30/12/2026", todos:"https://www.pciconcursos.com.br/concursos/centrooeste/",
+  MS: { atualizado:"31/12/2026", todos:"https://www.pciconcursos.com.br/concursos/centrooeste/",
     estaduais: [
       {orgao:"UEMS",cargo:"Professor (seleção)",status:"aberto",vagas:0,ate:"2026-10-20",quando:"até 20/10/2026 · cadastro de reserva",fonte:{nome:"PCI Concursos",url:"https://www.pciconcursos.com.br/noticias/uems-abre-selecao-para-professores-em-diferentes-campi"}},
       {orgao:"UEMS",cargo:"Professor de Biologia e Pedagogia (seleção)",status:"aberto",vagas:0,ate:"2026-10-20",quando:"até 20/10/2026 · cadastro de reserva",fonte:{nome:"PCI Concursos",url:"https://www.pciconcursos.com.br/noticias/uems-abre-processo-seletivo-para-docentes-de-ciencias-biologicas-e-pedagogia"}},
@@ -540,7 +545,7 @@ const CONCURSOS_LEVANTAMENTO = {
       '5002704': [ {orgao:"Prefeitura de Campo Grande (Educação)",cargo:"Níveis médio e superior",status:"previsto",vagas:2000,quando:"Comissão formada (notícia de 06/10/2026)",fonte:{nome:"Estratégia Concursos",url:"https://concursos.estrategia.com/portal/concursos-ms/"}}, {orgao:"Prefeitura de Campo Grande",cargo:"A definir",status:"semprevisao",vagas:0,quando:"Prefeitura (GECAV) informou que não há previsão; as 4.500 vagas que circulam (ainda citadas pela Estratégia em out/2026) não foram confirmadas (notícia de 26/06/2026)",fonte:{nome:"Gran Cursos",url:"https://blog.grancursosonline.com.br/concurso-campo-grande-ms/"}}, {orgao:"Prefeitura de Campo Grande (Saúde)",cargo:"A definir",status:"previsto",vagas:0,quando:"Concurso autorizado (notícia de 06/10/2026)",fonte:{nome:"Estratégia Concursos",url:"https://concursos.estrategia.com/portal/concursos-ms/"}}, {orgao:"Câmara de Campo Grande",cargo:"A definir",status:"previsto",vagas:20,quando:"Concurso previsto (20 a 40 vagas) (notícia de 06/10/2026)",fonte:{nome:"Estratégia Concursos",url:"https://concursos.estrategia.com/portal/concursos-ms/"}} ],
     },
   },
-  MT: { atualizado:"30/12/2026", todos:"https://www.pciconcursos.com.br/concursos/centrooeste/",
+  MT: { atualizado:"31/12/2026", todos:"https://www.pciconcursos.com.br/concursos/centrooeste/",
     estaduais: [
       {orgao:"SEMA-MT",cargo:"Analista de meio ambiente",status:"aberto",vagas:0,ate:"2026-10-14",quando:"até 14/10/2026 · cadastro de reserva",fonte:{nome:"PCI Concursos",url:"https://www.pciconcursos.com.br/noticias/sema-mt-abre-concurso-para-analistas-de-meio-ambiente-e-de-desenvolvimento-economico-e-social"}},
       {orgao:"UNEMAT",cargo:"Professor (seleção)",status:"aberto",vagas:27,ate:"2026-11-01",quando:"até 01/11/2026",fonte:{nome:"PCI Concursos",url:"https://www.pciconcursos.com.br/noticias/unemat-mt-abre-processo-seletivo-para-professores-de-ensino-superior-em-alto-araguaia"}},
@@ -559,6 +564,8 @@ const CONCURSOS_LEVANTAMENTO = {
       {orgao:"Prefeitura de Santo Antônio do Leverger",cargo:"Vários Cargos (Fundamental / Médio / Superior)",status:"aberto",vagas:120,ate:"2027-01-04",quando:"até 04/01/2027",fonte:{nome:"PCI Concursos",url:"https://www.pciconcursos.com.br/noticias/prefeitura-de-santo-antonio-do-leverger-mt-retifica-processo-seletivo-com-120-vagas-e-cadastro-reserva"}},
       {orgao:"UFMT - Universidade Federal de Mato Grosso",cargo:"Professor do Magistério Superior (Superior)",status:"aberto",vagas:112,ate:"2027-01-17",quando:"até 17/01/2027",fonte:{nome:"PCI Concursos",url:"https://www.pciconcursos.com.br/noticias/ufmt-mt-reabre-inscricoes-de-concurso-publico-com-112-vagas-para-professores-em-5-campi"}},
       {orgao:"UFMT - Universidade Federal de Mato Grosso",cargo:"Professor Substituto (Superior)",status:"aberto",vagas:0,ate:"2027-01-12",quando:"até 12/01/2027",fonte:{nome:"PCI Concursos",url:"https://www.pciconcursos.com.br/noticias/ufmt-mt-abre-processo-seletivo-para-professor-substituto-de-engenharia-civil"}},
+      {orgao:"SEDUC - Secretaria de Estado de Educação de Mato Grosso",cargo:"Analista de Desenvolvimento Econômico e Social (Superior)",status:"aberto",vagas:196,ate:"2027-01-18",quando:"até 18/01/2027",fonte:{nome:"PCI Concursos",url:"https://www.pciconcursos.com.br/noticias/seduc-mt-abre-processo-seletivo-com-196-vagas-e-salarios-de-8269"}},
+      {orgao:"UFMT - Universidade Federal de Mato Grosso",cargo:"Professor substituto (Superior)",status:"aberto",vagas:0,ate:"2027-01-15",quando:"até 15/01/2027 · cadastro de reserva",fonte:{nome:"PCI Concursos",url:"https://www.pciconcursos.com.br/noticias/ufmt-mt-abre-selecao-para-professor-substituto-de-libras-com-salarios-de-ate-8058"}},
       {orgao:"Polícia Civil de MT",cargo:"A definir",status:"previsto",vagas:0,quando:"Comissão formada (notícia de 15/10/2026)",fonte:{nome:"Estratégia Concursos",url:"https://concursos.estrategia.com/portal/concursos-mt/"}},
       {orgao:"Polícia Militar de MT",cargo:"A definir",status:"previsto",vagas:0,quando:"Concurso previsto (notícia de 15/10/2026)",fonte:{nome:"Estratégia Concursos",url:"https://concursos.estrategia.com/portal/concursos-mt/"}},
       {orgao:"Corpo de Bombeiros de MT",cargo:"A definir",status:"previsto",vagas:0,quando:"Concurso previsto (notícia de 15/10/2026)",fonte:{nome:"Estratégia Concursos",url:"https://concursos.estrategia.com/portal/concursos-mt/"}},
@@ -581,7 +588,7 @@ const CONCURSOS_LEVANTAMENTO = {
       '5102678': [ {orgao:"Prefeitura de Campo Verde",cargo:"A definir",status:"previsto",vagas:27,quando:"Concurso autorizado (notícia de 15/10/2026)",fonte:{nome:"Estratégia Concursos",url:"https://concursos.estrategia.com/portal/concursos-mt/"}} ],
     },
   },
-  PA: { atualizado:"30/12/2026", todos:"https://www.pciconcursos.com.br/concursos/norte/",
+  PA: { atualizado:"31/12/2026", todos:"https://www.pciconcursos.com.br/concursos/norte/",
     estaduais: [
       {orgao:"Hospital Gaspar Vianna (FHCGV)",cargo:"Vários cargos",status:"aberto",vagas:215,ate:"2026-10-22",quando:"até 22/10/2026",fonte:{nome:"PCI Concursos",url:"https://www.pciconcursos.com.br/noticias/seplad-e-fhcgv-pa-anunciam-concurso-publico-com-vagas-imediatas-e-formacao-de-cadastro-de-reserva"}},
       {orgao:"ALEPA",cargo:"Vários cargos",status:"aberto",vagas:135,ate:"2026-11-04",quando:"até 04/11/2026",fonte:{nome:"PCI Concursos",url:"https://www.pciconcursos.com.br/noticias/assembleia-legislativa-do-estado-do-para-retifica-concursos-para-diversos-cargos"}},
@@ -609,7 +616,7 @@ const CONCURSOS_LEVANTAMENTO = {
       '1501402': [ {orgao:"ISS Belém",cargo:"Auditor fiscal",status:"previsto",vagas:20,quando:"Concurso autorizado (notícia de 07/10/2026)",fonte:{nome:"O Liberal",url:"https://www.oliberal.com/concurso/concursos-publicos-no-para-veja-editais-abertos-e-selecoes-previstas-com-salarios-de-ate-r-7-7-mil-1.1137016"}} ],
     },
   },
-  PB: { atualizado:"30/12/2026", todos:"https://www.pciconcursos.com.br/concursos/nordeste/",
+  PB: { atualizado:"31/12/2026", todos:"https://www.pciconcursos.com.br/concursos/nordeste/",
     estaduais: [
       {orgao:"Defensoria Pública da PB",cargo:"Vários cargos",status:"aberto",vagas:20,ate:"2027-01-04",quando:"até 04/01/2027",fonte:{nome:"PCI Concursos",url:"https://www.pciconcursos.com.br/noticias/dpe-pb-abre-concurso-publico-com-salarios-de-ate-5197"}},
       {orgao:"TJPB - Tribunal de Justiça do Estado da Paraíba",cargo:"Analista Judiciário, Contabilidade (Superior)",status:"aberto",vagas:50,ate:"2026-11-18",quando:"até 18/11/2026",fonte:{nome:"PCI Concursos",url:"https://www.pciconcursos.com.br/noticias/tjpb-abre-concurso-publico-para-analistas-judiciarios"}},
@@ -636,7 +643,7 @@ const CONCURSOS_LEVANTAMENTO = {
       '2503209': [ {orgao:"Prefeitura de Cabedelo",cargo:"A definir",status:"previsto",vagas:0,quando:"Concurso anunciado (notícia de 02/10/2026)",fonte:{nome:"Estratégia Concursos",url:"https://concursos.estrategia.com/portal/concursos-pb/"}} ],
     },
   },
-  PE: { atualizado:"30/12/2026", todos:"https://www.pciconcursos.com.br/concursos/nordeste/",
+  PE: { atualizado:"31/12/2026", todos:"https://www.pciconcursos.com.br/concursos/nordeste/",
     estaduais: [
       {orgao:"Corpo de Bombeiros de PE",cargo:"Soldado e 2º tenente",status:"aberto",vagas:570,ate:"2026-11-23",quando:"até 23/11/2026",fonte:{nome:"PCI Concursos",url:"https://www.pciconcursos.com.br/noticias/secretaria-de-defesa-social-pe-retifica-concurso-com-570-vagas-para-bombeiros"}},
       {orgao:"Polícia Militar de PE",cargo:"Soldado e 2º tenente",status:"aberto",vagas:1320,ate:"2026-11-23",quando:"até 23/11/2026",fonte:{nome:"PCI Concursos",url:"https://www.pciconcursos.com.br/noticias/pmpe-altera-periodo-de-inscricao-para-concurso-publico-de-soldados-e-oficiais"}},
@@ -674,7 +681,7 @@ const CONCURSOS_LEVANTAMENTO = {
       '2616407': [ {orgao:"ISS Vitória de Santo Antão",cargo:"Auditor fiscal",status:"previsto",vagas:7,quando:"Concurso autorizado (notícia de 30/09/2026)",fonte:{nome:"Estratégia Concursos",url:"https://concursos.estrategia.com/portal/concursos-pe/"}} ],
     },
   },
-  PI: { atualizado:"30/12/2026", todos:"https://www.pciconcursos.com.br/concursos/nordeste/",
+  PI: { atualizado:"31/12/2026", todos:"https://www.pciconcursos.com.br/concursos/nordeste/",
     estaduais: [
       {orgao:"UFPI - Universidade Federal do Piauí",cargo:"Professor Substituto (Superior)",status:"aberto",vagas:1,ate:"2026-12-11",quando:"até 11/12/2026",fonte:{nome:"PCI Concursos",url:"https://www.pciconcursos.com.br/noticias/ufpi-pi-abre-processo-seletivo-para-professor-substituto-de-patologia"}},
       {orgao:"IFPI - Instituto Federal de Educação, Ciência e Tecnologia do Piauí",cargo:"Professor substituto (Superior)",status:"aberto",vagas:1,ate:"2026-12-17",quando:"até 17/12/2026",fonte:{nome:"PCI Concursos",url:"https://www.pciconcursos.com.br/noticias/ifpi-pi-abre-processo-seletivo-para-professor-substituto-com-salarios-de-ate-8058"}},
@@ -696,7 +703,7 @@ const CONCURSOS_LEVANTAMENTO = {
       '2211001': [ {orgao:"Guarda Municipal de Teresina",cargo:"Guarda municipal",status:"previsto",vagas:300,quando:"Concurso previsto (notícia de 07/08/2026)",fonte:{nome:"Estratégia Concursos",url:"https://concursos.estrategia.com/portal/concursos-pi/"}}, {orgao:"Câmara de Teresina",cargo:"Diversos",status:"previsto",vagas:18,quando:"Comissão formada (notícia de 07/08/2026)",fonte:{nome:"Estratégia Concursos",url:"https://concursos.estrategia.com/portal/concursos-pi/"}}, {orgao:"Prefeitura de Teresina (Saúde)",cargo:"A definir",status:"previsto",vagas:0,quando:"Concurso anunciado (notícia de 07/08/2026)",fonte:{nome:"Estratégia Concursos",url:"https://concursos.estrategia.com/portal/concursos-pi/"}} ],
     },
   },
-  PR: { atualizado:"30/12/2026", todos:"https://www.pciconcursos.com.br/concursos/sul/",
+  PR: { atualizado:"31/12/2026", todos:"https://www.pciconcursos.com.br/concursos/sul/",
     estaduais: [
       {orgao:"CREA-PR",cargo:"Vários cargos",status:"aberto",vagas:7,ate:"2026-10-15",quando:"até 15/10/2026",fonte:{nome:"PCI Concursos",url:"https://www.pciconcursos.com.br/noticias/crea-pr-publica-edital-de-concurso-publico-com-vagas-imediatas-e-formacao-de-cadastro-de-reserva"}},
       {orgao:"CRQ 9ª Região",cargo:"Vários cargos",status:"aberto",vagas:3,ate:"2026-10-21",quando:"até 21/10/2026",fonte:{nome:"PCI Concursos",url:"https://www.pciconcursos.com.br/noticias/crq-da-9-regiao-do-parana-abre-concurso-publico-com-salarios-de-ate-10727"}},
@@ -760,7 +767,7 @@ const CONCURSOS_LEVANTAMENTO = {
       '4126256': [ {orgao:"Guarda Municipal de Sarandi",cargo:"Guarda municipal",status:"previsto",vagas:20,quando:"Concurso anunciado (notícia de 15/10/2026)",fonte:{nome:"Estratégia Concursos",url:"https://concursos.estrategia.com/portal/concursos-pr/"}} ],
     },
   },
-  RJ: { atualizado:"30/12/2026", todos:"https://www.pciconcursos.com.br/concursos/sudeste/",
+  RJ: { atualizado:"31/12/2026", todos:"https://www.pciconcursos.com.br/concursos/sudeste/",
     estaduais: [
       {orgao:"Corpo de Bombeiros do RJ",cargo:"1º tenente temporário (seleção)",status:"aberto",vagas:192,ate:"2026-11-09",de:"2026-10-19",quando:"de 19/10/2026 a 09/11/2026",fonte:{nome:"PCI Concursos",url:"https://www.pciconcursos.com.br/noticias/cbmerj-rj-abre-processo-seletivo-para-1-tenente-temporario"}},
       {orgao:"CREMERJ",cargo:"Vários cargos",status:"aberto",vagas:26,ate:"2026-10-29",quando:"até 29/10/2026",fonte:{nome:"PCI Concursos",url:"https://www.pciconcursos.com.br/noticias/cremerj-retifica-concurso-com-salarios-de-ate-18000-para-diversos-cargos"}},
@@ -804,6 +811,7 @@ const CONCURSOS_LEVANTAMENTO = {
       {orgao:"UFF - Universidade Federal Fluminense",cargo:"Professor substituto (Superior)",status:"aberto",vagas:1,ate:"2027-01-04",quando:"até 04/01/2027",fonte:{nome:"PCI Concursos",url:"https://www.pciconcursos.com.br/noticias/uff-rj-abre-processo-seletivo-para-professor-substituto-com-doutorado"}},
       {orgao:"UFF - Universidade Federal Fluminense",cargo:"Professor substituto (Superior)",status:"aberto",vagas:1,ate:"2027-01-12",quando:"até 12/01/2027",fonte:{nome:"PCI Concursos",url:"https://www.pciconcursos.com.br/noticias/uff-rj-abre-processo-seletivo-para-professor-substituto-de-libras"}},
       {orgao:"UERJ - Universidade do Estado do Rio de Janeiro",cargo:"Professor Adjunto (Superior)",status:"aberto",vagas:1,ate:"2027-01-31",quando:"até 31/01/2027",fonte:{nome:"PCI Concursos",url:"https://www.pciconcursos.com.br/noticias/uerj-rj-abre-concurso-para-professor-adjunto-de-medicina-em-cabo-frio"}},
+      {orgao:"UFF - Universidade Federal Fluminense",cargo:"Professor substituto (Superior)",status:"aberto",vagas:1,ate:"2027-01-18",quando:"até 18/01/2027",fonte:{nome:"PCI Concursos",url:"https://www.pciconcursos.com.br/noticias/uff-rj-abre-processo-seletivo-para-professor-substituto-em-gestao-de-biblioteca"}},
       {orgao:"Polícia Militar do RJ",cargo:"Oficial (2º tenente)",status:"previsto",vagas:100,banca:"Cesgranrio",quando:"Banca definida (notícia de 06/10/2026)",fonte:{nome:"Estratégia Concursos",url:"https://concursos.estrategia.com/portal/concursos-rj/"}},
       {orgao:"Polícia Militar do RJ",cargo:"Soldado",status:"previsto",vagas:2000,quando:"Concurso solicitado (notícia de 06/10/2026)",fonte:{nome:"Estratégia Concursos",url:"https://concursos.estrategia.com/portal/concursos-rj/"}},
       {orgao:"Polícia Civil do RJ",cargo:"Perito e piloto policial",status:"previsto",vagas:329,banca:"FGV",quando:"Banca definida (notícia de 06/10/2026)",fonte:{nome:"Estratégia Concursos",url:"https://concursos.estrategia.com/portal/concursos-rj/"}},
@@ -838,7 +846,7 @@ const CONCURSOS_LEVANTAMENTO = {
       '3302908': [ {orgao:"Prefeitura de Miguel Pereira",cargo:"Diversos",status:"previsto",vagas:91,quando:"Concurso solicitado (notícia de 06/10/2026)",fonte:{nome:"Estratégia Concursos",url:"https://concursos.estrategia.com/portal/concursos-rj/"}} ],
     },
   },
-  RN: { atualizado:"30/12/2026", todos:"https://www.pciconcursos.com.br/concursos/nordeste/",
+  RN: { atualizado:"31/12/2026", todos:"https://www.pciconcursos.com.br/concursos/nordeste/",
     estaduais: [
       {orgao:"UFRN",cargo:"Professor do magistério superior",status:"aberto",vagas:9,ate:"2026-10-23",quando:"até 23/10/2026",fonte:{nome:"PCI Concursos",url:"https://www.pciconcursos.com.br/noticias/ufrn-abre-concurso-para-professores-do-magisterio-superior"}},
       {orgao:"UFRN",cargo:"Professor EBTT",status:"aberto",vagas:9,ate:"2026-11-05",quando:"até 05/11/2026",fonte:{nome:"PCI Concursos",url:"https://www.pciconcursos.com.br/noticias/ufrn-abre-concurso-publico-para-professores-de-ensino-basico-tecnico-e-tecnologico"}},
@@ -872,7 +880,7 @@ const CONCURSOS_LEVANTAMENTO = {
       '2408102': [ {orgao:"STTU Natal",cargo:"Agente de mobilidade",status:"previsto",vagas:120,quando:"Comissão formada (notícia de 07/10/2026)",fonte:{nome:"Estratégia Concursos",url:"https://concursos.estrategia.com/portal/concursos-rn/"}} ],
     },
   },
-  RO: { atualizado:"30/12/2026", todos:"https://www.pciconcursos.com.br/concursos/norte/",
+  RO: { atualizado:"31/12/2026", todos:"https://www.pciconcursos.com.br/concursos/norte/",
     estaduais: [
       {orgao:"SESDEC - Secretaria de Estado da Segurança, Defesa e Cidadania",cargo:"Prestador Voluntário de Serviços Administrativos (Ensino Médio)",status:"aberto",vagas:332,ate:"2026-11-17",quando:"até 17/11/2026",fonte:{nome:"PCI Concursos",url:"https://www.pciconcursos.com.br/noticias/sesdec-ro-abre-selecao-para-prestadores-voluntarios-na-policia-militar-e-no-corpo-de-bombeiros"}},
       {orgao:"UNIR - Fundação Universidade Federal de Rondônia",cargo:"Professor visitante (Superior)",status:"aberto",vagas:1,ate:"2027-01-20",quando:"até 20/01/2027",fonte:{nome:"PCI Concursos",url:"https://www.pciconcursos.com.br/noticias/unir-ro-selecao-para-professor-visitante-oferece-remuneracao-de-ate-26326"}},
@@ -889,7 +897,7 @@ const CONCURSOS_LEVANTAMENTO = {
       '1100304': [ {orgao:"Prefeitura de Vilhena",cargo:"Agentes de saúde e endemias",status:"aberto",vagas:30,ate:"2026-10-13",quando:"até 13/10/2026",fonte:{nome:"PCI Concursos",url:"https://www.pciconcursos.com.br/noticias/prefeitura-de-vilhena-ro-retifica-o-edital-de-processo-seletivo-para-agentes-de-saude-e-de-endemias"}} ],
     },
   },
-  RR: { atualizado:"30/12/2026", todos:"https://www.pciconcursos.com.br/concursos/norte/",
+  RR: { atualizado:"31/12/2026", todos:"https://www.pciconcursos.com.br/concursos/norte/",
     estaduais: [
       {orgao:"UERR",cargo:"Professor visitante",status:"aberto",vagas:1,ate:"2026-11-03",quando:"até 03/11/2026",fonte:{nome:"PCI Concursos",url:"https://www.pciconcursos.com.br/noticias/uerr-abre-selecao-para-professor-visitante-com-salario-de-16993"}},
       {orgao:"UERR - Universidade Estadual de Roraima",cargo:"Professor (Superior)",status:"aberto",vagas:0,ate:"2026-12-13",quando:"até 13/12/2026",fonte:{nome:"PCI Concursos",url:"https://www.pciconcursos.com.br/noticias/uerr-rr-abre-selecao-para-professores-temporarios-em-diversas-areas-e-cidades"}},
@@ -898,6 +906,7 @@ const CONCURSOS_LEVANTAMENTO = {
       {orgao:"IFRR - Instituto Federal de Educação, Ciência e Tecnologia de Roraima",cargo:"Professor regente (Superior)",status:"aberto",vagas:20,ate:"2027-01-04",de:"2026-12-21",quando:"de 21/12/2026 a 04/01/2027",fonte:{nome:"PCI Concursos",url:"https://www.pciconcursos.com.br/noticias/ifrr-rr-abre-processo-seletivo-para-professores-regentes-de-pos-graduacao-ead"}},
       {orgao:"CBMRR - Corpo de Bombeiros Militar de Roraima",cargo:"Instrutor, professor (Superior)",status:"aberto",vagas:59,ate:"2027-01-13",de:"2026-12-31",quando:"de 31/12/2026 a 13/01/2027",fonte:{nome:"PCI Concursos",url:"https://www.pciconcursos.com.br/noticias/cbmrr-rr-abre-processo-seletivo-com-59-vagas-para-instrutores-e-professores"}},
       {orgao:"SEMED - Secretaria Municipal de Educação de São Luiz do Anauá",cargo:"Vários Cargos (Fundamental / Médio / Superior)",status:"aberto",vagas:126,ate:"2027-01-07",quando:"até 07/01/2027",fonte:{nome:"PCI Concursos",url:"https://www.pciconcursos.com.br/noticias/prefeitura-de-sao-luiz-do-anaua-rr-abre-126-vagas-na-area-da-educacao"}},
+      {orgao:"UERR - Universidade Estadual de Roraima",cargo:"Professor (Superior)",status:"aberto",vagas:0,ate:"2027-01-21",quando:"até 21/01/2027",fonte:{nome:"PCI Concursos",url:"https://www.pciconcursos.com.br/noticias/uerr-rr-reabre-selecao-para-professores-temporarios-em-diversas-areas-e-cidades"}},
       {orgao:"Polícia Militar de RR",cargo:"Oficial",status:"previsto",vagas:45,banca:"UERR",quando:"Banca definida (notícia de 14/08/2026)",fonte:{nome:"Estratégia Concursos",url:"https://concursos.estrategia.com/portal/concursos-rr/"}},
       {orgao:"Polícia Militar de RR",cargo:"Soldado",status:"previsto",vagas:600,quando:"Concurso anunciado para 2026 (notícia de 14/08/2026)",fonte:{nome:"Estratégia Concursos",url:"https://concursos.estrategia.com/portal/concursos-rr/"}},
       {orgao:"SEED-RR (Educação)",cargo:"A definir",status:"previsto",vagas:0,quando:"Anunciado pelo governador para 2026 (notícia de 14/08/2026)",fonte:{nome:"Estratégia Concursos",url:"https://concursos.estrategia.com/portal/concursos-rr/"}},
@@ -908,7 +917,7 @@ const CONCURSOS_LEVANTAMENTO = {
       '1400100': [ {orgao:"Câmara de Boa Vista",cargo:"Diversos",status:"previsto",vagas:70,quando:"Comissão formada (notícia de 14/08/2026)",fonte:{nome:"Estratégia Concursos",url:"https://concursos.estrategia.com/portal/concursos-rr/"}}, {orgao:"Prefeitura de Boa Vista",cargo:"Saúde, educação e quadro geral",status:"previsto",vagas:0,quando:"Concurso anunciado (notícia de 14/08/2026)",fonte:{nome:"Estratégia Concursos",url:"https://concursos.estrategia.com/portal/concursos-rr/"}} ],
     },
   },
-  RS: { atualizado:"30/12/2026", todos:"https://www.pciconcursos.com.br/concursos/sul/",
+  RS: { atualizado:"31/12/2026", todos:"https://www.pciconcursos.com.br/concursos/sul/",
     estaduais: [
       {orgao:"Marinha do Brasil (5º Distrito Naval)",cargo:"Oficiais médicos temporários",status:"aberto",vagas:5,ate:"2026-11-10",quando:"até 10/11/2026",fonte:{nome:"PCI Concursos",url:"https://www.pciconcursos.com.br/noticias/marinha-do-brasil-5-distrito-naval-abre-selecao-para-oficiais-medicos-temporarios-no-rs"}},
       {orgao:"Hospital de Clínicas de Porto Alegre",cargo:"Vários cargos (seleção)",status:"aberto",vagas:0,ate:"2026-11-11",quando:"até 11/11/2026 · cadastro de reserva",fonte:{nome:"PCI Concursos",url:"https://www.pciconcursos.com.br/noticias/hospital-de-clinicas-de-porto-alegre-rs-abre-selecoes-para-diversos-cargos"}},
@@ -1003,7 +1012,7 @@ const CONCURSOS_LEVANTAMENTO = {
       '4310207': [ {orgao:"Prefeitura de Ijuí",cargo:"Vários cargos",status:"previsto",vagas:200,quando:"Concurso previsto (notícia de 15/10/2026)",fonte:{nome:"Estratégia Concursos",url:"https://concursos.estrategia.com/portal/concursos-rs/"}} ],
     },
   },
-  SC: { atualizado:"30/12/2026", todos:"https://www.pciconcursos.com.br/concursos/sul/",
+  SC: { atualizado:"31/12/2026", todos:"https://www.pciconcursos.com.br/concursos/sul/",
     estaduais: [
       {orgao:"CASAN",cargo:"Vários cargos",status:"aberto",vagas:0,ate:"2026-10-09",quando:"até 09/10/2026 · cadastro de reserva",fonte:{nome:"PCI Concursos",url:"https://www.pciconcursos.com.br/noticias/casan-sc-retifica-editais-de-concursos-publicos"}},
       {orgao:"Fundação Catarinense de Cultura",cargo:"Analista (seleção)",status:"aberto",vagas:8,ate:"2026-11-09",quando:"até 09/11/2026",fonte:{nome:"PCI Concursos",url:"https://www.pciconcursos.com.br/noticias/fundacao-catarinense-de-cultura-sc-abre-processo-seletivo-para-analista-contador"}},
@@ -1118,7 +1127,7 @@ const CONCURSOS_LEVANTAMENTO = {
       '4202008': [ {orgao:"Guarda Municipal de Balneário Camboriú",cargo:"Guarda municipal",status:"previsto",vagas:0,quando:"Concurso anunciado (notícia de 09/10/2026)",fonte:{nome:"Estratégia Concursos",url:"https://concursos.estrategia.com/portal/concursos-sc/"}} ],
     },
   },
-  SE: { atualizado:"30/12/2026", todos:"https://www.pciconcursos.com.br/concursos/nordeste/",
+  SE: { atualizado:"31/12/2026", todos:"https://www.pciconcursos.com.br/concursos/nordeste/",
     estaduais: [
       {orgao:"CRO-SE",cargo:"Vários cargos",status:"aberto",vagas:3,ate:"2026-10-26",quando:"até 26/10/2026",fonte:{nome:"PCI Concursos",url:"https://www.pciconcursos.com.br/noticias/cro-se-abre-concurso-publico-com-salarios-de-ate-4504"}},
       {orgao:"IFS",cargo:"Professor substituto",status:"aberto",vagas:4,ate:"2026-10-28",de:"2026-10-19",quando:"de 19/10/2026 a 28/10/2026",fonte:{nome:"PCI Concursos",url:"https://www.pciconcursos.com.br/noticias/ifs-se-abre-processo-seletivo-para-professores-substitutos-de-informatica"}},
@@ -1136,7 +1145,7 @@ const CONCURSOS_LEVANTAMENTO = {
       '2806701': [ {orgao:"Prefeitura de São Cristóvão (Educação)",cargo:"A definir",status:"previsto",vagas:0,quando:"Comissão formada (notícia de 28/05/2026)",fonte:{nome:"Estratégia Concursos",url:"https://concursos.estrategia.com/portal/concursos-se/"}} ],
     },
   },
-  SP: { atualizado:"30/12/2026", todos:"https://www.pciconcursos.com.br/concursos/sudeste/",
+  SP: { atualizado:"31/12/2026", todos:"https://www.pciconcursos.com.br/concursos/sudeste/",
     estaduais: [
       {orgao:"Defensoria Pública de SP",cargo:"Defensor público",status:"aberto",vagas:70,ate:"2026-11-11",quando:"até 11/11/2026",fonte:{nome:"PCI Concursos",url:"https://www.pciconcursos.com.br/noticias/defensoria-publica-de-sp-abre-concurso-para-defensor-publico"}},
       {orgao:"Detran-SP",cargo:"Agente estadual de trânsito",status:"aberto",vagas:145,ate:"2026-10-13",quando:"até 13/10/2026",fonte:{nome:"PCI Concursos",url:"https://www.pciconcursos.com.br/noticias/detran-sp-prorroga-inscricoes-do-concurso-com-145-vagas-para-agentes-estaduais-de-transito"}},
@@ -1214,6 +1223,7 @@ const CONCURSOS_LEVANTAMENTO = {
       {orgao:"Comando do 8º Distrito Naval - Marinha do Brasil",cargo:"Oficiais temporários RM2 (Superior)",status:"aberto",vagas:39,ate:"2027-01-11",quando:"até 11/01/2027",fonte:{nome:"PCI Concursos",url:"https://www.pciconcursos.com.br/noticias/marinha-do-brasil-8-distrito-naval-prorroga-selecoes-com-39-vagas-de-oficiais-rm2-em-sp-e-pr"}},
       {orgao:"Unifesp - Universidade Federal de São Paulo",cargo:"Professor substituto (Superior)",status:"aberto",vagas:1,ate:"2027-02-03",de:"2027-01-05",quando:"de 05/01/2027 a 03/02/2027",fonte:{nome:"PCI Concursos",url:"https://www.pciconcursos.com.br/noticias/unifesp-sp-abre-vaga-para-professor-substituto-na-area-de-direito-e-metodologia-cientifica"}},
       {orgao:"CIRSOP - Consórcio Intermunicipal de Resíduos Sólidos do Oeste Paulista",cargo:"Assistente Administrativo, Assistente Técnico (Médio / Superior)",status:"aberto",vagas:0,ate:"2027-01-14",quando:"até 14/01/2027",fonte:{nome:"PCI Concursos",url:"https://www.pciconcursos.com.br/noticias/cirsop-sp-abre-concurso-publico-com-salarios-de-ate-9000"}},
+      {orgao:"COMAER - Comando da Aeronáutica",cargo:"Oficial Aviador, Oficial Intendente, Oficial de Infantaria da Aeronáutica (Ensino Médio)",status:"aberto",vagas:55,ate:"2027-02-15",de:"2027-01-21",quando:"de 21/01/2027 a 15/02/2027",fonte:{nome:"PCI Concursos",url:"https://www.pciconcursos.com.br/noticias/comando-da-aeronautica-sp-abre-55-vagas-para-oficiais-aviadores-intendentes-e-de-infantaria"}},
     ],
     municipais: {
       '3522109': [ {orgao:"Câmara de Itanhaém",cargo:"Vários cargos",status:"aberto",vagas:27,ate:"2026-10-19",quando:"até 19/10/2026",fonte:{nome:"PCI Concursos",url:"https://www.pciconcursos.com.br/noticias/camara-de-itanhaem-sp-abre-concurso-publico-com-salarios-de-ate-7097"}} ],
@@ -1300,7 +1310,7 @@ const CONCURSOS_LEVANTAMENTO = {
       '3518701': [ {orgao:"Câmara de Guarujá",cargo:"Níveis médio e superior",status:"previsto",vagas:0,quando:"Concurso previsto (notícia de 13/10/2026)",fonte:{nome:"Estratégia Concursos",url:"https://concursos.estrategia.com/portal/concursos-sp/"}} ],
     },
   },
-  TO: { atualizado:"30/12/2026", todos:"https://www.pciconcursos.com.br/concursos/norte/",
+  TO: { atualizado:"31/12/2026", todos:"https://www.pciconcursos.com.br/concursos/norte/",
     estaduais: [
       {orgao:"CAU-TO",cargo:"Vários cargos",status:"aberto",vagas:3,ate:"2026-11-09",quando:"até 09/11/2026",fonte:{nome:"PCI Concursos",url:"https://www.pciconcursos.com.br/noticias/cau-to-abre-concurso-publico-com-salarios-de-ate-9726"}},
       {orgao:"UFNT",cargo:"Professor substituto",status:"aberto",vagas:6,ate:"2026-10-30",de:"2026-10-16",quando:"de 16/10/2026 a 30/10/2026",fonte:{nome:"PCI Concursos",url:"https://www.pciconcursos.com.br/noticias/ufnt-to-abre-processo-seletivo-para-professores-substitutos"}},
@@ -1311,6 +1321,7 @@ const CONCURSOS_LEVANTAMENTO = {
       {orgao:"Unitins - Universidade Estadual do Tocantins",cargo:"Professor regente (Superior)",status:"aberto",vagas:0,ate:"2027-01-20",quando:"até 20/01/2027",fonte:{nome:"PCI Concursos",url:"https://www.pciconcursos.com.br/noticias/unitins-to-abre-processo-seletivo-para-professores-regentes-com-bolsas-de-1850"}},
       {orgao:"UFT - Universidade Federal do Tocantins",cargo:"Professor Substituto (Superior)",status:"aberto",vagas:13,ate:"2027-01-21",quando:"até 21/01/2027",fonte:{nome:"PCI Concursos",url:"https://www.pciconcursos.com.br/noticias/uft-to-abre-processo-seletivo-para-contratacao-de-13-professores-substitutos"}},
       {orgao:"IFTO - Instituto Federal de Educação, Ciência e Tecnologia do Tocantins",cargo:"Professor substituto (Superior)",status:"aberto",vagas:0,ate:"2027-01-24",quando:"até 24/01/2027",fonte:{nome:"PCI Concursos",url:"https://www.pciconcursos.com.br/noticias/ifto-to-anuncia-processo-seletivo-para-professores-substitutos-com-remuneracao-de-ate-8992"}},
+      {orgao:"UFT - Universidade Federal do Tocantins",cargo:"Professor visitante (Superior)",status:"aberto",vagas:10,ate:"2027-02-05",de:"2027-01-18",quando:"de 18/01/2027 a 05/02/2027",fonte:{nome:"PCI Concursos",url:"https://www.pciconcursos.com.br/noticias/uft-to-abre-processo-seletivo-com-10-vagas-para-professor-visitante-e-salarios-acima-de-26-mil"}},
       {orgao:"Polícia Civil do TO",cargo:"Delegado, perito e oficial investigador",status:"previsto",vagas:452,quando:"Autorizado; edital previsto para o 2º semestre de 2026 (notícia de 11/06/2026)",fonte:{nome:"JC Concursos",url:"https://jcconcursos.com.br/noticia/concursos/concurso-pc-to-edital-para-452-vagas-deve-ser-publicado-no-segundo-semestre-143230"}},
       {orgao:"Polícia Militar do TO",cargo:"A definir",status:"previsto",vagas:0,quando:"Crédito suplementar aberto (notícia de 15/06/2026)",fonte:{nome:"Estratégia Concursos",url:"https://concursos.estrategia.com/portal/concursos-to/"}},
       {orgao:"Polícia Penal do TO",cargo:"Policial penal",status:"previsto",vagas:0,quando:"Comissão formada (notícia de 15/06/2026)",fonte:{nome:"Estratégia Concursos",url:"https://concursos.estrategia.com/portal/concursos-to/"}},
