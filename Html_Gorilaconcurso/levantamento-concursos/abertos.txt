@@ -1003,7 +1003,13 @@ RJ|UFF - Universidade Federal Fluminense|-|1|Professor substituto (Superior)|18/
 MG|CISDESTE - Consórcio Intermunicipal de Saúde para o Gerenciamento da Rede de Urgência e Emergência da Macro Sudeste|-|4|Condutor Socorrista, Técnico de Enfermagem (Médio / Técnico)|03/01/2027|cisdeste-mg-abre-vagas-para-condutor-socorrista-e-tecnico-de-enfermagem-em-5-cidades
 MG|FUNDECC - Fundação de Desenvolvimento Científico e Cultural|-|1|GCTI Gestor do Parque (Superior)|03/01/2027|fundecc-mg-abre-processo-seletivo-para-o-cargo-de-gestor-do-parque-com-remuneracao-de-9630
 MG|SEMAD, ARSAE, ARTEMIG, FEAM, IEF e IGAM - Órgãos estaduais de meio ambiente e regulação|-|307|Vários Cargos (Médio / Superior)|30/03/2027|semad-arsae-artemig-feam-ief-e-igam-mg-abrem-concurso-unificado-com-307-vagas
-DF|AGU - Advocacia-Geral da União|-|170|Vários Cargos (Superior)|11/05/2027>03/06/2027|agu-df-abre-concursos-com-170-vagas-para-advogados-e-procuradores
+DF|AGU - Advocacia-Geral da União|-|170|Vários Cargos (Superior)|28/01/2027|agu-df-abre-concursos-com-170-vagas-para-advogados-e-procuradores
 DF|DPU - Defensoria Pública da União|-|14|Defensor Público Federal de Segunda Categoria (Superior)|25/01/2027|defensoria-publica-da-uniao-df-abre-concurso-com-subsidio-de-28955
 MT|SEDUC - Secretaria de Estado de Educação de Mato Grosso|-|196|Analista de Desenvolvimento Econômico e Social (Superior)|18/01/2027|seduc-mt-abre-processo-seletivo-com-196-vagas-e-salarios-de-8269
 MT|UFMT - Universidade Federal de Mato Grosso|-|CR|Professor substituto (Superior)|15/01/2027|ufmt-mt-abre-selecao-para-professor-substituto-de-libras-com-salarios-de-ate-8058
+PI|UFPI - Universidade Federal do Piauí|-|1|Professor substituto (Superior)|16/02/2027|ufpi-pi-abre-processo-seletivo-para-professor-substituto-de-patologia-bucal
+MG|FHA - Fundação Helena Antipoff|-|5|Especialista em Educação Básica (Superior)|06/01/2027|fundacao-helena-antipoff-mg-abre-processo-seletivo-para-nivel-superior-com-salarios-de-3078
+PR|UTFPR - Universidade Tecnológica Federal do Paraná|-|1|Professor substituto (Superior)|24/01/2027|utfpr-pr-processo-seletivo-abre-vaga-para-professor-com-salario-de-ate-8340
+RS|IFRS - Instituto Federal de Educação, Ciência e Tecnologia do Rio Grande do Sul|-|1|Professor substituto (Superior)|17/01/2027|ifrs-rs-abre-selecao-para-professor-substituto-em-veranopolis
+GO|HMDI - Hospital e Maternidade Dona Iris|-|0|Vários Cargos (Médio / Superior Incompleto / Superior)|10/01/2027|instituto-patris-go-abre-selecao-com-salarios-de-ate-23535-para-diversas-areas
+GO|HMMCC - Hospital Municipal da Mulher e Maternidade Célia Câmara|-|0|Vários Cargos (Médio / Superior)|10/01/2027|instituto-patris-go-abre-selecao-com-salarios-de-ate-23-mil-para-o-hmmcc
